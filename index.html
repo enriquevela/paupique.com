@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pau Piqué Ayala · Psychology Research</title>
+<meta name="description" content="Pau Piqué Ayala: psychology researcher working with faculty at Stanford GSB and Berkeley Haas on judgment, decision-making and social behavior. MSc Psychology, University of Navarra.">
+<meta name="author" content="Pau Piqué Ayala">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pau Piqué Ayala · Psychology Research">
+<meta property="og:description" content="Research on judgment, decision-making and social behavior with faculty at Stanford GSB and Berkeley Haas.">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#f6f3ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14130f" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f6f3ec; --paper-2:#efeae0; --ink:#1c1a16; --ink-2:#4a463e; --muted:#7a7468;
+  --rule:#d9d2c3; --accent:#8a2318; --accent-soft:#f1e3dc;
+  --serif:"Newsreader",Georgia,"Times New Roman",serif;
+  --sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  --w:1080px;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --paper:#14130f; --paper-2:#1c1a16; --ink:#ece6da; --ink-2:#c3bcae; --muted:#8f887a;
+    --rule:#332f28; --accent:#d9735f; --accent-soft:#2a1c17;
+  }
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+::selection{background:var(--accent);color:var(--paper)}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 28px}
+
+/* nav */
+header.nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .2s}
+header.nav.scrolled{border-bottom-color:var(--rule)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:64px}
+.mark{font-family:var(--serif);font-size:20px;font-weight:500;text-decoration:none;letter-spacing:-.01em}
+.mark span{color:var(--accent)}
+nav ul{display:flex;gap:28px;list-style:none}
+nav a{font-size:13.5px;color:var(--ink-2);text-decoration:none;letter-spacing:.01em}
+nav a:hover{color:var(--accent)}
+
+/* hero */
+.hero{padding:110px 0 90px;border-bottom:1px solid var(--rule)}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin-bottom:28px}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(46px,8vw,92px);line-height:1;letter-spacing:-.025em}
+.hero h1 em{font-style:italic;color:var(--ink-2)}
+.lede{font-family:var(--serif);font-size:clamp(21px,2.6vw,27px);line-height:1.4;color:var(--ink-2);max-width:760px;margin-top:34px}
+.lede strong{font-weight:500;color:var(--ink)}
+.affil{display:flex;flex-wrap:wrap;gap:10px 34px;margin-top:52px;padding-top:26px;border-top:1px solid var(--rule)}
+.affil div{font-size:13px;color:var(--muted)}
+.affil b{display:block;font-weight:500;color:var(--ink);font-size:14.5px}
+
+/* sections */
+section{padding:96px 0;border-bottom:1px solid var(--rule)}
+.sec-grid{display:grid;grid-template-columns:220px 1fr;gap:48px}
+.sec-label{font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);padding-top:10px}
+.sec-label .n{color:var(--accent);margin-right:8px}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(30px,4vw,42px);line-height:1.1;letter-spacing:-.015em;margin-bottom:36px}
+.prose p{font-family:var(--serif);font-size:20px;line-height:1.6;color:var(--ink-2);margin-bottom:20px;max-width:700px}
+.interests{display:flex;flex-wrap:wrap;gap:8px;margin-top:30px}
+.chip{font-size:12.5px;border:1px solid var(--rule);border-radius:100px;padding:5px 13px;color:var(--ink-2)}
+
+/* research */
+.projects{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--rule);border:1px solid var(--rule)}
+.proj{background:var(--paper);padding:32px 30px 30px;display:flex;flex-direction:column}
+.proj-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:16px}
+.inst{font-size:11.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.status{font-size:11.5px;color:var(--muted);white-space:nowrap}
+.status.live::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:#3f8f5a;margin-right:7px;vertical-align:1px}
+.proj h3{font-family:var(--serif);font-weight:500;font-size:23px;line-height:1.25;margin-bottom:12px}
+.proj p{font-size:14.5px;color:var(--ink-2);margin-bottom:18px}
+.proj .with{margin-top:auto;font-size:13px;color:var(--muted);padding-top:14px;border-top:1px dashed var(--rule)}
+.proj .with b{color:var(--ink);font-weight:500}
+
+/* timeline */
+.group{margin-bottom:56px}
+.group:last-child{margin-bottom:0}
+.group h4{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.item{display:grid;grid-template-columns:170px 1fr;gap:28px;padding:26px 0;border-top:1px solid var(--rule)}
+.when{font-size:13px;color:var(--muted);padding-top:4px}
+.when .place{display:block;margin-top:4px;font-size:12.5px}
+.item h3{font-family:var(--serif);font-weight:500;font-size:21px;line-height:1.3}
+.item .org{font-size:14.5px;color:var(--accent);margin:2px 0 10px}
+.item ul{list-style:none}
+.item li{font-size:14.5px;color:var(--ink-2);padding-left:18px;position:relative;margin-bottom:6px}
+.item li::before{content:"";position:absolute;left:0;top:11px;width:8px;height:1px;background:var(--muted)}
+.speakers{font-size:13.5px;color:var(--muted);margin-top:10px}
+.speakers b{color:var(--ink-2);font-weight:500}
+
+/* honors */
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.honor{padding:20px 0;border-top:1px solid var(--rule)}
+.honor .y{font-size:12.5px;color:var(--muted)}
+.honor h3{font-family:var(--serif);font-weight:500;font-size:19px;line-height:1.3;margin:2px 0 4px}
+.honor p{font-size:14px;color:var(--ink-2)}
+.langs{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule);margin-top:56px}
+.lang{background:var(--paper);padding:22px 20px}
+.lang b{font-family:var(--serif);font-weight:500;font-size:20px;display:block}
+.lang span{font-size:12.5px;color:var(--muted)}
+
+/* footer */
+footer{padding:80px 0 60px}
+.foot{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
+.foot .big{font-family:var(--serif);font-size:clamp(28px,4vw,40px);line-height:1.15;max-width:620px}
+.foot .big em{color:var(--accent)}
+.foot small{font-size:12.5px;color:var(--muted)}
+
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+@media (max-width:860px){
+  .sec-grid{grid-template-columns:1fr;gap:10px}
+  .projects,.cols{grid-template-columns:1fr}
+  .cols{gap:40px}
+  .langs{grid-template-columns:1fr 1fr}
+  nav ul{gap:18px}
+}
+@media (max-width:620px){
+  .wrap{padding:0 16px}
+  nav ul li.opt{display:none}
+  .hero{padding:72px 0 64px}
+  section{padding:68px 0}
+  .item{grid-template-columns:1fr;gap:6px}
+  .proj{padding:26px 20px}
+  .prose p{font-size:18.5px}
+}
+</style>
+</head>
+<body>
+
+<header class="nav" id="top">
+  <div class="wrap nav-in">
+    <a class="mark" href="#top">Pau Piqué<span>.</span></a>
+    <nav><ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li class="opt"><a href="#education">Education</a></li>
+      <li class="opt"><a href="#honors">Honors</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap hero">
+  <p class="eyebrow">Psychology · Judgment &amp; Decision-Making</p>
+  <h1>Pau Piqué <em>Ayala</em></h1>
+  <p class="lede">Psychology researcher studying <strong>how people judge, decide and behave in social contexts</strong>, and how those processes shape business, management and public life.</p>
+  <div class="affil">
+    <div><b>Stanford GSB</b>Research Assistant · Organizational Behavior</div>
+    <div><b>Berkeley Haas</b>Research Assistant · Management &amp; Marketing</div>
+    <div><b>University of Navarra</b>MSc in Psychology · Madrid</div>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap sec-grid reveal">
+    <div class="sec-label"><span class="n">01</span>About</div>
+    <div class="prose">
+      <h2>Psychological insight in the service of better decisions.</h2>
+      <p>I am a psychology graduate and MSc student at the University of Navarra, conducting research with faculty at Berkeley Haas and Stanford GSB. My academic interests center on social psychology and its applications to business and management.</p>
+      <p>Drawing on a background in clinical and developmental psychology, I study the psychological processes underlying human judgment, decision-making and social behavior.</p>
+      <p>I am driven by a vocation for the <em>res publica</em>: I believe psychological insight should serve the public good, a conviction reflected in my leadership at Llotja Catalunya and my public-service work at San Francisco City Hall.</p>
+      <div class="interests">
+        <span class="chip">Social psychology</span><span class="chip">Judgment &amp; decision-making</span><span class="chip">Organizational behavior</span><span class="chip">Consumer behavior</span><span class="chip">Human vs. AI judgment</span><span class="chip">Experimental design</span><span class="chip">Quantitative research</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="research">
+  <div class="wrap sec-grid">
+    <div class="sec-label reveal"><span class="n">02</span>Research</div>
+    <div>
+      <h2 class="reveal">Current and recent projects</h2>
+      <div class="projects reveal">
+        <article class="proj">
+          <div class="proj-top"><span class="inst">Stanford GSB</span><span class="status live">Aug 2026 – present</span></div>
+          <h3>AI Job Insecurity: How Workers Think and Decide</h3>
+          <p>A multi-study organizational behavior project examining how AI-related job insecurity shapes worker behavior, self-concept and decision-making. I lead the Understanding America Study workstream: secondary-data analysis, behavioral measurement, and research on future orientation and intertemporal choice.</p>
+          <div class="with">Co-author with <b>Dr. Sebnem Ture</b> and <b>Prof. Brian S. Lowery</b></div>
+        </article>
+        <article class="proj">
+          <div class="proj-top"><span class="inst">Berkeley Haas</span><span class="status live">Aug 2026 – present</span></div>
+          <h3>Personalized Social Media Feedback: Motivation or Defensiveness?</h3>
+          <p>An experimental consumer behavior project on how people respond to personalized versus general feedback about their social media use, and whether feedback that challenges self-perceptions triggers defensiveness. I am developing the design, measures, feedback materials and participant classification for the first study.</p>
+          <div class="with">With <b>Prof. Clayton R. Critcher</b></div>
+        </article>
+        <article class="proj">
+          <div class="proj-top"><span class="inst">Berkeley Haas</span><span class="status live">Jun 2026 – present</span></div>
+          <h3>Human vs. AI: Rule Learning, Accuracy and Confidence</h3>
+          <p>Behavioral research on how people and large language models learn rules, make judgments and calibrate confidence. I developed a Rule Learning Task with systematically varied difficulty and contributed to its implementation and to the accuracy and confidence measures used to compare human and AI performance.</p>
+          <div class="with">With <b>Prof. Don A. Moore</b></div>
+        </article>
+        <article class="proj">
+          <div class="proj-top"><span class="inst">Stanford Social Media Lab</span><span class="status">Jun – Aug 2026</span></div>
+          <h3>The Digital Loop: Emotions Before and After Social Media Use</h3>
+          <p>Contributed to a project examining emotional changes around episodes of social and digital media use: episode-level analyses, emotion-transition coding, platform classification and sensitivity checks, feeding a submitted manuscript.</p>
+          <div class="with">Led by <b>Dr. Anja Stevic</b> · lab directed by Prof. Jeff Hancock</div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap sec-grid">
+    <div class="sec-label reveal"><span class="n">03</span>Experience</div>
+    <div>
+      <h2 class="reveal">Research, public service and leadership</h2>
+
+      <div class="group reveal">
+        <h4>Research</h4>
+        <div class="item">
+          <div class="when">Aug 2026 – present<span class="place">Palo Alto, CA · Hybrid</span></div>
+          <div><h3>Research Assistant</h3><div class="org">Stanford Graduate School of Business</div>
+            <ul><li>Research assistant and co-author with Dr. Sebnem Ture and Prof. Brian S. Lowery on a multi-study project on how AI-related job insecurity influences worker behavior and decision-making.</li>
+            <li>Quantitative research with the Understanding America Study: longitudinal survey-data integration, behavioral measurement and statistical analysis of future orientation and intertemporal choice.</li></ul></div>
+        </div>
+        <div class="item">
+          <div class="when">Jun 2026 – present<span class="place">Berkeley, CA · Hybrid</span></div>
+          <div><h3>Research Assistant</h3><div class="org">UC Berkeley, Haas School of Business</div>
+            <ul><li>Research assistant to Prof. Don A. Moore in judgment and decision-making and to Prof. Clayton R. Critcher in consumer behavior.</li>
+            <li>Developing experimental studies on how personalized social media feedback affects self-perception and motivation to change, and contributing to research comparing human and AI rule learning, judgment accuracy and confidence.</li></ul></div>
+        </div>
+        <div class="item">
+          <div class="when">Jun – Aug 2026<span class="place">Palo Alto, CA</span></div>
+          <div><h3>Research Assistant</h3><div class="org">Stanford University · Social Media Lab</div>
+            <ul><li>Research assistant to Dr. Anja Stevic, examining adolescent social media use, emotional experiences and self-regulation.</li>
+            <li>Analyzed digital-use episodes and pre/post emotional changes for the Digital Loop project, contributing to a research manuscript.</li></ul></div>
+        </div>
+      </div>
+
+      <div class="group reveal">
+        <h4>Public service &amp; leadership</h4>
+        <div class="item">
+          <div class="when">Jun – Sep 2026<span class="place">San Francisco, CA</span></div>
+          <div><h3>Legislative Intern, Office of Supervisor Stephen Sherrill</h3><div class="org">City and County of San Francisco</div>
+            <ul><li>Served in the Office of the District 2 Supervisor across legislative research, constituent services and government operations.</li>
+            <li>Led research on housing and zoning, retail theft, major public events and digital communication, preparing policy briefs and analytical reports for senior staff.</li></ul></div>
+        </div>
+        <div class="item">
+          <div class="when">May 2025 – Sep 2026<span class="place">Barcelona</span></div>
+          <div><h3>Head of Projects</h3><div class="org">Llotja Catalunya</div>
+            <ul><li>Board member, leading institutional events, visits and roundtables with figures from politics, business and academia.</li>
+            <li>Coordinated speaker relations and institutional partnerships connecting young talent in Catalonia with leaders in public affairs and civil society.</li></ul></div>
+        </div>
+        <div class="item">
+          <div class="when">Dec 2023 – Jun 2026<span class="place">Barcelona</span></div>
+          <div><h3>Institutional Partnerships Liaison</h3><div class="org">Dale Una Vuelta</div>
+            <ul><li>Built relationships with institutions and external partners supporting the non-profit's prevention, education and recovery mission.</li>
+            <li>Supported institutional outreach, partnership development and public-facing initiatives across Catalonia.</li></ul></div>
+        </div>
+        <div class="item">
+          <div class="when">Sep 2023 – May 2025<span class="place">Barcelona</span></div>
+          <div><h3>Public Programs Manager</h3><div class="org">Col·legi Major Pedralbes</div>
+            <ul><li>Curated guest talks bringing prominent figures in politics, business, law and diplomacy into the residential college's intellectual life.</li>
+            <li>Managed speaker relations, event planning and institutional outreach.</li></ul>
+            <p class="speakers">Speakers included <b>Miquel Roca Junyent</b>, <b>Katie Stana</b> (U.S. Consul General in Barcelona) and <b>Artur Mas</b>.</p></div>
+        </div>
+        <div class="item">
+          <div class="when">Sep 2023 – Sep 2024<span class="place">Barcelona</span></div>
+          <div><h3>Solidarity Commission President</h3><div class="org">Col·legi Major Pedralbes</div>
+            <ul><li>Organized volunteering with local NGOs, nursing homes, food support and special-education schools, including Escola Moragas and Fundació ESMEN.</li></ul></div>
+        </div>
+      </div>
+
+      <div class="group reveal">
+        <h4>Clinical &amp; educational practice</h4>
+        <div class="item">
+          <div class="when">Feb – May 2026<span class="place">Sant Cugat del Vallès</span></div>
+          <div><h3>Clinical Psychology Intern</h3><div class="org">Universitat Internacional de Catalunya · Clínica Support</div>
+            <ul><li>Assisted psychologists in supervised assessment and clinical sessions across child, adolescent and adult services.</li>
+            <li>Supported psychometric testing, clinical documentation, case histories and structured observation.</li></ul></div>
+        </div>
+        <div class="item">
+          <div class="when">Feb – May 2025<span class="place">Sant Cugat del Vallès</span></div>
+          <div><h3>Educational Psychology Intern</h3><div class="org">Col·legi La Farga</div>
+            <ul><li>Supported the Psychology &amp; Student Support Department on students' academic, social and emotional development.</li>
+            <li>Assisted with psychological and educational assessment, sociograms, individualized support planning and standardized testing.</li></ul></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap sec-grid">
+    <div class="sec-label reveal"><span class="n">04</span>Education</div>
+    <div class="reveal">
+      <h2>Education</h2>
+      <div class="item">
+        <div class="when">Sep 2026 – Feb 2028<span class="place">Madrid</span></div>
+        <div><h3>MSc in Psychology</h3><div class="org">Universidad de Navarra · Madrid Graduate Campus</div>
+          <ul><li>Graduate studies focused on human behavior, research methodology and behavioral interventions.</li><li>Elected Class Representative.</li></ul></div>
+      </div>
+      <div class="item">
+        <div class="when">Jun – Aug 2026<span class="place">Berkeley, CA</span></div>
+        <div><h3>Visiting Student, Psychology</h3><div class="org">University of California, Berkeley</div>
+          <ul><li>Scholarship recipient through the UIC Barcelona – UC Berkeley partner program; coursework in social psychology and human behavior.</li></ul></div>
+      </div>
+      <div class="item">
+        <div class="when">Sep 2022 – Jun 2026<span class="place">Barcelona</span></div>
+        <div><h3>BSc in Psychology</h3><div class="org">Universitat Internacional de Catalunya</div>
+          <ul><li>Training across clinical, developmental and social psychology, with foundations in research methods and psychological assessment.</li><li>Elected Student Council Representative.</li></ul></div>
+      </div>
+      <div class="item">
+        <div class="when">2010 – 2022<span class="place">Alpicat, Lleida</span></div>
+        <div><h3>High School Diploma, Science Track</h3><div class="org">Institució Lleida · Col·legi Terraferma</div>
+          <ul><li>Final Research Project graded 10/10, on behavioral patterns associated with antisocial personality disorder.</li></ul></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="honors">
+  <div class="wrap sec-grid">
+    <div class="sec-label reveal"><span class="n">05</span>Honors</div>
+    <div class="reveal">
+      <h2>Honors, memberships and languages</h2>
+      <div class="cols">
+        <div>
+          <div class="honor"><div class="y">Aug 2026</div><h3>Certificate of Honor</h3><p>San Francisco Board of Supervisors, for distinction, merit and outstanding service to District 2 and the City and County of San Francisco.</p></div>
+          <div class="honor"><div class="y">May 2026</div><h3>UIC Barcelona – UC Berkeley Scholarship</h3><p>Competitive scholarship from Universitat Internacional de Catalunya for an academic and research exchange at UC Berkeley.</p></div>
+        </div>
+        <div>
+          <div class="honor"><div class="y">Oct 2026</div><h3>Society for Consumer Psychology</h3><p>Member of the international academic society for consumer psychology research.</p></div>
+          <div class="honor"><div class="y">Jun 2026</div><h3>Nova Talent</h3><p>Member of the selective global network for high-potential students and professionals.</p></div>
+          <div class="honor"><div class="y">Jun 2024</div><h3>C2 Proficiency in English</h3><p>University of Cambridge · score 221/230.</p></div>
+        </div>
+      </div>
+      <div class="langs">
+        <div class="lang"><b>Catalan</b><span>Native</span></div>
+        <div class="lang"><b>Spanish</b><span>Native</span></div>
+        <div class="lang"><b>English</b><span>Bilingual · C2</span></div>
+        <div class="lang"><b>French</b><span>Basic</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <p class="big">Based in <em>Madrid</em>, working with research teams in California.</p>
+    <small>© 2026 Pau Piqué Ayala</small>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var nav=document.querySelector('header.nav');
+  function onScroll(){nav.classList.toggle('scrolled',window.scrollY>8)}
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+  var io=new IntersectionObserver(function(entries){entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{rootMargin:'0px 0px -8% 0px'});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
