@@ -8,6 +8,6 @@ Regalo para Pau. Creada el 5 dic 2026 a partir de su perfil de LinkedIn (captura
 - Sin logos de instituciones ni foto. Se omitieron a propósito los ID de credenciales (Nova Talent, número de socio SCP).
 
 ## Pendiente
-- Enlace de LinkedIn y correo de contacto de Pau (no estaban en las capturas).
+- (Hecho 5 dic) Contacto: LinkedIn y email añadidos. Tema fijo en blanco y ajustes para iPhone.
 - Foto, si Pau quiere.
 - Dominio propio: añadir un archivo `CNAME` con el dominio y configurar el DNS.
