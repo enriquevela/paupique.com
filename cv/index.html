@@ -52,7 +52,7 @@ img{display:block;max-width:100%;height:auto}
 .piq{display:block;width:100%;height:auto}
 
 /* The stems of the p and the q run down the whole page. */
-.page{position:relative;overflow-x:clip;min-height:100vh;min-height:100svh}
+.page{position:relative;min-height:100vh;min-height:100svh}
 .page::before,.page::after{content:"";position:absolute;top:0;bottom:0;width:var(--stem);z-index:2;pointer-events:none}
 .page::before{left:0;background:var(--p)}
 .page::after{right:0;background:var(--q)}
@@ -103,7 +103,7 @@ button{font:inherit;color:inherit}
 .ios{position:fixed;z-index:20;left:0}
 .ios a{text-decoration:none;font-weight:680}
 .ios [aria-current] .a{fill:var(--paper);stroke:var(--paper)}
-@media (min-width:900px){
+@media (min-width:900px) and (min-height:501px){
   .ios{top:50%;transform:translateY(-50%);width:var(--stem)}
   .ios button,.ios .home{display:none}
   .ios li a{position:relative;display:flex;align-items:center;justify-content:center;height:46px}
@@ -112,20 +112,30 @@ button{font:inherit;color:inherit}
   .ios li a:hover>span,.ios li a:focus-visible>span{opacity:1;visibility:visible;transform:none}
   .ios li a:focus-visible{outline-offset:-4px}
 }
-@media (max-width:899px){
-  /* On a phone the way around is the bowl of the p, small enough to stay in the margin. */
+@media (max-width:899px),(max-height:500px){
+  /* On a phone, also lying down, the way around is the bowl of the p, small enough to stay in the margin. */
   .ios{bottom:calc(22px + env(safe-area-inset-bottom))}
   .ios button{display:block;position:relative;z-index:2;width:calc(var(--side) - 6px);max-width:40px;height:62px;padding:0;border:0;border-radius:0 31px 31px 0;background:var(--p);box-shadow:0 0 0 2.5px var(--paper)}
   .ios button::after{content:"";position:absolute;inset:-9px -8px -9px 0}
   .ios .now svg{width:23px;height:auto;margin:auto;transform:translateX(-2px)}
   .ios .now .a{fill:var(--paper);stroke:var(--paper)}
-  .ios-list{position:fixed;left:0;top:0;bottom:0;width:min(84vw,340px);padding:30px 22px 110px 34px;background:var(--p);display:flex;flex-direction:column;justify-content:flex-end;overflow:auto;visibility:hidden;transform:translateX(-101%);transition:transform .3s cubic-bezier(.2,.8,.2,1),visibility .3s}
+  .ios-list{position:fixed;left:0;top:0;bottom:0;width:min(84vw,340px);padding:30px 22px 110px 34px;background:var(--p);display:flex;flex-direction:column;overflow:auto;overscroll-behavior:contain;visibility:hidden;transform:translateX(-101%);transition:transform .3s cubic-bezier(.2,.8,.2,1),visibility .3s}
   .ios.open .ios-list{visibility:visible;transform:none}
+  .ios-list>:first-child{margin-top:auto}
   .ios-list .home{font-size:30px;letter-spacing:-.03em;padding:10px 0 14px}
   .ios li a{display:flex;align-items:center;gap:16px;min-height:52px;font-size:21px}
   .ios li svg.pr-i{width:38px;height:auto;flex:none}
 }
+@media (max-height:500px){
+  .ios-list{padding:10px 22px 10px 76px}
+  .ios-list .home{font-size:24px;padding:3px 0 5px}
+  .ios li a{min-height:44px}
+}
 @media print{.ios,.ctl{display:none}}
+
+/* A thumb needs more room than a word: the links on their own can be touched a little outside. */
+.mail,.in,.sub-end a{position:relative}
+.mail::after,.in::after,.sub-end a::after{content:"";position:absolute;inset:-8px -9px}
 
 /* The pages of the projects. The same letters: p on the left edge, q on the right edge, and
    in the middle, where the i goes, the visitor. */
@@ -270,20 +280,20 @@ button{font:inherit;color:inherit}
 <p class="line"><span>Madrid</span> <a href="mailto:paupique04@gmail.com">paupique04@gmail.com</a> <a href="https://www.linkedin.com/in/pau-pique-ayala/" rel="noopener">linkedin.com/in/pau-pique-ayala</a> <button class="quiet js-only" type="button" id="print">Print it or save it as a PDF</button></p>
 
 <section><h2>Research</h2><ul>
-  <li><h3>Stanford Graduate School of Business</h3><time>Aug 2026 to now</time><p>Research assistant and co-author, organizational behavior, with Brian S. Lowery and Şebnem Türe. <i>AI Job Insecurity: How Workers Think and Decide.</i> I lead the quantitative work on the Understanding America Study: secondary and longitudinal data, behavioral measures, future orientation and intertemporal choice.</p></li>
-  <li><h3>Haas School of Business, UC Berkeley</h3><time>Jun 2026 to now</time><p>Research assistant with Don A. Moore. <i>Human vs. AI: Rule Learning, Accuracy, and Confidence.</i> I developed the rule learning task.</p><p>Research assistant with Clayton R. Critcher. <i>Personalized Social Media Feedback: Motivation or Defensiveness?</i> I am developing the experimental design, measures and feedback materials.</p></li>
-  <li><h3>Stanford Social Media Lab</h3><time>Jun to Aug 2026</time><p>Research assistant with Anja Stevic and Sunny Xun Liu. <i>Intervening in the Digital Cycle: Adolescent Social Media Use and Self-Regulation.</i> I analyzed 222 episodes of digital use. Under review at New Media &amp; Society. Presented at New Directions in Social Media Research, University of Cambridge, December 2026.</p></li>
+  <li><h3>Stanford Graduate School of Business</h3><time>Aug 2026 to now</time><p>Research assistant and co-author, organizational behavior, with Brian&nbsp;S.&nbsp;Lowery and Şebnem&nbsp;Türe. <i>AI Job Insecurity: How Workers Think and Decide.</i> I lead the quantitative work on the Understanding America Study: secondary and longitudinal data, behavioral measures, future orientation and intertemporal choice.</p></li>
+  <li><h3>Haas School of Business, UC&nbsp;Berkeley</h3><time>Jun 2026 to now</time><p>Research assistant with Don&nbsp;A.&nbsp;Moore. <i>Human vs. AI: Rule Learning, Accuracy, and Confidence.</i> I developed the rule learning task.</p><p>Research assistant with Clayton&nbsp;R.&nbsp;Critcher. <i>Personalized Social Media Feedback: Motivation or Defensiveness?</i> I am developing the experimental design, measures and feedback materials.</p></li>
+  <li><h3>Stanford Social Media Lab</h3><time>Jun to Aug 2026</time><p>Research assistant with Anja&nbsp;Stevic and Sunny&nbsp;Xun&nbsp;Liu. <i>Intervening in the Digital Cycle: Adolescent Social Media Use and Self-Regulation.</i> I analyzed 222 episodes of digital use. Under review at New Media&nbsp;&amp;&nbsp;Society. Presented at New Directions in Social Media Research, University of Cambridge, December 2026.</p></li>
 </ul></section>
 
 <section><h2>Education</h2><ul>
   <li><h3>University of Navarra, Madrid</h3><time>2026 to 2028</time><p>MSc in Psychology. Elected class representative.</p></li>
-  <li><h3>University of California, Berkeley</h3><time>Jun to Aug 2026</time><p>Visiting student in psychology, on a UIC Barcelona–UC Berkeley Scholarship.</p></li>
+  <li><h3>University of California, Berkeley</h3><time>Jun to Aug 2026</time><p>Visiting student in psychology, on a UIC Barcelona–UC&nbsp;Berkeley Scholarship.</p></li>
   <li><h3>Universitat Internacional de Catalunya, Barcelona</h3><time>2022 to 2026</time><p>BSc in Psychology. Elected student council representative.</p></li>
   <li><h3>Institució Lleida, Lleida</h3><time>2010 to 2022</time><p>Science track. Research thesis, 10 out of 10.</p></li>
 </ul></section>
 
 <section><h2>Public life</h2><ul>
-  <li><h3>City and County of San Francisco</h3><time>Jun to Sep 2026</time><p>Legislative intern, office of Supervisor Stephen Sherrill, District 2. Research on housing and zoning, retail theft and major public events. Policy briefs and constituent services.</p></li>
+  <li><h3>City and County of San Francisco</h3><time>Jun to Sep 2026</time><p>Legislative intern, office of Supervisor Stephen&nbsp;Sherrill, District 2. Research on housing and zoning, retail theft and major public events. Policy briefs and constituent services.</p></li>
   <li><h3>Llotja Catalunya</h3><time>May 2025 to Sep 2026</time><p>Head of projects, board of directors. Conversations between young people and those who run politics, business and universities, among them one with Pere Aragonès, 132nd President of the Generalitat of Catalonia.</p></li>
   <li><h3>Dale Una Vuelta</h3><time>Dec 2023 to Jun 2026</time><p>Institutional partnerships for an NGO on the prevention of problematic pornography use.</p></li>
   <li><h3>Col·legi Major Pedralbes, Barcelona</h3><time>Sep 2023 to May 2025</time><p>Public programs manager. President of the solidarity commission, 2023 to 2024.</p></li>
@@ -296,9 +306,12 @@ button{font:inherit;color:inherit}
 
 <section><h2>Honors</h2><ul class="short">
   <li><p>Certificate of Honor, San Francisco Board of Supervisors</p><time>Aug 2026</time></li>
-  <li><p>UIC Barcelona–UC Berkeley Scholarship</p><time>May 2026</time></li>
-  <li><p>Member, Society for Consumer Psychology</p><time>Oct 2026</time></li>
-  <li><p>Member, Nova Talent</p><time>Jun 2026</time></li>
+  <li><p>UIC Barcelona–UC&nbsp;Berkeley Scholarship</p><time>May 2026</time></li>
+</ul></section>
+
+<section><h2>Memberships</h2><ul class="short">
+  <li><p>Society for Consumer Psychology</p><time>Oct 2026</time></li>
+  <li><p>Nova Talent</p><time>Jun 2026</time></li>
 </ul></section>
 
 <section><h2>Methods</h2><p>Experimental design, quantitative research, longitudinal and secondary data, behavioral measurement, content analysis, qualitative research, psychological assessment.</p></section>

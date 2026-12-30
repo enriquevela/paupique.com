@@ -52,7 +52,7 @@ img{display:block;max-width:100%;height:auto}
 .piq{display:block;width:100%;height:auto}
 
 /* The stems of the p and the q run down the whole page. */
-.page{position:relative;overflow-x:clip;min-height:100vh;min-height:100svh}
+.page{position:relative;min-height:100vh;min-height:100svh}
 .page::before,.page::after{content:"";position:absolute;top:0;bottom:0;width:var(--stem);z-index:2;pointer-events:none}
 .page::before{left:0;background:var(--p)}
 .page::after{right:0;background:var(--q)}
@@ -103,7 +103,7 @@ button{font:inherit;color:inherit}
 .ios{position:fixed;z-index:20;left:0}
 .ios a{text-decoration:none;font-weight:680}
 .ios [aria-current] .a{fill:var(--paper);stroke:var(--paper)}
-@media (min-width:900px){
+@media (min-width:900px) and (min-height:501px){
   .ios{top:50%;transform:translateY(-50%);width:var(--stem)}
   .ios button,.ios .home{display:none}
   .ios li a{position:relative;display:flex;align-items:center;justify-content:center;height:46px}
@@ -112,20 +112,30 @@ button{font:inherit;color:inherit}
   .ios li a:hover>span,.ios li a:focus-visible>span{opacity:1;visibility:visible;transform:none}
   .ios li a:focus-visible{outline-offset:-4px}
 }
-@media (max-width:899px){
-  /* On a phone the way around is the bowl of the p, small enough to stay in the margin. */
+@media (max-width:899px),(max-height:500px){
+  /* On a phone, also lying down, the way around is the bowl of the p, small enough to stay in the margin. */
   .ios{bottom:calc(22px + env(safe-area-inset-bottom))}
   .ios button{display:block;position:relative;z-index:2;width:calc(var(--side) - 6px);max-width:40px;height:62px;padding:0;border:0;border-radius:0 31px 31px 0;background:var(--p);box-shadow:0 0 0 2.5px var(--paper)}
   .ios button::after{content:"";position:absolute;inset:-9px -8px -9px 0}
   .ios .now svg{width:23px;height:auto;margin:auto;transform:translateX(-2px)}
   .ios .now .a{fill:var(--paper);stroke:var(--paper)}
-  .ios-list{position:fixed;left:0;top:0;bottom:0;width:min(84vw,340px);padding:30px 22px 110px 34px;background:var(--p);display:flex;flex-direction:column;justify-content:flex-end;overflow:auto;visibility:hidden;transform:translateX(-101%);transition:transform .3s cubic-bezier(.2,.8,.2,1),visibility .3s}
+  .ios-list{position:fixed;left:0;top:0;bottom:0;width:min(84vw,340px);padding:30px 22px 110px 34px;background:var(--p);display:flex;flex-direction:column;overflow:auto;overscroll-behavior:contain;visibility:hidden;transform:translateX(-101%);transition:transform .3s cubic-bezier(.2,.8,.2,1),visibility .3s}
   .ios.open .ios-list{visibility:visible;transform:none}
+  .ios-list>:first-child{margin-top:auto}
   .ios-list .home{font-size:30px;letter-spacing:-.03em;padding:10px 0 14px}
   .ios li a{display:flex;align-items:center;gap:16px;min-height:52px;font-size:21px}
   .ios li svg.pr-i{width:38px;height:auto;flex:none}
 }
+@media (max-height:500px){
+  .ios-list{padding:10px 22px 10px 76px}
+  .ios-list .home{font-size:24px;padding:3px 0 5px}
+  .ios li a{min-height:44px}
+}
 @media print{.ios,.ctl{display:none}}
+
+/* A thumb needs more room than a word: the links on their own can be touched a little outside. */
+.mail,.in,.sub-end a{position:relative}
+.mail::after,.in::after,.sub-end a::after{content:"";position:absolute;inset:-8px -9px}
 
 /* The pages of the projects. The same letters: p on the left edge, q on the right edge, and
    in the middle, where the i goes, the visitor. */
@@ -294,7 +304,7 @@ button{font:inherit;color:inherit}
   <p class="lede">People miss rules, and so does AI. I want to know which of them notices.</p>
   <div><h2>The question</h2><p>How well people and AI find a rule as it gets harder, and whether their confidence falls when their accuracy does.</p><p>There are no results on this page. The studies are running.</p></div>
   <div><h2>My part</h2><p>I developed the rule learning task, with a difficulty that changes step by step. I also worked on how it is run and on the way accuracy and confidence are measured and compared.</p></div>
-  <div><h2>With</h2><p><a href="https://haas.berkeley.edu/faculty/moore-don/" rel="noopener">Don A. Moore</a>, Lorraine Tyson Mitchell Chair in Leadership and Communication. Haas School of Business, University of California, Berkeley.</p><p>Since July 2026.</p></div>
+  <div><h2>With</h2><p><a href="https://haas.berkeley.edu/faculty/moore-don/" rel="noopener">Don&nbsp;A.&nbsp;Moore</a>, Lorraine Tyson Mitchell Chair in Leadership and Communication. Haas School of Business, University of California, Berkeley.</p><p>Since July 2026.</p></div>
   <div class="wide"><h2>The machine you played</h2><p>A few lines of code inside this page. There are 70 ways to pick four letters out of eight: it starts by believing in all of them, a little more in the simple ones, and drops those that stop fitting. The eight letters follow a classic design by Shepard, Hovland and Jenkins (1961). Neither is the task of the study.</p></div>
 </section>
 </main>
