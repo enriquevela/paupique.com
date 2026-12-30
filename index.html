@@ -1201,7 +1201,7 @@ safely('months', () => {
   const names = 'January February March April May June July August September October November December'.split(' ');
   const words = ['Nothing yet', 'One thing', 'Two at once', 'Three at once', 'Four at once', 'Five at once', 'Six at once', 'Seven at once'];
   const show = v => {
-    const y = 2022 + Math.floor((v + 6) / 12), m = (v + 6) % 12;
+    const y = 2023 + Math.floor((v + 6) / 12), m = (v + 6) % 12; // 0 is July 2023, one step per month
     let c = 0;
     for (const i of items) { const on = v >= i.a && v <= i.b; c += on; i.n.classList.toggle('dim', !on); }
     out.innerHTML = `<b>${names[m]} ${y}</b> ${words[c] || c + ' at once'}`;
