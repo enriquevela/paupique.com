@@ -97,7 +97,7 @@ button{font:inherit;color:inherit}
 .ios{position:fixed;z-index:20;left:0}
 .ios a{text-decoration:none;font-weight:680}
 .ios [aria-current] .a{fill:var(--paper);stroke:var(--paper)}
-@media (min-width:900px){
+@media (min-width:900px) and (min-height:501px){
   .ios{top:50%;transform:translateY(-50%);width:var(--stem)}
   .ios button,.ios .home{display:none}
   .ios li a{position:relative;display:flex;align-items:center;justify-content:center;height:46px}
@@ -106,18 +106,24 @@ button{font:inherit;color:inherit}
   .ios li a:hover>span,.ios li a:focus-visible>span{opacity:1;visibility:visible;transform:none}
   .ios li a:focus-visible{outline-offset:-4px}
 }
-@media (max-width:899px){
-  /* On a phone the way around is the bowl of the p, small enough to stay in the margin. */
+@media (max-width:899px),(max-height:500px){
+  /* On a phone, also lying down, the way around is the bowl of the p, small enough to stay in the margin. */
   .ios{bottom:calc(22px + env(safe-area-inset-bottom))}
   .ios button{display:block;position:relative;z-index:2;width:calc(var(--side) - 6px);max-width:40px;height:62px;padding:0;border:0;border-radius:0 31px 31px 0;background:var(--p);box-shadow:0 0 0 2.5px var(--paper)}
   .ios button::after{content:"";position:absolute;inset:-9px -8px -9px 0}
   .ios .now svg{width:23px;height:auto;margin:auto;transform:translateX(-2px)}
   .ios .now .a{fill:var(--paper);stroke:var(--paper)}
-  .ios-list{position:fixed;left:0;top:0;bottom:0;width:min(84vw,340px);padding:30px 22px 110px 34px;background:var(--p);display:flex;flex-direction:column;justify-content:flex-end;overflow:auto;visibility:hidden;transform:translateX(-101%);transition:transform .3s cubic-bezier(.2,.8,.2,1),visibility .3s}
+  .ios-list{position:fixed;left:0;top:0;bottom:0;width:min(84vw,340px);padding:30px 22px 110px 34px;background:var(--p);display:flex;flex-direction:column;overflow:auto;overscroll-behavior:contain;visibility:hidden;transform:translateX(-101%);transition:transform .3s cubic-bezier(.2,.8,.2,1),visibility .3s}
   .ios.open .ios-list{visibility:visible;transform:none}
+  .ios-list>:first-child{margin-top:auto}
   .ios-list .home{font-size:30px;letter-spacing:-.03em;padding:10px 0 14px}
   .ios li a{display:flex;align-items:center;gap:16px;min-height:52px;font-size:21px}
   .ios li svg.pr-i{width:38px;height:auto;flex:none}
+}
+@media (max-height:500px){
+  .ios-list{padding:10px 22px 10px 76px}
+  .ios-list .home{font-size:24px;padding:3px 0 5px}
+  .ios li a{min-height:44px}
 }
 @media print{.ios,.ctl{display:none}}
 
