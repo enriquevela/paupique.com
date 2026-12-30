@@ -52,7 +52,7 @@ img{display:block;max-width:100%;height:auto}
 .piq{display:block;width:100%;height:auto}
 
 /* The stems of the p and the q run down the whole page. */
-.page{position:relative;overflow-x:clip;min-height:100vh;min-height:100svh}
+.page{position:relative;min-height:100vh;min-height:100svh}
 .page::before,.page::after{content:"";position:absolute;top:0;bottom:0;width:var(--stem);z-index:2;pointer-events:none}
 .page::before{left:0;background:var(--p)}
 .page::after{right:0;background:var(--q)}
