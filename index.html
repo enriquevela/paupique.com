@@ -1,405 +1,1215 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Pau Piqué Ayala · Psychology Research</title>
-<meta name="description" content="Pau Piqué Ayala: psychology researcher working with faculty at Stanford GSB and Berkeley Haas on judgment, decision-making and social behavior. MSc Psychology, University of Navarra.">
-<meta name="author" content="Pau Piqué Ayala">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Pau Piqué Ayala · Psychology Research">
-<meta property="og:description" content="Research on judgment, decision-making and social behavior with faculty at Stanford GSB and Berkeley Haas.">
-<meta name="twitter:card" content="summary">
+<meta name="viewport" content="width=device-width,initial-scale=1,minimum-scale=1,viewport-fit=cover">
+<title>Pau Piqué · Social psychology and organizational behavior</title>
+<meta name="description" content="Pau Piqué studies how other people, AI and social media shape the way we judge, decide and behave. Research assistant at Stanford GSB and Berkeley Haas.">
 <meta name="theme-color" content="#ffffff">
-<meta name="color-scheme" content="light only">
-<meta name="format-detection" content="telephone=no">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='%23ff6a3d' d='M2 14h7v46H2z'/%3E%3Ccircle fill='%23ff6a3d' cx='20' cy='32' r='18'/%3E%3Cpath fill='%235b9bff' d='M55 14h7v46h-7z'/%3E%3Ccircle fill='%235b9bff' cx='44' cy='32' r='18'/%3E%3Cpath fill='%2324123a' d='M32 18.6a18 18 0 0 1 0 26.8a18 18 0 0 1 0-26.8z'/%3E%3Ccircle fill='%2324123a' cx='32' cy='9' r='6'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="assets/icono-180.49d0249f04.png">
+<link rel="canonical" href="https://enriquevela.github.io/paupique.com/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://enriquevela.github.io/paupique.com/">
+<meta property="og:title" content="Pau Piqué · Social psychology and organizational behavior"><meta property="og:description" content="Pau Piqué studies how other people, AI and social media shape the way we judge, decide and behave. Research assistant at Stanford GSB and Berkeley Haas.">
+<meta property="og:image" content="https://enriquevela.github.io/paupique.com/assets/compartir.4b2ff8998d.png"><meta name="twitter:card" content="summary_large_image">
+
+<link rel="preload" href="assets/pique-latin.92807f17db.woff2" as="font" type="font/woff2" crossorigin>
+<style>/* Jost with its a drawn like its q: a circle and a stem (see herramientas/tipografia.py). */
+@font-face{font-family:"Pique";src:url("assets/pique-latin.92807f17db.woff2") format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Pique";src:url("assets/pique-latin-ext.a9a16dc87c.woff2") format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F}
+
 :root{
-  color-scheme:light;
-  --paper:#ffffff; --paper-2:#f7f5f1; --ink:#1a1916; --ink-2:#4a463f; --muted:#7c776d;
-  --rule:#e7e3dc; --accent:#8a2318; --accent-soft:#f6ebe7;
-  --serif:"Newsreader",Georgia,"Times New Roman",serif;
-  --sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
-  --w:1080px;
+  --p:#ff6a3d; --q:#5b9bff; --k:#24123a; --paper:#fff;
+  --stem:clamp(10px,3.4vw,52px);
+  --side:clamp(22px,9.2vw,148px);
+  --f:"Pique","Futura","Avenir Next","Century Gothic",system-ui,sans-serif;
 }
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;background:var(--paper)}
-body{-webkit-tap-highlight-color:transparent;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
-a{color:inherit}
-::selection{background:var(--accent);color:var(--paper)}
-.wrap{max-width:var(--w);margin:0 auto;padding:0 28px}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smooth;background:var(--paper)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+body{margin:0;color:var(--k);background:var(--paper);font:430 19px/1.45 var(--f);overflow-x:clip;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;-webkit-tap-highlight-color:transparent}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,fieldset,legend{margin:0;padding:0;border:0;min-width:0}
+ul,ol{list-style:none}
+h1,h2,h3{font-weight:760;letter-spacing:-.03em;line-height:1}
+b,strong{font-weight:660}
+a{color:inherit;text-decoration-thickness:.09em;text-underline-offset:.16em;-webkit-text-decoration-skip:none;text-decoration-skip-ink:none}
+img{display:block;max-width:100%;height:auto}
+[tabindex="-1"]:focus{outline:none}
+:focus-visible{outline:3px solid var(--k);outline-offset:4px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.p{fill:var(--p)}.q{fill:var(--q)}.k{fill:var(--k)}
+.pale{opacity:.2}
+.edge{stroke:var(--paper);stroke-width:7;paint-order:stroke}
+.t{fill:var(--k);font-family:var(--f)}.t.b{font-weight:660}.t.w{font-weight:760;letter-spacing:-.03em}
+.paper{fill:var(--paper)}
+.tick{stroke:var(--k);stroke-width:1.5;fill:none}
+.lp,.lq{fill:none;stroke-width:1}.lp{stroke:var(--p)}.lq{stroke:var(--q)}
+.open{fill:none;stroke:var(--k)}
 
-/* nav */
-header.nav{position:sticky;top:0;padding-top:env(safe-area-inset-top);z-index:10;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .2s}
-header.nav.scrolled{border-bottom-color:var(--rule)}
-.nav-in{display:flex;align-items:center;justify-content:space-between;height:64px}
-.mark{font-family:var(--serif);font-size:20px;font-weight:500;text-decoration:none;letter-spacing:-.01em}
-.mark span{color:var(--accent)}
-nav ul{display:flex;gap:28px;list-style:none}
-nav a{font-size:13.5px;color:var(--ink-2);text-decoration:none;letter-spacing:.01em}
-nav a:hover{color:var(--accent)}
+/* The i that means and: two arcs and a dot, set like any other letter. */
+.i,.nw{white-space:nowrap}
+.i svg{height:.735em;width:auto;fill:currentColor;vertical-align:-.012em;margin:0 .19em}
+.piq{display:block;width:100%;height:auto}
 
-/* hero */
-.hero{padding-top:110px;padding-bottom:90px;border-bottom:1px solid var(--rule)}
-.eyebrow{font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin-bottom:28px}
-.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(46px,8vw,92px);line-height:1;letter-spacing:-.025em}
-.hero h1 em{font-style:italic;color:var(--ink-2)}
-.lede{font-family:var(--serif);font-size:clamp(21px,2.6vw,27px);line-height:1.4;color:var(--ink-2);max-width:760px;margin-top:34px}
-.lede strong{font-weight:500;color:var(--ink)}
-.affil{display:flex;flex-wrap:wrap;gap:10px 34px;margin-top:52px;padding-top:26px;border-top:1px solid var(--rule)}
-.affil div{font-size:13px;color:var(--muted)}
-.affil b{display:block;font-weight:500;color:var(--ink);font-size:14.5px}
+/* The stems of the p and the q run down the whole page. */
+.page{position:relative;overflow-x:clip;min-height:100vh;min-height:100svh}
+.page::before,.page::after{content:"";position:absolute;top:0;bottom:0;width:var(--stem);z-index:2;pointer-events:none}
+.page::before{left:0;background:var(--p)}
+.page::after{right:0;background:var(--q)}
 
-/* sections */
-section{padding:96px 0;border-bottom:1px solid var(--rule)}
-.sec-grid{display:grid;grid-template-columns:220px 1fr;gap:48px}
-.sec-label{font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);padding-top:10px}
-.sec-label .n{color:var(--accent);margin-right:8px}
-h2{font-family:var(--serif);font-weight:400;font-size:clamp(30px,4vw,42px);line-height:1.1;letter-spacing:-.015em;margin-bottom:36px}
-.prose p{font-family:var(--serif);font-size:20px;line-height:1.6;color:var(--ink-2);margin-bottom:20px;max-width:700px}
-.interests{display:flex;flex-wrap:wrap;gap:8px;margin-top:30px}
-.chip{font-size:12.5px;border:1px solid var(--rule);border-radius:100px;padding:5px 13px;color:var(--ink-2)}
+/* Figures: a fixed drawing underneath, a live one on top while it is near the screen. */
+.box{position:relative}
+.box svg,.box canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.on .still{visibility:hidden}
+.still.narrow{display:none}
+@media (max-width:899px){.still.wide{display:none}.still.narrow{display:block}}
+.off .ctl,.ctl.off{display:none!important}
+[hidden]{display:none!important}
 
-/* research */
-.projects{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--rule);border:1px solid var(--rule)}
-.proj{background:var(--paper);padding:32px 30px 30px;display:flex;flex-direction:column}
-.proj-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:16px}
-.inst{font-size:11.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
-.status{font-size:11.5px;color:var(--muted);white-space:nowrap}
-.status.live::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:#3f8f5a;margin-right:7px;vertical-align:1px}
-.proj h3{font-family:var(--serif);font-weight:500;font-size:23px;line-height:1.25;margin-bottom:12px}
-.proj p{font-size:14.5px;color:var(--ink-2);margin-bottom:18px}
-.proj .with{margin-top:auto;font-size:13px;color:var(--muted);padding-top:14px;border-top:1px dashed var(--rule)}
-.proj .with b{color:var(--ink);font-weight:500}
+/* Controls. The handle is the dot of the i. */
+.ctl label,.ctl legend{font-weight:660}
+.ctl .out{font-weight:430;margin-top:.3em;text-wrap:balance}
+input[type=range]{-webkit-appearance:none;appearance:none;display:block;width:100%;height:48px;margin:0;background:none;color:inherit;cursor:grab;touch-action:pan-y}
+input[type=range]:active{cursor:grabbing}
+input[type=range]::-webkit-slider-runnable-track{height:3px;background:currentColor}
+input[type=range]::-moz-range-track{height:3px;background:currentColor}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:34px;height:34px;margin-top:-15.5px;border:0;border-radius:50%;background:currentColor}
+input[type=range]::-moz-range-thumb{width:34px;height:34px;border:0;border-radius:50%;background:currentColor}
+input[type=range]:focus-visible{outline:none}
+input[type=range]:focus-visible::-webkit-slider-thumb{outline:3px solid currentColor;outline-offset:4px}
+input[type=range]:focus-visible::-moz-range-thumb{outline:3px solid currentColor;outline-offset:4px}
+.pick{display:flex;flex-wrap:wrap;align-content:flex-start;column-gap:1.3em}
+.pick label{display:inline-flex;align-items:center;gap:.45em;min-height:46px;cursor:pointer}
+.pick input{-webkit-appearance:none;appearance:none;flex:none;width:23px;height:23px;margin:0;border:2.5px solid var(--k);border-radius:50%;cursor:pointer}
+.pick input:checked{background:var(--k)}
+.pick .out{flex-basis:100%}
+button{font:inherit;color:inherit}
 
-/* timeline */
-.group{margin-bottom:56px}
-.group:last-child{margin-bottom:0}
-.group h4{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
-.item{display:grid;grid-template-columns:170px 1fr;gap:28px;padding:26px 0;border-top:1px solid var(--rule)}
-.when{font-size:13px;color:var(--muted);padding-top:4px}
-.when .place{display:block;margin-top:4px;font-size:12.5px}
-.item h3{font-family:var(--serif);font-weight:500;font-size:21px;line-height:1.3}
-.item .org{font-size:14.5px;color:var(--accent);margin:2px 0 10px}
-.item ul{list-style:none}
-.item li{font-size:14.5px;color:var(--ink-2);padding-left:18px;position:relative;margin-bottom:6px}
-.item li::before{content:"";position:absolute;left:0;top:11px;width:8px;height:1px;background:var(--muted)}
-.speakers{font-size:13.5px;color:var(--muted);margin-top:10px}
-.speakers b{color:var(--ink-2);font-weight:500}
+/* Links to the projects: two circles that come closer. */
+.go{display:inline-flex;align-items:center;gap:.55em;margin-top:1.1em;min-height:44px;font-size:clamp(21px,1.75vw,26px);line-height:1.15;font-weight:700;letter-spacing:-.02em;text-decoration:none}
+.go>span:last-child{text-decoration:underline;text-decoration-color:var(--p);text-decoration-thickness:.12em;text-underline-offset:.2em}
+.duo{position:relative;flex:none;display:block;width:50px;height:28px;--a:0px}
+.duo i,.duo b{position:absolute;top:0;width:28px;height:28px;border-radius:50%;transition:transform .35s cubic-bezier(.3,1.5,.5,1)}
+.duo i:nth-child(1){left:0;background:var(--p);transform:translateX(var(--a))}
+.duo i:nth-child(2){right:0;background:var(--q);transform:translateX(calc(var(--a)*-1))}
+.duo i:nth-child(3){left:0;clip-path:circle(50%);transform:translateX(var(--a))}
+.duo b{left:22px;background:var(--k);transform:translateX(calc(var(--a)*-2))}
+.go:hover .duo,.go:focus-visible .duo{--a:6px}
 
-/* honors */
-.cols{display:grid;grid-template-columns:1fr 1fr;gap:48px}
-.honor{padding:20px 0;border-top:1px solid var(--rule)}
-.honor .y{font-size:12.5px;color:var(--muted)}
-.honor h3{font-family:var(--serif);font-weight:500;font-size:19px;line-height:1.3;margin:2px 0 4px}
-.honor p{font-size:14px;color:var(--ink-2)}
-.langs{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule);margin-top:56px}
-.lang{background:var(--paper);padding:22px 20px}
-.lang b{font-family:var(--serif);font-weight:500;font-size:20px;display:block}
-.lang span{font-size:12.5px;color:var(--muted)}
-
-/* footer */
-footer{padding:96px 0 calc(40px + env(safe-area-inset-bottom));background:var(--paper-2)}
-footer .big{font-family:var(--serif);font-size:clamp(28px,4.4vw,44px);line-height:1.15;letter-spacing:-.01em;max-width:760px}
-footer .big em{color:var(--accent)}
-.contact{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px}
-.cbtn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 22px;border:1px solid var(--ink);border-radius:100px;text-decoration:none;font-size:15px;font-weight:500;transition:background .2s,color .2s}
-.cbtn svg{width:18px;height:18px;flex:none}
-.cbtn:hover{background:var(--ink);color:var(--paper)}
-.cbtn.primary{background:var(--ink);color:var(--paper)}
-.cbtn.primary:hover{background:var(--accent);border-color:var(--accent)}
-.foot-bottom{display:flex;justify-content:space-between;gap:20px;margin-top:80px;padding-top:24px;border-top:1px solid var(--rule);font-size:12.5px;color:var(--muted)}
-.foot-bottom a{text-decoration:none}
-.foot-bottom a:hover{color:var(--accent)}
-
-.reveal{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}
-.reveal.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
-
-@media (max-width:860px){
-  .sec-grid{grid-template-columns:1fr;gap:10px}
-  .projects,.cols{grid-template-columns:1fr}
-  .cols{gap:40px}
-  .langs{grid-template-columns:1fr 1fr}
-  nav ul{gap:18px}
+/* Seven sections, seven pairs: strangers at the top, almost one at the end. */
+.pr-i{display:block;overflow:visible}
+.pr-i .a{fill:none;stroke:var(--k);stroke-width:2}
+.pr-i .l{fill:var(--k)}
+.ios{position:fixed;z-index:20;left:0}
+.ios a{text-decoration:none;font-weight:680}
+.ios [aria-current] .a{fill:var(--paper);stroke:var(--paper)}
+@media (min-width:900px){
+  .ios{top:50%;transform:translateY(-50%);width:var(--stem)}
+  .ios button,.ios .home{display:none}
+  .ios li a{position:relative;display:flex;align-items:center;justify-content:center;height:46px}
+  .ios li svg.pr-i{width:calc(var(--stem)*.66);height:auto}
+  .ios li a>span{position:absolute;left:100%;top:0;height:100%;display:flex;align-items:center;padding:0 20px 0 4px;background:var(--p);white-space:nowrap;font-size:18px;opacity:0;visibility:hidden;transform:translateX(-10px);transition:opacity .15s,transform .15s,visibility .15s}
+  .ios li a:hover>span,.ios li a:focus-visible>span{opacity:1;visibility:visible;transform:none}
+  .ios li a:focus-visible{outline-offset:-4px}
 }
-section,footer{scroll-margin-top:64px}
-@media (max-width:620px){
-  .wrap{padding-left:max(20px,env(safe-area-inset-left));padding-right:max(20px,env(safe-area-inset-right))}
-  nav ul{gap:16px}
-  nav ul li.opt{display:none}
-  nav a{font-size:14px;padding:10px 0;display:block}
-  .mark{font-size:19px}
-  .hero{padding-top:64px;padding-bottom:56px}
-  .reveal{opacity:1;transform:none;transition:none}
-  .eyebrow{margin-bottom:20px;font-size:11px}
-  .hero h1{font-size:clamp(44px,13vw,60px)}
-  .lede{font-size:20px;margin-top:24px}
-  .affil{flex-direction:column;gap:14px;margin-top:40px}
-  section{padding:64px 0}
-  h2{font-size:30px;margin-bottom:28px}
-  .item{grid-template-columns:1fr;gap:6px;padding:22px 0}
-  .item h3{font-size:20px}
-  .proj{padding:24px 20px}
-  .proj h3{font-size:21px}
-  .proj-top{flex-direction:column;gap:4px;align-items:flex-start}
-  .prose p{font-size:18.5px}
-  .langs{margin-top:40px}
-  footer{padding-top:68px}
-  .contact{flex-direction:column}
-  .cbtn{justify-content:center;width:100%}
-  .foot-bottom{margin-top:56px}
+@media (max-width:899px){
+  /* On a phone the way around is the bowl of the p, small enough to stay in the margin. */
+  .ios{bottom:calc(22px + env(safe-area-inset-bottom))}
+  .ios button{display:block;position:relative;z-index:2;width:calc(var(--side) - 6px);max-width:40px;height:62px;padding:0;border:0;border-radius:0 31px 31px 0;background:var(--p);box-shadow:0 0 0 2.5px var(--paper)}
+  .ios button::after{content:"";position:absolute;inset:-9px -8px -9px 0}
+  .ios .now svg{width:23px;height:auto;margin:auto;transform:translateX(-2px)}
+  .ios .now .a{fill:var(--paper);stroke:var(--paper)}
+  .ios-list{position:fixed;left:0;top:0;bottom:0;width:min(84vw,340px);padding:30px 22px 110px 34px;background:var(--p);display:flex;flex-direction:column;justify-content:flex-end;overflow:auto;visibility:hidden;transform:translateX(-101%);transition:transform .3s cubic-bezier(.2,.8,.2,1),visibility .3s}
+  .ios.open .ios-list{visibility:visible;transform:none}
+  .ios-list .home{font-size:30px;letter-spacing:-.03em;padding:10px 0 14px}
+  .ios li a{display:flex;align-items:center;gap:16px;min-height:52px;font-size:21px}
+  .ios li svg.pr-i{width:38px;height:auto;flex:none}
 }
+@media print{.ios,.ctl{display:none}}
+
+.hero{position:relative;z-index:3;--slide:0px;touch-action:pan-y}
+.hero-fig{position:relative;aspect-ratio:1440/790;-webkit-user-select:none;user-select:none}
+.hp,.hq{position:absolute;top:0;width:54.861%;aspect-ratio:1;border-radius:50%}
+.hp{left:0;background:var(--p);transform:translateX(calc(var(--slide)*-1))}
+.hq{right:0;background:var(--q);transform:translateX(var(--slide))}
+.hq img{width:100%;height:100%;border-radius:50%;pointer-events:none;color:transparent}
+.hero .the-i{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.hero h1{letter-spacing:-.035em;line-height:.93}
+.hero-text{pointer-events:none}
+@media (min-width:900px){
+  .hero-text{position:absolute;left:9.6%;top:0;width:34.6%;height:100%;display:flex;flex-direction:column;justify-content:center;transform:translateX(calc(var(--slide)*-1))}
+  .hero h1{font-size:8.6vw;margin:0 0 1.9vw -.045em}
+  .hero-say p{font-size:max(17px,2.12vw);line-height:1.22;font-weight:520;letter-spacing:-.014em;text-wrap:pretty}
+  .hero-say .at{font-size:max(15px,1.46vw);line-height:1.36;font-weight:430;letter-spacing:0;margin-top:1.3vw}
+}
+@media (max-width:899px){
+  .hero h1{position:absolute;left:8.6vw;top:27.4vw;transform:translate(calc(var(--slide)*-1),-52%);font-size:13.3vw}
+  .hero-say{padding:7.5vw var(--side) 0}
+  .hero-say p{font-size:clamp(25px,6.9vw,44px);line-height:1.16;font-weight:500;letter-spacing:-.02em;text-wrap:pretty}
+  .hero-say .at{font-size:clamp(18px,4.8vw,26px);line-height:1.36;font-weight:430;letter-spacing:0;margin-top:.9em}
+}
+
+.say{padding:clamp(60px,6.6vw,104px) var(--side) clamp(56px,7vw,110px)}
+.say h2{font-size:clamp(28px,9.7vw,60px);line-height:1.02;letter-spacing:-.042em}
+/* p opens the quotation marks and q closes them. */
+.qo{color:var(--p);margin-right:.02em}.qc{color:var(--q);margin-left:.03em}
+@media (min-width:900px){.say h2{font-size:clamp(50px,6.1vw,104px)}}
+@media (max-width:899px){.say h2 .nw{display:block}}
+.say div{display:flex;align-items:flex-start;gap:clamp(20px,2.6vw,40px);margin-top:clamp(28px,3.4vw,54px)}
+.say div>span{flex:none;width:clamp(88px,10vw,156px)}
+.say p{font-size:clamp(23px,2.6vw,40px);line-height:1.2;letter-spacing:-.02em;font-weight:520;max-width:22em;text-wrap:pretty}
+
+.pr h2{letter-spacing:-.04em}
+.ask{font-weight:560;letter-spacing:-.025em;line-height:1.08;text-wrap:balance}
+.facts{max-width:35em;margin-top:1.1em;text-wrap:pretty}
+.ctl{font-size:20px;line-height:1.4}
+.bleed .box{aspect-ratio:1440/570}
+.pr2 .box{aspect-ratio:740/520;margin-right:calc(var(--side)*-1)}
+.pr3 .box{aspect-ratio:680/400;margin-left:calc(var(--side)*-1)}
+.pr4 .box{aspect-ratio:680/400;margin-right:calc(var(--side)*-1)}
+.cols{padding:clamp(30px,3.6vw,56px) var(--side) 0}
+.pr1 .ask{font-size:clamp(31px,4.5vw,70px)}
+.pr2 .ask{font-size:clamp(25px,2.35vw,36px)}
+.pr3 .ask,.pr4 .ask{font-size:clamp(24px,2vw,31px)}
+.pr2 h2{font-size:clamp(44px,5.9vw,92px)}
+.pr3 h2,.pr4 h2{font-size:clamp(38px,3.7vw,58px)}
+/* Where a jump lands: the title or the drawing, with a little air above. */
+.pr1{scroll-margin-top:clamp(18px,2.4vw,40px)}
+@media (min-width:900px){.pr2{scroll-margin-top:-6vw}.pr3,.pr4{scroll-margin-top:clamp(30px,3.6vw,60px)}.exp,.stu,.con{scroll-margin-top:0}}
+@media (max-width:899px){.pr2,.pr3,.pr4{scroll-margin-top:-48px}}
+@media (min-width:900px){
+  .cols{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4.4fr);grid-template-rows:auto 1fr;column-gap:6vw;align-items:start}
+  .cols .main{grid-area:1/1/3/2}
+  .cols .ctl,.cols .facts{grid-column:2}
+  .pr2 .ctl{margin-top:16px}
+  .pr2{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);column-gap:5vw;align-items:center;padding:clamp(90px,10vw,160px) var(--side) 0}
+  .pr2 .ask{margin-top:.9em}
+  .two{display:grid;grid-template-columns:1fr 1fr;column-gap:6vw;padding:clamp(90px,10vw,160px) var(--side) clamp(90px,9.4vw,150px)}
+  .two figure{margin:2.2vw 0 1.6vw}
+  .two .ctl{min-height:112px}
+}
+@media (max-width:899px){
+  .cols .main{margin:34px 0 0}
+  .pr2,.pr3,.pr4{padding:84px var(--side) 0}
+  .pr2{display:flex;flex-direction:column}
+  .pr2>div{display:contents}
+  .pr2 figure{order:1;margin:22px 0 18px}
+  .pr2 .ask{order:2}.pr2 .facts{order:3}.pr2 .go{order:4;align-self:flex-start}
+  .pr3 figure,.pr4 figure{margin:22px 0 18px}
+  .bleed .box{aspect-ratio:390/270}
+  .pr2 .box{aspect-ratio:354/250}
+  .pr3 .box,.pr4 .box{aspect-ratio:354/226}
+  .two .ctl{min-height:124px}
+  .two{padding-bottom:90px}
+}
+
+/* Experience: the ink of the p fills everything. */
+.exp{background:var(--p);padding:clamp(64px,6.4vw,104px) var(--side) clamp(64px,6.6vw,110px)}
+.exp h2,.stu h2,.con h2{font-size:clamp(54px,8.4vw,132px);letter-spacing:-.045em}
+.lead{text-wrap:balance;font-size:clamp(23px,2.35vw,36px);line-height:1.2;letter-spacing:-.018em;font-weight:520;margin-top:.5em}
+.when label{display:block;min-height:2.8em;text-wrap:balance}
+.years{position:relative;height:1.4em;font-size:17px}
+.years span{position:absolute;transform:translateX(-50%)}
+.when button{background:none;border:0;padding:0;min-height:44px;text-decoration:underline;text-underline-offset:.2em;text-decoration-thickness:2px;cursor:pointer;visibility:hidden}
+#month-out b{display:inline-block}
+.jobs h3{letter-spacing:-.04em;text-wrap:balance}
+.jobs li{transition:opacity .25s}
+.jobs .dim{opacity:.2}
+.jobs p{text-wrap:pretty}
+.stage img{width:100%;aspect-ratio:906/650;object-fit:cover;object-position:top;clip-path:url(#stage)}
+@media (min-width:900px){
+  .exp .head{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4.4fr);column-gap:6vw;align-items:end}
+  .jobs{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:26px;row-gap:clamp(24px,2.4vw,40px);margin-top:clamp(44px,5vw,80px)}
+  .jobs .a,.jobs .b{grid-column:1/-1;display:grid;grid-template-columns:subgrid;align-items:end}
+  .jobs .a h3,.jobs .b h3{grid-column:1/9}
+  .jobs .a p,.jobs .b p{grid-column:9/-1;padding-bottom:.5em}
+  .jobs .a h3{font-size:7.4vw;white-space:nowrap}
+  .jobs .b h3{font-size:5.9vw}
+  .jobs .c{grid-column:1/-1;display:grid;grid-template-columns:subgrid;align-items:center;margin:1vw 0 1.4vw}
+  .jobs .stage{grid-column:1/8;margin-left:-1vw}
+  .jobs .stage+div{grid-column:8/-1}
+  .jobs .c h3{font-size:5.6vw;margin-bottom:.3em}
+  .jobs .c p+p{margin-top:.8em}
+  .jobs .d{grid-column:span 4}
+  .jobs .d h3{font-size:clamp(24px,1.98vw,32px);letter-spacing:-.03em;margin-bottom:.35em}
+}
+@media (max-width:899px){
+  .when{margin-top:30px}
+  .jobs{margin-top:34px}
+  .jobs li+li{margin-top:30px}
+  .jobs .a h3{font-size:11.7vw}
+  .jobs .b h3,.jobs .c h3{font-size:10.6vw}
+  .jobs .d h3{font-size:27px;letter-spacing:-.025em}
+  .jobs p{margin-top:.5em}
+  .stage{margin-bottom:22px}
+}
+
+/* Studies: the ink of the q. */
+.stu{background:var(--q);padding:clamp(64px,6.4vw,104px) 0 clamp(64px,6.6vw,110px)}
+.stu h2,.places,.more{margin-left:var(--side);margin-right:var(--side)}
+.stu figure{position:relative}
+.stu .bleed .box{aspect-ratio:1440/440}
+.places b{display:block;font-size:1.32em;letter-spacing:-.02em}
+.more b{display:block}
+@media (min-width:900px){
+  .stu figure{margin-top:-1vw}
+  .places,.more{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:26px}
+  .places li{grid-column:span 3}
+  .more{margin-top:clamp(36px,3.6vw,60px)}
+  .more li{grid-column:span 3}
+}
+@media (max-width:899px){
+  .stu .bleed .box{aspect-ratio:390/132}
+  .stu figure{margin:20px 0 26px}
+  .places li+li,.more li+li{margin-top:18px}
+  .more{margin-top:34px}
+}
+
+/* Contact: both. */
+.con{padding-top:clamp(70px,7vw,112px)}
+.con .out{font-size:clamp(34px,4.5vw,70px);line-height:1;font-weight:760;letter-spacing:-.04em;margin:0;text-wrap:balance}
+.con .ctl label{display:block}
+.write{display:flex;flex-wrap:wrap;align-items:baseline;gap:.4em 3vw;padding:0 var(--side)}
+.mail{font-size:clamp(28px,5.5vw,92px);font-weight:760;letter-spacing:-.045em;line-height:1.15;text-decoration-color:var(--p);overflow-wrap:anywhere}
+.in{font-size:clamp(26px,2.9vw,46px);font-weight:760;letter-spacing:-.04em;line-height:1.3;text-decoration-color:var(--q)}
+@media (min-width:900px){
+  .meet{display:grid;grid-template-columns:59.7% minmax(0,1fr);column-gap:2.6vw;align-items:center;padding-right:var(--side)}
+  .con .box{aspect-ratio:860/470}
+  .con .ctl{display:flex;flex-direction:column;justify-content:center;min-height:20vw;padding-bottom:5vw}
+  .con .out{min-height:3em;display:flex;align-items:flex-end;margin-bottom:.35em}
+  .write{margin-top:3.4vw}
+}
+@media (max-width:899px){
+  .con .box{aspect-ratio:390/250}
+  .con .ctl{padding:26px var(--side) 0}
+  .con .out{min-height:2.05em}
+  .write{margin-top:38px}
+}
+.end{padding:clamp(50px,5vw,80px) var(--side) clamp(40px,4vw,64px);font-size:17px}
+.end p{max-width:44em}
+@media (max-width:899px){.end{padding-bottom:96px}}
 </style>
+<noscript><style>.ctl,.js-only,#go,#dots{display:none!important}</style></noscript>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><clipPath id="stage" clipPathUnits="objectBoundingBox"><path transform="scale(0.0011037527593818985 0.0015384615384615385)" d="M16 70h48v580h-48z"/><path transform="scale(0.0011037527593818985 0.0015384615384615385)" d="M16 310a240 240 0 1 1 480 0a240 240 0 1 1 -480 0z"/><path transform="scale(0.0011037527593818985 0.0015384615384615385)" d="M410 310a240 240 0 1 1 480 0a240 240 0 1 1 -480 0z"/><path transform="scale(0.0011037527593818985 0.0015384615384615385)" d="M842 70h48v580h-48z"/><path transform="scale(0.0011037527593818985 0.0015384615384615385)" d="M387.07 75.93a65.93 65.93 0 1 1 131.87 0a65.93 65.93 0 1 1 -131.87 0z"/></clipPath></svg>
+<nav class="ios" aria-label="Sections">
+  <button type="button" aria-expanded="false" aria-controls="ios-list"><span class="vh">Sections</span><span class="now"><svg class="pr-i" viewBox="0 0 38 20" aria-hidden="true"><circle class="a" cx="10" cy="10" r="9"/><circle class="a" cx="28" cy="10" r="9"/><path class="l" d=""/></svg></span></button>
+  <div class="ios-list" id="ios-list">
+    <a class="home" href="#top">Pau Piqué</a>
+    <ol>
+      <li><a href="#now-and-later"><svg class="pr-i" viewBox="0 0 38 20" aria-hidden="true"><circle class="a" cx="10" cy="10" r="9"/><circle class="a" cx="28" cy="10" r="9"/><path class="l" d=""/></svg><span>now<span class="i"><svg viewBox="0 0 236 680" aria-hidden="true"><path d="M118 230A273.51 273.51 0 0 1 118 680A273.51 273.51 0 0 1 118 230Z"/><circle cx="118" cy="98" r="98"/></svg><span class="vh"> and </span></span>later</span></a></li>
+      <li><a href="#person-and-machine"><svg class="pr-i" viewBox="0 0 38 20" aria-hidden="true"><circle class="a" cx="11.17" cy="10" r="9"/><circle class="a" cx="26.83" cy="10" r="9"/><path class="l" d="M19 5.56A9 9 0 0 1 19 14.44A9 9 0 0 1 19 5.56Z"/></svg><span>person<span class="i"><svg viewBox="0 0 236 680" aria-hidden="true"><path d="M118 230A273.51 273.51 0 0 1 118 680A273.51 273.51 0 0 1 118 230Z"/><circle cx="118" cy="98" r="98"/></svg><span class="vh"> and </span></span>machine</span></a></li>
+      <li><a href="#you-and-everyone-else"><svg class="pr-i" viewBox="0 0 38 20" aria-hidden="true"><circle class="a" cx="12.52" cy="10" r="9"/><circle class="a" cx="25.48" cy="10" r="9"/><path class="l" d="M19 3.75A9 9 0 0 1 19 16.25A9 9 0 0 1 19 3.75Z"/></svg><span>you<span class="i"><svg viewBox="0 0 236 680" aria-hidden="true"><path d="M118 230A273.51 273.51 0 0 1 118 680A273.51 273.51 0 0 1 118 230Z"/><circle cx="118" cy="98" r="98"/></svg><span class="vh"> and </span></span>everyone else</span></a></li>
+      <li><a href="#before-and-after"><svg class="pr-i" viewBox="0 0 38 20" aria-hidden="true"><circle class="a" cx="13.96" cy="10" r="9"/><circle class="a" cx="24.04" cy="10" r="9"/><path class="l" d="M19 2.54A9 9 0 0 1 19 17.46A9 9 0 0 1 19 2.54Z"/></svg><span>before<span class="i"><svg viewBox="0 0 236 680" aria-hidden="true"><path d="M118 230A273.51 273.51 0 0 1 118 680A273.51 273.51 0 0 1 118 230Z"/><circle cx="118" cy="98" r="98"/></svg><span class="vh"> and </span></span>after</span></a></li>
+      <li><a href="#experience"><svg class="pr-i" viewBox="0 0 38 20" aria-hidden="true"><circle class="a" cx="15.4" cy="10" r="9"/><circle class="a" cx="22.6" cy="10" r="9"/><path class="l" d="M19 1.75A9 9 0 0 1 19 18.25A9 9 0 0 1 19 1.75Z"/></svg><span>Experience</span></a></li>
+      <li><a href="#studies"><svg class="pr-i" viewBox="0 0 38 20" aria-hidden="true"><circle class="a" cx="16.84" cy="10" r="9"/><circle class="a" cx="21.16" cy="10" r="9"/><path class="l" d="M19 1.26A9 9 0 0 1 19 18.74A9 9 0 0 1 19 1.26Z"/></svg><span>Studies</span></a></li>
+      <li><a href="#contact"><svg class="pr-i" viewBox="0 0 38 20" aria-hidden="true"><circle class="a" cx="18.28" cy="10" r="9"/><circle class="a" cx="19.72" cy="10" r="9"/><path class="l" d="M19 1.03A9 9 0 0 1 19 18.97A9 9 0 0 1 19 1.03Z"/></svg><span>Contact</span></a></li>
+    </ol>
+  </div>
+</nav>
 
-<header class="nav" id="top">
-  <div class="wrap nav-in">
-    <a class="mark" href="#top">Pau Piqué<span>.</span></a>
-    <nav><ul>
-      <li class="opt"><a href="#about">About</a></li>
-      <li><a href="#research">Research</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li class="opt"><a href="#education">Education</a></li>
-      <li class="opt"><a href="#honors">Honors</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul></nav>
+<div class="page">
+<header class="hero" id="top" tabindex="-1">
+  <div class="hero-fig">
+    <div class="hp"></div>
+    <div class="hq"><img src="assets/pau-900.9845180671.webp" srcset="assets/pau-520.a5ca2e4e75.webp 520w, assets/pau-900.9845180671.webp 900w, assets/pau-1580.623d0d2b2a.webp 1580w" sizes="55vw" width="900" height="900" alt="Pau Piqué on stage, listening, with his notes and a microphone in his hands" draggable="false"></div>
+    <svg class="still the-i" viewBox="0 0 1440 790" aria-hidden="true"><path class="k" d="M720 170.5A395 395 0 0 1 720 619.5A395 395 0 0 1 720 170.5Z"/><ellipse class="k dot" cx="720" cy="70.36" rx="64.36" ry="64.36"/></svg>
+  </div>
+  <div class="hero-text">
+    <h1>Pau<br>Piqué</h1>
+    <div class="hero-say">
+      <p>I study how other people, AI and social media shape the way we judge, decide and behave.</p>
+      <p class="at">Research assistant at <b>Stanford GSB</b> and <b>Berkeley&nbsp;Haas</b>. MSc student in psychology, University of&nbsp;Navarra.</p>
+    </div>
   </div>
 </header>
+<script>(()=>{'use strict';
+// Geometry shared by the build (to pre-draw every figure) and the browser (to move it).
+// A letter is a circle and a stem. p looks right, q looks left. Where two circles
+// overlap there is a lens: the i, "and".
+
+const n = v => Math.round(v * 100) / 100;
+
+// Lens between circle 1 (left) and circle 2 (right), both centred on y.
+function lens(x1, r1, x2, r2, y) {
+  const d = x2 - x1;
+  if (d >= r1 + r2 || r1 <= 0 || r2 <= 0) return '';
+  if (d <= Math.abs(r1 - r2)) {
+    const [x, r] = r1 < r2 ? [x1, r1] : [x2, r2];
+    return `M${n(x)} ${n(y - r)}A${n(r)} ${n(r)} 0 1 1 ${n(x)} ${n(y + r)}A${n(r)} ${n(r)} 0 1 1 ${n(x)} ${n(y - r)}Z`;
+  }
+  const a = (r1 * r1 - r2 * r2 + d * d) / (2 * d);
+  const h = Math.sqrt(Math.max(0, r1 * r1 - a * a));
+  const x = x1 + a, big1 = a < 0 ? 1 : 0, big2 = d - a < 0 ? 1 : 0;
+  return `M${n(x)} ${n(y - h)}A${n(r1)} ${n(r1)} 0 ${big1} 1 ${n(x)} ${n(y + h)}A${n(r2)} ${n(r2)} 0 ${big2} 1 ${n(x)} ${n(y - h)}Z`;
+}
+
+// Half the height of that lens and where it sits.
+function chord(x1, r1, x2, r2) {
+  const d = x2 - x1;
+  const a = (r1 * r1 - r2 * r2 + d * d) / (2 * d);
+  return { x: x1 + a, h: Math.sqrt(Math.max(0, r1 * r1 - a * a)) };
+}
+
+// The dot of the i: tangent to both letters, its top at `top`.
+function dot(x1, x2, R, y, top) {
+  const e = (x2 - x1) / 2, t = y - top;
+  const r = (e * e + t * t - R * R) / (2 * (R + t));
+  return { x: (x1 + x2) / 2, y: top + r, r };
+}
+
+function letter(kind, x, y, r, stem, drop, cls = '') {
+  const right = kind === 'q' || kind === 'd';
+  const up = kind === 'b' || kind === 'd';
+  const sx = right ? x + r - stem : x - r;
+  const y0 = up ? y - r - drop : y - r;
+  return `<g class="${cls || kind}"><path d="M${n(sx)} ${n(y0)}h${n(stem)}v${n(2 * r + drop)}h${n(-stem)}z"/><circle cx="${n(x)}" cy="${n(y)}" r="${n(r)}"/></g>`;
+}
+
+// One letter as a single outline: circle and stem already joined.
+// kind: p (looks right) q (looks left) b d (the same, standing on their heads).
+function glyph(kind, x, y, r, s, drop) {
+  const right = kind === 'q' || kind === 'd', up = kind === 'b' || kind === 'd';
+  const m = right ? 1 : -1, f = up ? -1 : 1;
+  const xo = x + m * r, xi = x + m * (r - s);
+  const t = Math.sqrt(Math.max(0, r * r - (r - s) * (r - s)));
+  const sweep = m * f > 0 ? 1 : 0;
+  return `M${n(xi)} ${n(y - f * r)}H${n(xo)}V${n(y + f * (r + drop))}H${n(xi)}V${n(y + f * t)}` +
+    `A${n(r)} ${n(r)} 0 1 ${sweep} ${n(xi)} ${n(y - f * t)}Z`;
+}
+
+const disc = (x, y, r) =>
+  `M${n(x - r)} ${n(y)}a${n(r)} ${n(r)} 0 1 1 ${n(2 * r)} 0a${n(r)} ${n(r)} 0 1 1 ${n(-2 * r)} 0z`;
+
+const mix = (a, b, t) => a + (b - a) * t;
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+const ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+
+// The same numbers every time: a drawing must not change between two visits.
+function seeded(seed) {
+  let a = seed >>> 0;
+  return () => {
+    a = (a + 0x6D2B79F5) >>> 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+// The first figure: p and q, as wide as the window. Where they overlap there is an i.
+// `gap` is 0 when they are together and 1 when they no longer touch.
+const HERO = { W: 1440, over: 140, H: 790 };
+const R = (HERO.W + HERO.over) / 4;
+const slide = gap => gap * (HERO.over / 2 + 40);
+
+const discsSVG = () =>
+  `<circle class="p" cx="${R}" cy="${R}" r="${R}"/><circle class="q" cx="${HERO.W - R}" cy="${R}" r="${R}"/>`;
+
+// The i: the lens, and a dot that rests on both letters. `hop` lifts it, `squash` flattens it.
+function iSVG({ gap = 0, hop = 0, squash = 0 } = {}) {
+  const s = slide(gap), x1 = R - s, x2 = HERO.W - R + s;
+  const d = dot(R, HERO.W - R, R, R, 6);
+  const rx = d.r * (1 + squash * .22), ry = d.r * (1 - squash * .22);
+  return `<path class="k" d="${lens(x1, R, x2, R, R)}"/>` +
+    `<ellipse class="k dot" cx="${n(d.x)}" cy="${n(d.y + d.r - ry - hop)}" rx="${n(rx)}" ry="${n(ry)}"/>`;
+}
+// p and q walk in from the two edges, meet, and the dot drops on the i. You can pull them
+// apart. They come back.
+(() => {
+  const el = document.querySelector('.hero');
+  const svg = el.querySelector('.the-i'), rest = svg.innerHTML;
+  const calm = matchMedia('(prefers-reduced-motion: reduce)');
+  let gap = 0, v = 0, hop = 0, u = 0, squash = 0, held = null, raf = 0, last = 0, landed = true, broken = false;
+  const draw = () => {
+    svg.innerHTML = iSVG({ gap: Math.max(-1, gap), hop, squash });
+    el.style.setProperty('--slide', (slide(gap) / HERO.W * 100).toFixed(3) + 'cqw');
+  };
+  const stop = () => { broken = true; svg.innerHTML = rest; el.style.removeProperty('--slide'); };
+  const tick = t => {
+    raf = 0;
+    try {
+      const dt = last ? Math.min(.032, (t - last) / 1000) : .016; last = t;
+      if (!held) { v += (-gap * 120 - v * 15) * dt; gap += v * dt; }
+      // Gravity for the dot: it can only stand while there is an i under it.
+      if (hop > 0 || u) { u -= 3400 * dt; hop += u * dt; if (hop <= 0) { hop = 0; squash = Math.min(1, -u / 1500); u = u < -420 ? -u * .34 : 0; } }
+      squash *= Math.exp(-dt * 13);
+      draw();
+      if (held || Math.abs(gap) > .0006 || Math.abs(v) > .004 || hop > 0 || u || squash > .01) raf = requestAnimationFrame(tick);
+      else { gap = v = squash = 0; last = 0; draw(); }
+    } catch (e) { stop(); console.warn('hero', e); }
+  };
+  const go = () => { if (!raf && !broken) { last = 0; raf = requestAnimationFrame(tick); } };
+
+  if (!calm.matches && scrollY < innerHeight && !document.hidden) { gap = 1.6; hop = 900; u = 0; try { draw(); go(); } catch (e) { stop(); } }
+
+  const box = el.querySelector('.hero-fig');
+  box.addEventListener('pointerdown', e => {
+    if (broken || calm.matches || e.button) return;
+    held = { x: e.clientX, y: e.clientY, g: gap, id: e.pointerId, side: e.clientX > innerWidth / 2 ? 1 : -1, moved: false };
+  });
+  addEventListener('pointermove', e => {
+    if (!held || e.pointerId !== held.id) return;
+    const dx = e.clientX - held.x;
+    if (!held.moved && Math.abs(dx) < 6) return;
+    if (!held.moved) { held.moved = true; el.classList.add('held'); }
+    gap = Math.max(-1.5, Math.min(1.9, held.g + held.side * dx / innerWidth * 9)); v = 0;
+    go();
+  });
+  const drop = e => {
+    if (!held || e.pointerId !== held.id) return;
+    const still = !held.moved;
+    held = null; el.classList.remove('held');
+    if (still) { if (hop === 0) u = 1050; hop = Math.max(hop, .1); }
+    go();
+  };
+  addEventListener('pointerup', drop);
+  addEventListener('pointercancel', drop);
+})();
+})();</script>
 
 <main>
-<div class="wrap hero">
-  <p class="eyebrow">Psychology · Judgment &amp; Decision-Making</p>
-  <h1>Pau <em>Piqué</em></h1>
-  <p class="lede">Psychology researcher studying <strong>how people judge, decide and behave in social contexts</strong>, and how those processes shape business, management and public life.</p>
-  <div class="affil">
-    <div><b>Stanford GSB</b>Research Assistant · Organizational Behavior</div>
-    <div><b>Berkeley Haas</b>Research Assistant · Management &amp; Marketing</div>
-    <div><b>University of Navarra</b>MSc in Psychology · Madrid</div>
+<section class="say">
+  <h2>In English, <span class="nw"><span class="qo">“</span>I<span class="qc">”</span> stands alone.</span><br>In Catalan, <span class="nw"><span class="qo">“</span>i<span class="qc">”</span> means <span class="qo">“</span>and.<span class="qc">”</span></span></h2>
+  <div><span><svg class="piq" viewBox="0 0 364 290" role="img" aria-label="p i q"><path class="p" d="M22 0H0V290H22V162.58A100 100 0 1 0 22 37.42Z"/><path class="q" d="M342 0H364V290H342V162.58A100 100 0 1 1 342 37.42Z"/><path class="k" d="M182 42.76A100 100 0 0 1 182 157.24A100 100 0 0 1 182 42.76Z"/><circle class="k" cx="182" cy="17.98" r="15.98"/></svg></span><p>The first three letters of my surname, and my whole subject. Nobody makes up their mind alone.</p></div>
+</section>
+
+<section class="pr pr1" id="now-and-later" tabindex="-1">
+  <h2 class="vh">now<span class="i"><svg viewBox="0 0 188 644" aria-hidden="true"><path d="M94 194A316.28 316.28 0 0 1 94 644A316.28 316.28 0 0 1 94 194Z"/><circle cx="94" cy="80" r="80"/></svg><span class="vh"> and </span></span>later</h2>
+  <figure data-fig="now" class="bleed">
+    <div class="box"><svg class="still wide" viewBox="0 0 1440 570" aria-hidden="true"><path class="q edge" d="M1159.92 163.98H1170.86V290.51H1159.92V251.43A54.66 54.66 0 1 1 1159.92 185.84Z"/><path class="paper" d="M1001.4 0H1092.36V506.11H1001.4z"/><path class="q edge" d="M1071.37 131.18H1088.86V333.63H1071.37V271.11A87.46 87.46 0 1 1 1071.37 166.17Z"/><path class="paper" d="M870.21 0H998.64V506.11H870.21z"/><path class="q edge" d="M970.16 93.7H995.14V382.91H970.16V293.6A124.94 124.94 0 1 1 970.16 143.68Z"/><path class="paper" d="M750.94 0H913.45V506.11H750.94z"/><path class="q edge" d="M878.15 59.63H909.95V427.71H878.15V314.04A159.01 159.01 0 1 1 878.15 123.23Z"/><path class="paper" d="M642.04 0H835.66V506.11H642.04z"/><path class="q edge" d="M794.14 28.52H832.16V468.61H794.14V332.71A190.12 190.12 0 1 1 794.14 104.57Z"/><path class="paper" d="M595.62 0H802.5V506.11H595.62z"/><path class="q edge" d="M758.32 15.25H799V486.05H758.32V340.67A203.38 203.38 0 1 1 758.32 96.61Z"/><circle class="p" cx="218.64" cy="218.64" r="218.64"/><path class="k" d="M415.67 123.86A218.64 218.64 0 0 1 415.67 313.42A203.38 203.38 0 0 1 415.67 123.86Z"/><text x="603.75" y="244.06" font-size="117.96" class="t w" text-anchor="middle">later</text><text x="214.27" y="245.97" font-size="126.81" class="t w" text-anchor="middle">now</text><text x="132.48" y="538.05" font-size="22.03" class="t" text-anchor="start">today</text><text x="132.48" y="565.15" font-size="22.03" class="t b" text-anchor="start">$100</text><path class="tick" d="M778.66 492.05V514.92"/><text x="799" y="538.05" font-size="22.03" class="t" text-anchor="end">1 year</text><text x="799" y="565.15" font-size="22.03" class="t b" text-anchor="end">$93</text><path class="tick" d="M894.05 433.71V514.92"/><text x="909.95" y="538.05" font-size="22.03" class="t" text-anchor="end">5 years</text><text x="909.95" y="565.15" font-size="22.03" class="t b" text-anchor="end">$73</text><path class="tick" d="M1080.11 339.63V514.92"/><text x="1088.86" y="538.05" font-size="22.03" class="t" text-anchor="end">20 years</text><text x="1088.86" y="565.15" font-size="22.03" class="t b" text-anchor="end">$40</text></svg><svg class="still narrow" viewBox="0 0 390 270" aria-hidden="true"><path class="q edge" d="M345.24 68.74H349.83V124.64H345.24V105.4A22.91 22.91 0 1 1 345.24 77.9Z"/><path class="paper" d="M297.61 0H344.24V223.6H297.61z"/><path class="q edge" d="M332.12 48.52H340.74V153.74H332.12V117.53A43.13 43.13 0 1 1 332.12 65.77Z"/><path class="paper" d="M263.52 0H333.67V223.6H263.52z"/><path class="q edge" d="M316.84 25H330.17V187.61H316.84V131.64A66.65 66.65 0 1 1 316.84 51.66Z"/><path class="paper" d="M236.56 0H325.31V223.6H236.56z"/><path class="q edge" d="M304.76 6.39H321.81V214.39H304.76V142.8A85.26 85.26 0 1 1 304.76 40.5Z"/><circle class="p" cx="91.65" cy="91.65" r="91.65"/><path class="k" d="M168.01 40.96A91.65 91.65 0 0 1 168.01 142.34A85.26 85.26 0 0 1 168.01 40.96Z"/><text x="239.97" y="102.31" font-size="49.45" class="t w" text-anchor="middle">later</text><text x="93.48" y="103.11" font-size="53.16" class="t w" text-anchor="middle">now</text><text x="35.88" y="246.8" font-size="16" class="t" text-anchor="start">today</text><text x="35.88" y="266.48" font-size="16" class="t b" text-anchor="start">$100</text><path class="tick" d="M313.29 220.39V230"/><text x="321.81" y="246.8" font-size="16" class="t" text-anchor="end">1 year</text><text x="321.81" y="266.48" font-size="16" class="t b" text-anchor="end">$93</text></svg></div>
+  </figure>
+  <div class="cols">
+    <div class="ctl" data-for="now">
+      <label for="k">How fast does later shrink?</label>
+      <input type="range" id="k" min="0" max="100" value="37">
+      <p class="out" id="k-out" aria-live="polite">$100 in five years feels like <b>$73</b> today. Now and later still touch.</p>
+    </div>
+    <div class="main">
+      <p class="ask">When AI makes a job feel uncertain, what happens to the future people plan for?</p>
+      <a class="go" href="now-and-later/"><span class="duo" aria-hidden="true"><i></i><i></i><i><b></b></i></span><span>Make twelve choices</span></a>
+    </div>
+    <p class="facts"><b>AI Job Insecurity: How Workers Think and Decide.</b> Research assistant and co-author with <b>Brian S. Lowery</b> and <b>Şebnem Türe</b>, organizational behavior, Stanford GSB. I lead the quantitative work on the Understanding America Study, a panel of some 15,000 people across the United States. August 2026 to now.</p>
   </div>
+</section>
+
+<section class="pr pr2" id="person-and-machine" tabindex="-1">
+  <div>
+    <h2>person<span class="i"><svg viewBox="0 0 188 644" aria-hidden="true"><path d="M94 194A316.28 316.28 0 0 1 94 644A316.28 316.28 0 0 1 94 194Z"/><circle cx="94" cy="80" r="80"/></svg><span class="vh"> and </span></span>machine</h2>
+    <p class="ask">Give a person and an AI the same clues. Who finds the rule, and who knows when they haven’t?</p>
+    <p class="facts"><b>Human vs. AI: Rule Learning, Accuracy, and Confidence.</b> With <b>Don A. Moore</b>, Berkeley Haas. I built the task: rules of graded difficulty, learned from examples, so that accuracy and confidence can be compared side by side. July 2026 to now.</p>
+    <a class="go" href="person-and-machine/"><span class="duo" aria-hidden="true"><i></i><i></i><i><b></b></i></span><span>Play against a machine</span></a>
+  </div>
+  <figure data-fig="machine">
+    <div class="box"><svg class="still wide" viewBox="0 0 740 520" aria-hidden="true"><circle class="p pale" cx="207.87" cy="208.87" r="207.87"/><path class="p" d="M0 1h41.57V520h-41.57z"/><path class="p" d="M41.57 84.15A207.87 207.87 0 1 0 374.16 84.15Z"/><path class="q pale" d="M476.17 4.2H740v8.95H476.17zM435.81 20.19H740v8.95H435.81zM410.02 36.18H740v8.95H410.02zM390.58 52.17H740v8.95H390.58zM375.14 68.16H740v8.95H375.14zM362.58 84.15H740v8.95H362.58zM352.3 100.14H740v8.95H352.3zM343.94 116.13H740v8.95H343.94zM337.24 132.11H740v8.95H337.24zM332.03 148.1H740v8.95H332.03z"/><path class="q" d="M328.21 164.09H740v8.95H328.21zM325.7 180.08H740v8.95H325.7zM324.44 196.07H740v8.95H324.44zM324.41 212.06H740v8.95H324.41zM325.62 228.05H740v8.95H325.62zM328.09 244.04H740v8.95H328.09zM331.86 260.03H740v8.95H331.86zM337 276.02H740v8.95H337zM343.64 292.01H740v8.95H343.64zM351.93 308H740v8.95H351.93zM362.13 323.99H740v8.95H362.13zM374.58 339.98H740v8.95H374.58zM389.9 355.97H740v8.95H389.9zM409.14 371.96H740v8.95H409.14zM434.6 387.95H740v8.95H434.6zM473.93 403.94H740v8.95H473.93z"/><path class="k" d="M328.21 164.09H411.79v8.95H328.21zM325.7 180.08H414.3v8.95H325.7zM324.44 196.07H415.56v8.95H324.44zM324.41 212.06H415.59v8.95H324.41zM325.62 228.05H414.38v8.95H325.62zM328.09 244.04H411.91v8.95H328.09zM331.86 260.03H408.14v8.95H331.86zM337 276.02H403v8.95H337zM343.64 292.01H396.36v8.95H343.64zM351.93 308H388.07v8.95H351.93zM362.13 323.99H377.87v8.95H362.13z"/><text class="t w" x="195.39" y="130.71" font-size="41.57" text-anchor="middle">80%</text></svg><svg class="still narrow" viewBox="0 0 354 250" aria-hidden="true"><circle class="p pale" cx="99.44" cy="100.44" r="99.44"/><path class="p" d="M0 1h19.89V250h-19.89z"/><path class="p" d="M19.89 40.78A99.44 99.44 0 1 0 178.99 40.78Z"/><path class="q pale" d="M227.79 2.53H354v4.28H227.79zM208.48 10.18H354v4.28H208.48zM196.14 17.83H354v4.28H196.14zM186.85 25.48H354v4.28H186.85zM179.46 33.13H354v4.28H179.46zM173.45 40.78H354v4.28H173.45zM168.53 48.42H354v4.28H168.53zM164.53 56.07H354v4.28H164.53zM161.33 63.72H354v4.28H161.33zM158.84 71.37H354v4.28H158.84z"/><path class="q" d="M157.01 79.02H354v4.28H157.01zM155.81 86.67H354v4.28H155.81zM155.2 94.32H354v4.28H155.2zM155.19 101.97H354v4.28H155.19zM155.77 109.62H354v4.28H155.77zM156.95 117.27H354v4.28H156.95zM158.75 124.92H354v4.28H158.75zM161.21 132.56H354v4.28H161.21zM164.39 140.21H354v4.28H164.39zM168.36 147.86H354v4.28H168.36zM173.23 155.51H354v4.28H173.23zM179.19 163.16H354v4.28H179.19zM186.52 170.81H354v4.28H186.52zM195.72 178.46H354v4.28H195.72zM207.9 186.11H354v4.28H207.9zM226.72 193.76H354v4.28H226.72z"/><path class="k" d="M157.01 79.02H196.99v4.28H157.01zM155.81 86.67H198.19v4.28H155.81zM155.2 94.32H198.8v4.28H155.2zM155.19 101.97H198.81v4.28H155.19zM155.77 109.62H198.23v4.28H155.77zM156.95 117.27H197.05v4.28H156.95zM158.75 124.92H195.25v4.28H158.75zM161.21 132.56H192.79v4.28H161.21zM164.39 140.21H189.61v4.28H164.39zM168.36 147.86H185.64v4.28H168.36zM173.23 155.51H180.77v4.28H173.23z"/><text class="t w" x="93.47" y="67.66" font-size="24" text-anchor="middle">80%</text></svg></div>
+    <div class="ctl" data-for="machine">
+      <label for="sure">How sure are you?</label>
+      <input type="range" id="sure" min="0" max="100" step="5" value="80">
+      <p class="out" id="sure-out" aria-live="polite">Say you are <b>80% sure</b>, ten times over. You should be right eight times.</p>
+    </div>
+  </figure>
+</section>
+
+<div class="two">
+<section class="pr pr3" id="you-and-everyone-else" tabindex="-1">
+  <h2>you<span class="i"><svg viewBox="0 0 188 644" aria-hidden="true"><path d="M94 194A316.28 316.28 0 0 1 94 644A316.28 316.28 0 0 1 94 194Z"/><circle cx="94" cy="80" r="80"/></svg><span class="vh"> and </span></span>everyone else</h2>
+  <figure data-fig="everyone">
+    <div class="box"><svg class="still wide" viewBox="0 0 680 400" aria-hidden="true"><circle class="p" cx="173.4" cy="173.4" r="173.4"/><path class="q" d="M405.63 0H408.92V46.64H405.63V22.63A13.72 13.72 0 1 1 405.63 4.8ZM441.69 0H444.98V46.64H441.69V22.63A13.72 13.72 0 1 1 441.69 4.8ZM477.75 0H481.04V46.64H477.75V22.63A13.72 13.72 0 1 1 477.75 4.8ZM513.81 0H517.1V46.64H513.81V22.63A13.72 13.72 0 1 1 513.81 4.8ZM549.87 0H553.16V46.64H549.87V22.63A13.72 13.72 0 1 1 549.87 4.8ZM585.93 0H589.22V46.64H585.93V22.63A13.72 13.72 0 1 1 585.93 4.8ZM621.99 0H625.28V46.64H621.99V22.63A13.72 13.72 0 1 1 621.99 4.8ZM658.05 0H661.34V46.64H658.05V22.63A13.72 13.72 0 1 1 658.05 4.8ZM424.28 57.14H427.58V103.79H424.28V79.78A13.72 13.72 0 1 1 424.28 61.95ZM460.34 57.14H463.64V103.79H460.34V79.78A13.72 13.72 0 1 1 460.34 61.95ZM496.4 57.14H499.7V103.79H496.4V79.78A13.72 13.72 0 1 1 496.4 61.95ZM532.46 57.14H535.76V103.79H532.46V79.78A13.72 13.72 0 1 1 532.46 61.95ZM568.53 57.14H571.82V103.79H568.53V79.78A13.72 13.72 0 1 1 568.53 61.95ZM604.59 57.14H607.88V103.79H604.59V79.78A13.72 13.72 0 1 1 604.59 61.95ZM640.65 57.14H643.94V103.79H640.65V79.78A13.72 13.72 0 1 1 640.65 61.95ZM676.71 57.14H680V103.79H676.71V79.78A13.72 13.72 0 1 1 676.71 61.95ZM405.63 114.29H408.92V160.93H405.63V136.92A13.72 13.72 0 1 1 405.63 119.09ZM441.69 114.29H444.98V160.93H441.69V136.92A13.72 13.72 0 1 1 441.69 119.09ZM477.75 114.29H481.04V160.93H477.75V136.92A13.72 13.72 0 1 1 477.75 119.09ZM513.81 114.29H517.1V160.93H513.81V136.92A13.72 13.72 0 1 1 513.81 119.09ZM549.87 114.29H553.16V160.93H549.87V136.92A13.72 13.72 0 1 1 549.87 119.09ZM585.93 114.29H589.22V160.93H585.93V136.92A13.72 13.72 0 1 1 585.93 119.09ZM621.99 114.29H625.28V160.93H621.99V136.92A13.72 13.72 0 1 1 621.99 119.09ZM658.05 114.29H661.34V160.93H658.05V136.92A13.72 13.72 0 1 1 658.05 119.09ZM460.34 171.43H463.64V218.07H460.34V194.06A13.72 13.72 0 1 1 460.34 176.23ZM496.4 171.43H499.7V218.07H496.4V194.06A13.72 13.72 0 1 1 496.4 176.23ZM532.46 171.43H535.76V218.07H532.46V194.06A13.72 13.72 0 1 1 532.46 176.23ZM568.53 171.43H571.82V218.07H568.53V194.06A13.72 13.72 0 1 1 568.53 176.23ZM604.59 171.43H607.88V218.07H604.59V194.06A13.72 13.72 0 1 1 604.59 176.23ZM640.65 171.43H643.94V218.07H640.65V194.06A13.72 13.72 0 1 1 640.65 176.23ZM676.71 171.43H680V218.07H676.71V194.06A13.72 13.72 0 1 1 676.71 176.23ZM405.63 228.57H408.92V275.22H405.63V251.21A13.72 13.72 0 1 1 405.63 233.37ZM441.69 228.57H444.98V275.22H441.69V251.21A13.72 13.72 0 1 1 441.69 233.37ZM477.75 228.57H481.04V275.22H477.75V251.21A13.72 13.72 0 1 1 477.75 233.37ZM513.81 228.57H517.1V275.22H513.81V251.21A13.72 13.72 0 1 1 513.81 233.37ZM549.87 228.57H553.16V275.22H549.87V251.21A13.72 13.72 0 1 1 549.87 233.37ZM585.93 228.57H589.22V275.22H585.93V251.21A13.72 13.72 0 1 1 585.93 233.37ZM621.99 228.57H625.28V275.22H621.99V251.21A13.72 13.72 0 1 1 621.99 233.37ZM658.05 228.57H661.34V275.22H658.05V251.21A13.72 13.72 0 1 1 658.05 233.37ZM424.28 285.71H427.58V332.36H424.28V308.35A13.72 13.72 0 1 1 424.28 290.52ZM460.34 285.71H463.64V332.36H460.34V308.35A13.72 13.72 0 1 1 460.34 290.52ZM496.4 285.71H499.7V332.36H496.4V308.35A13.72 13.72 0 1 1 496.4 290.52ZM532.46 285.71H535.76V332.36H532.46V308.35A13.72 13.72 0 1 1 532.46 290.52ZM568.53 285.71H571.82V332.36H568.53V308.35A13.72 13.72 0 1 1 568.53 290.52ZM604.59 285.71H607.88V332.36H604.59V308.35A13.72 13.72 0 1 1 604.59 290.52ZM640.65 285.71H643.94V332.36H640.65V308.35A13.72 13.72 0 1 1 640.65 290.52ZM676.71 285.71H680V332.36H676.71V308.35A13.72 13.72 0 1 1 676.71 290.52ZM405.63 342.86H408.92V389.5H405.63V365.49A13.72 13.72 0 1 1 405.63 347.66ZM441.69 342.86H444.98V389.5H441.69V365.49A13.72 13.72 0 1 1 441.69 347.66ZM477.75 342.86H481.04V389.5H477.75V365.49A13.72 13.72 0 1 1 477.75 347.66ZM513.81 342.86H517.1V389.5H513.81V365.49A13.72 13.72 0 1 1 513.81 347.66ZM549.87 342.86H553.16V389.5H549.87V365.49A13.72 13.72 0 1 1 549.87 347.66ZM585.93 342.86H589.22V389.5H585.93V365.49A13.72 13.72 0 1 1 585.93 347.66ZM621.99 342.86H625.28V389.5H621.99V365.49A13.72 13.72 0 1 1 621.99 347.66ZM658.05 342.86H661.34V389.5H658.05V365.49A13.72 13.72 0 1 1 658.05 347.66ZM424.28 171.43H427.58V218.07H424.28V194.06A13.72 13.72 0 1 1 424.28 176.23Z"/></svg><svg class="still narrow" viewBox="0 0 354 226" aria-hidden="true"><circle class="p" cx="90.27" cy="90.27" r="90.27"/><path class="q" d="M215.07 0H217.32V31.35H215.07V15.45A9.36 9.36 0 1 1 215.07 3.28ZM239.86 0H242.11V31.35H239.86V15.45A9.36 9.36 0 1 1 239.86 3.28ZM264.65 0H266.9V31.35H264.65V15.45A9.36 9.36 0 1 1 264.65 3.28ZM289.44 0H291.69V31.35H289.44V15.45A9.36 9.36 0 1 1 289.44 3.28ZM314.23 0H316.48V31.35H314.23V15.45A9.36 9.36 0 1 1 314.23 3.28ZM339.02 0H341.27V31.35H339.02V15.45A9.36 9.36 0 1 1 339.02 3.28ZM227.81 32.29H230.05V63.64H227.81V47.73A9.36 9.36 0 1 1 227.81 35.56ZM252.6 32.29H254.84V63.64H252.6V47.73A9.36 9.36 0 1 1 252.6 35.56ZM277.38 32.29H279.63V63.64H277.38V47.73A9.36 9.36 0 1 1 277.38 35.56ZM302.17 32.29H304.42V63.64H302.17V47.73A9.36 9.36 0 1 1 302.17 35.56ZM326.96 32.29H329.21V63.64H326.96V47.73A9.36 9.36 0 1 1 326.96 35.56ZM351.75 32.29H354V63.64H351.75V47.73A9.36 9.36 0 1 1 351.75 35.56ZM215.07 64.57H217.32V95.92H215.07V80.02A9.36 9.36 0 1 1 215.07 67.85ZM239.86 64.57H242.11V95.92H239.86V80.02A9.36 9.36 0 1 1 239.86 67.85ZM264.65 64.57H266.9V95.92H264.65V80.02A9.36 9.36 0 1 1 264.65 67.85ZM289.44 64.57H291.69V95.92H289.44V80.02A9.36 9.36 0 1 1 289.44 67.85ZM314.23 64.57H316.48V95.92H314.23V80.02A9.36 9.36 0 1 1 314.23 67.85ZM339.02 64.57H341.27V95.92H339.02V80.02A9.36 9.36 0 1 1 339.02 67.85ZM252.6 96.86H254.84V128.21H252.6V112.31A9.36 9.36 0 1 1 252.6 100.13ZM277.38 96.86H279.63V128.21H277.38V112.31A9.36 9.36 0 1 1 277.38 100.13ZM302.17 96.86H304.42V128.21H302.17V112.31A9.36 9.36 0 1 1 302.17 100.13ZM326.96 96.86H329.21V128.21H326.96V112.31A9.36 9.36 0 1 1 326.96 100.13ZM351.75 96.86H354V128.21H351.75V112.31A9.36 9.36 0 1 1 351.75 100.13ZM215.07 129.14H217.32V160.49H215.07V144.59A9.36 9.36 0 1 1 215.07 132.42ZM239.86 129.14H242.11V160.49H239.86V144.59A9.36 9.36 0 1 1 239.86 132.42ZM264.65 129.14H266.9V160.49H264.65V144.59A9.36 9.36 0 1 1 264.65 132.42ZM289.44 129.14H291.69V160.49H289.44V144.59A9.36 9.36 0 1 1 289.44 132.42ZM314.23 129.14H316.48V160.49H314.23V144.59A9.36 9.36 0 1 1 314.23 132.42ZM339.02 129.14H341.27V160.49H339.02V144.59A9.36 9.36 0 1 1 339.02 132.42ZM227.81 161.43H230.05V192.78H227.81V176.88A9.36 9.36 0 1 1 227.81 164.71ZM252.6 161.43H254.84V192.78H252.6V176.88A9.36 9.36 0 1 1 252.6 164.71ZM277.38 161.43H279.63V192.78H277.38V176.88A9.36 9.36 0 1 1 277.38 164.71ZM302.17 161.43H304.42V192.78H302.17V176.88A9.36 9.36 0 1 1 302.17 164.71ZM326.96 161.43H329.21V192.78H326.96V176.88A9.36 9.36 0 1 1 326.96 164.71ZM351.75 161.43H354V192.78H351.75V176.88A9.36 9.36 0 1 1 351.75 164.71ZM215.07 193.71H217.32V225.06H215.07V209.16A9.36 9.36 0 1 1 215.07 196.99ZM239.86 193.71H242.11V225.06H239.86V209.16A9.36 9.36 0 1 1 239.86 196.99ZM264.65 193.71H266.9V225.06H264.65V209.16A9.36 9.36 0 1 1 264.65 196.99ZM289.44 193.71H291.69V225.06H289.44V209.16A9.36 9.36 0 1 1 289.44 196.99ZM314.23 193.71H316.48V225.06H314.23V209.16A9.36 9.36 0 1 1 314.23 196.99ZM339.02 193.71H341.27V225.06H339.02V209.16A9.36 9.36 0 1 1 339.02 196.99ZM227.81 96.86H230.05V128.21H227.81V112.31A9.36 9.36 0 1 1 227.81 100.13Z"/></svg></div>
+    <fieldset class="ctl pick" data-for="everyone">
+      <legend class="vh">Who is the feedback about?</legend>
+      <label><input type="radio" name="who" value="0" checked>About everyone</label>
+      <label><input type="radio" name="who" value="1">About you</label>
+      <p class="out" id="who-out" aria-live="polite"><b>Most people</b> misjudge how long <b>they</b> spend on social media.</p>
+    </fieldset>
+  </figure>
+  <p class="ask">Does feedback about you move you, or does it make you defend yourself?</p>
+  <p class="facts"><b>Personalized Social Media Feedback: Motivation or Defensiveness?</b> With <b>Clayton R. Critcher</b>, Berkeley Haas. I am developing the design, the measures and the feedback itself for the first study. July 2026 to now.</p>
+  <a class="go" href="you-and-everyone-else/"><span class="duo" aria-hidden="true"><i></i><i></i><i><b></b></i></span><span>Get both kinds of feedback</span></a>
+</section>
+
+<section class="pr pr4" id="before-and-after" tabindex="-1">
+  <h2>before<span class="i"><svg viewBox="0 0 188 644" aria-hidden="true"><path d="M94 194A316.28 316.28 0 0 1 94 644A316.28 316.28 0 0 1 94 194Z"/><circle cx="94" cy="80" r="80"/></svg><span class="vh"> and </span></span>after</h2>
+  <figure data-fig="loop">
+    <div class="box"><svg class="still wide" viewBox="0 0 680 400" aria-hidden="true"><path class="lp" d="M266.31 194.53a52.05 52.05 0 1 1 104.11 0a52.05 52.05 0 1 1 -104.11 0M65.97 192.53a149.49 149.49 0 1 1 298.97 0a149.49 149.49 0 1 1 -298.97 0M211.75 201.74a78.98 78.98 0 1 1 157.96 0a78.98 78.98 0 1 1 -157.96 0M332.34 200.08a16.82 16.82 0 1 1 33.64 0a16.82 16.82 0 1 1 -33.64 0M65.9 200.11a150.04 150.04 0 1 1 300.07 0a150.04 150.04 0 1 1 -300.07 0M296.5 195.11a36.13 36.13 0 1 1 72.26 0a36.13 36.13 0 1 1 -72.26 0M253.88 203.59a57.31 57.31 0 1 1 114.62 0a57.31 57.31 0 1 1 -114.62 0M181.75 198.97a94.29 94.29 0 1 1 188.58 0a94.29 94.29 0 1 1 -188.58 0M329.05 204.77a18.81 18.81 0 1 1 37.62 0a18.81 18.81 0 1 1 -37.62 0M93.5 201.57a138.18 138.18 0 1 1 276.36 0a138.18 138.18 0 1 1 -276.36 0M295.39 193.61a35.45 35.45 0 1 1 70.9 0a35.45 35.45 0 1 1 -70.9 0M79.94 195.58a142.65 142.65 0 1 1 285.3 0a142.65 142.65 0 1 1 -285.3 0M292.97 196.55a38.36 38.36 0 1 1 76.73 0a38.36 38.36 0 1 1 -76.73 0M251.59 197.27a59.14 59.14 0 1 1 118.28 0a59.14 59.14 0 1 1 -118.28 0M121.18 195.11a124.58 124.58 0 1 1 249.16 0a124.58 124.58 0 1 1 -249.16 0M240.87 200.55a64.51 64.51 0 1 1 129.03 0a64.51 64.51 0 1 1 -129.03 0M331.6 198.53a19.27 19.27 0 1 1 38.55 0a19.27 19.27 0 1 1 -38.55 0M282.93 200.22a41.76 41.76 0 1 1 83.52 0a41.76 41.76 0 1 1 -83.52 0M111.99 195.27a127.34 127.34 0 1 1 254.67 0a127.34 127.34 0 1 1 -254.67 0M197.99 197.69a86.38 86.38 0 1 1 172.76 0a86.38 86.38 0 1 1 -172.76 0M59.09 194.89a154.29 154.29 0 1 1 308.59 0a154.29 154.29 0 1 1 -308.59 0M175.26 193.19a95.21 95.21 0 1 1 190.42 0a95.21 95.21 0 1 1 -190.42 0M213.72 203.68a77.2 77.2 0 1 1 154.41 0a77.2 77.2 0 1 1 -154.41 0M185.18 195.6a92.14 92.14 0 1 1 184.28 0a92.14 92.14 0 1 1 -184.28 0M203.68 206.02a81.39 81.39 0 1 1 162.79 0a81.39 81.39 0 1 1 -162.79 0M106.44 197.19a130.03 130.03 0 1 1 260.06 0a130.03 130.03 0 1 1 -260.06 0M319.98 203.44a25.1 25.1 0 1 1 50.21 0a25.1 25.1 0 1 1 -50.21 0M81.91 202.72a144.02 144.02 0 1 1 288.04 0a144.02 144.02 0 1 1 -288.04 0M226.23 204.67a69.75 69.75 0 1 1 139.5 0a69.75 69.75 0 1 1 -139.5 0M237.94 200.88a63.63 63.63 0 1 1 127.26 0a63.63 63.63 0 1 1 -127.26 0M254.41 194.14a56.98 56.98 0 1 1 113.96 0a56.98 56.98 0 1 1 -113.96 0M100.79 207.67a133.34 133.34 0 1 1 266.69 0a133.34 133.34 0 1 1 -266.69 0M187.93 206.42a88.9 88.9 0 1 1 177.79 0a88.9 88.9 0 1 1 -177.79 0M315 207.52a27.17 27.17 0 1 1 54.33 0a27.17 27.17 0 1 1 -54.33 0M319.83 198.26a24.14 24.14 0 1 1 48.28 0a24.14 24.14 0 1 1 -48.28 0M276.89 192.28a44.69 44.69 0 1 1 89.38 0a44.69 44.69 0 1 1 -89.38 0M255.34 195.81a55.95 55.95 0 1 1 111.91 0a55.95 55.95 0 1 1 -111.91 0M148.78 196.18a109.77 109.77 0 1 1 219.55 0a109.77 109.77 0 1 1 -219.55 0M228.21 202.99a68.49 68.49 0 1 1 136.98 0a68.49 68.49 0 1 1 -136.98 0M179.38 203.31a95.56 95.56 0 1 1 191.12 0a95.56 95.56 0 1 1 -191.12 0M135.61 205.35a114.91 114.91 0 1 1 229.82 0a114.91 114.91 0 1 1 -229.82 0M244.73 198.95a61.72 61.72 0 1 1 123.44 0a61.72 61.72 0 1 1 -123.44 0M279.45 196.28a44.62 44.62 0 1 1 89.24 0a44.62 44.62 0 1 1 -89.24 0M149.93 197.01a109.71 109.71 0 1 1 219.41 0a109.71 109.71 0 1 1 -219.41 0M232.06 201.91a68.93 68.93 0 1 1 137.86 0a68.93 68.93 0 1 1 -137.86 0M169.79 192.39a99.71 99.71 0 1 1 199.42 0a99.71 99.71 0 1 1 -199.42 0M200.32 205.38a82.43 82.43 0 1 1 164.85 0a82.43 82.43 0 1 1 -164.85 0M242.8 194.28a61.96 61.96 0 1 1 123.93 0a61.96 61.96 0 1 1 -123.93 0M253.51 194.89a56.38 56.38 0 1 1 112.75 0a56.38 56.38 0 1 1 -112.75 0M142.41 204.87a112.09 112.09 0 1 1 224.18 0a112.09 112.09 0 1 1 -224.18 0M81.4 201.08a144.73 144.73 0 1 1 289.46 0a144.73 144.73 0 1 1 -289.46 0M106.69 206.55a130.48 130.48 0 1 1 260.96 0a130.48 130.48 0 1 1 -260.96 0M60.94 197.25a152.46 152.46 0 1 1 304.92 0a152.46 152.46 0 1 1 -304.92 0M100.73 193.01a133.83 133.83 0 1 1 267.65 0a133.83 133.83 0 1 1 -267.65 0M69.18 194.95a147.9 147.9 0 1 1 295.8 0a147.9 147.9 0 1 1 -295.8 0M111.37 192.64a128.6 128.6 0 1 1 257.2 0a128.6 128.6 0 1 1 -257.2 0M213.26 203.94a76.63 76.63 0 1 1 153.27 0a76.63 76.63 0 1 1 -153.27 0M171.05 200.87a99.31 99.31 0 1 1 198.61 0a99.31 99.31 0 1 1 -198.61 0M217.15 207.75a75.43 75.43 0 1 1 150.87 0a75.43 75.43 0 1 1 -150.87 0M165.09 202.41a101.76 101.76 0 1 1 203.53 0a101.76 101.76 0 1 1 -203.53 0M315.56 192.59a26.91 26.91 0 1 1 53.82 0a26.91 26.91 0 1 1 -53.82 0M115.27 193.92a125.72 125.72 0 1 1 251.44 0a125.72 125.72 0 1 1 -251.44 0M65.6 203.03a149.98 149.98 0 1 1 299.96 0a149.98 149.98 0 1 1 -299.96 0M130.1 198.54a119.5 119.5 0 1 1 239 0a119.5 119.5 0 1 1 -239 0M168.66 196.18a98.53 98.53 0 1 1 197.06 0a98.53 98.53 0 1 1 -197.06 0M87.25 206.96a139.86 139.86 0 1 1 279.71 0a139.86 139.86 0 1 1 -279.71 0M166.03 202.33a102.02 102.02 0 1 1 204.04 0a102.02 102.02 0 1 1 -204.04 0M141.09 199.8a111.94 111.94 0 1 1 223.88 0a111.94 111.94 0 1 1 -223.88 0M301.85 196.32a34.22 34.22 0 1 1 68.44 0a34.22 34.22 0 1 1 -68.44 0M233.71 202.43a67.4 67.4 0 1 1 134.81 0a67.4 67.4 0 1 1 -134.81 0M96.22 194.62a135.66 135.66 0 1 1 271.31 0a135.66 135.66 0 1 1 -271.31 0M153.95 204.82a107.79 107.79 0 1 1 215.58 0a107.79 107.79 0 1 1 -215.58 0M148.08 194.56a111.07 111.07 0 1 1 222.14 0a111.07 111.07 0 1 1 -222.14 0M89.47 198.71a137.77 137.77 0 1 1 275.53 0a137.77 137.77 0 1 1 -275.53 0M336.95 200.64a16.25 16.25 0 1 1 32.5 0a16.25 16.25 0 1 1 -32.5 0M69.08 199.11a148.44 148.44 0 1 1 296.89 0a148.44 148.44 0 1 1 -296.89 0M191.44 192.58a87.4 87.4 0 1 1 174.79 0a87.4 87.4 0 1 1 -174.79 0M78.09 205.5a144.41 144.41 0 1 1 288.82 0a144.41 144.41 0 1 1 -288.82 0M64.4 197.87a151.45 151.45 0 1 1 302.91 0a151.45 151.45 0 1 1 -302.91 0M170.65 201.52a99.85 99.85 0 1 1 199.7 0a99.85 99.85 0 1 1 -199.7 0M82.78 199.03a141.82 141.82 0 1 1 283.64 0a141.82 141.82 0 1 1 -283.64 0M201.02 198.14a84.22 84.22 0 1 1 168.44 0a84.22 84.22 0 1 1 -168.44 0M265.48 201.19a52.17 52.17 0 1 1 104.34 0a52.17 52.17 0 1 1 -104.34 0M158.25 199.36a106.19 106.19 0 1 1 212.39 0a106.19 106.19 0 1 1 -212.39 0M105.42 201.51a130.45 130.45 0 1 1 260.89 0a130.45 130.45 0 1 1 -260.89 0M271.54 193.61a47.35 47.35 0 1 1 94.69 0a47.35 47.35 0 1 1 -94.69 0M89.79 203.39a138.81 138.81 0 1 1 277.62 0a138.81 138.81 0 1 1 -277.62 0M277.11 205.73a45.29 45.29 0 1 1 90.57 0a45.29 45.29 0 1 1 -90.57 0M317.98 199.71a25.6 25.6 0 1 1 51.2 0a25.6 25.6 0 1 1 -51.2 0M58.03 193.38a154.74 154.74 0 1 1 309.49 0a154.74 154.74 0 1 1 -309.49 0M176.15 200.32a96.92 96.92 0 1 1 193.84 0a96.92 96.92 0 1 1 -193.84 0M236.34 201.33a65.23 65.23 0 1 1 130.47 0a65.23 65.23 0 1 1 -130.47 0M303.09 199.97a32.73 32.73 0 1 1 65.47 0a32.73 32.73 0 1 1 -65.47 0M187.8 203.68a91.52 91.52 0 1 1 183.03 0a91.52 91.52 0 1 1 -183.03 0M136.35 201.64a115.41 115.41 0 1 1 230.83 0a115.41 115.41 0 1 1 -230.83 0M98.72 193.15a133.78 133.78 0 1 1 267.55 0a133.78 133.78 0 1 1 -267.55 0M102.77 196.92a132.58 132.58 0 1 1 265.16 0a132.58 132.58 0 1 1 -265.16 0M240.75 203.83a62.41 62.41 0 1 1 124.81 0a62.41 62.41 0 1 1 -124.81 0M184.7 201.02a92.49 92.49 0 1 1 184.99 0a92.49 92.49 0 1 1 -184.99 0M117.69 199.59a124.39 124.39 0 1 1 248.78 0a124.39 124.39 0 1 1 -248.78 0M329.8 194.07a18.65 18.65 0 1 1 37.3 0a18.65 18.65 0 1 1 -37.3 0M179.64 196.12a93.97 93.97 0 1 1 187.93 0a93.97 93.97 0 1 1 -187.93 0M164.57 199.63a101.67 101.67 0 1 1 203.35 0a101.67 101.67 0 1 1 -203.35 0M112.89 197.76a126.14 126.14 0 1 1 252.29 0a126.14 126.14 0 1 1 -252.29 0M54.99 201.72a156 156 0 1 1 312 0a156 156 0 1 1 -312 0M103.15 193.77a132.05 132.05 0 1 1 264.1 0a132.05 132.05 0 1 1 -264.1 0M223.76 196.02a72.27 72.27 0 1 1 144.54 0a72.27 72.27 0 1 1 -144.54 0M320.63 196.89a24.92 24.92 0 1 1 49.83 0a24.92 24.92 0 1 1 -49.83 0M143.05 201.99a111.81 111.81 0 1 1 223.62 0a111.81 111.81 0 1 1 -223.62 0M95.93 203.56a136.29 136.29 0 1 1 272.57 0a136.29 136.29 0 1 1 -272.57 0M156 202.13a106.8 106.8 0 1 1 213.61 0a106.8 106.8 0 1 1 -213.61 0M133.08 200a118.05 118.05 0 1 1 236.1 0a118.05 118.05 0 1 1 -236.1 0M207.44 197.49a81.6 81.6 0 1 1 163.19 0a81.6 81.6 0 1 1 -163.19 0M238.09 204.94a64.75 64.75 0 1 1 129.5 0a64.75 64.75 0 1 1 -129.5 0M133.51 197.39a117.67 117.67 0 1 1 235.34 0a117.67 117.67 0 1 1 -235.34 0M122.36 193.98a124.2 124.2 0 1 1 248.39 0a124.2 124.2 0 1 1 -248.39 0M264 203.63a52.36 52.36 0 1 1 104.71 0a52.36 52.36 0 1 1 -104.71 0M265.13 195.42a51.13 51.13 0 1 1 102.27 0a51.13 51.13 0 1 1 -102.27 0M319.04 199.85a25.5 25.5 0 1 1 51 0a25.5 25.5 0 1 1 -51 0M132.55 207.56a118.11 118.11 0 1 1 236.23 0a118.11 118.11 0 1 1 -236.23 0M319.84 198.45a24.73 24.73 0 1 1 49.46 0a24.73 24.73 0 1 1 -49.46 0M172.73 193.7a96.85 96.85 0 1 1 193.69 0a96.85 96.85 0 1 1 -193.69 0M212.32 207.38a79.29 79.29 0 1 1 158.58 0a79.29 79.29 0 1 1 -158.58 0M183.44 206.24a91.41 91.41 0 1 1 182.83 0a91.41 91.41 0 1 1 -182.83 0M194.87 200.6a86.55 86.55 0 1 1 173.1 0a86.55 86.55 0 1 1 -173.1 0M217.17 204.47a75.69 75.69 0 1 1 151.38 0a75.69 75.69 0 1 1 -151.38 0M298.39 193.11a34.71 34.71 0 1 1 69.42 0a34.71 34.71 0 1 1 -69.42 0M262.62 196.64a52.06 52.06 0 1 1 104.12 0a52.06 52.06 0 1 1 -104.12 0M170.33 201.08a99.21 99.21 0 1 1 198.43 0a99.21 99.21 0 1 1 -198.43 0M177.01 206.95a96.39 96.39 0 1 1 192.79 0a96.39 96.39 0 1 1 -192.79 0M176.67 204.83a95.85 95.85 0 1 1 191.71 0a95.85 95.85 0 1 1 -191.71 0M219.2 198.13a73.34 73.34 0 1 1 146.68 0a73.34 73.34 0 1 1 -146.68 0M167.59 195.16a99.97 99.97 0 1 1 199.93 0a99.97 99.97 0 1 1 -199.93 0M115.18 202.02a125.79 125.79 0 1 1 251.57 0a125.79 125.79 0 1 1 -251.57 0M88.66 204.92a139.34 139.34 0 1 1 278.69 0a139.34 139.34 0 1 1 -278.69 0M82.12 205.22a144.4 144.4 0 1 1 288.79 0a144.4 144.4 0 1 1 -288.79 0M210.94 197.4a77.42 77.42 0 1 1 154.85 0a77.42 77.42 0 1 1 -154.85 0M168.57 206a100.51 100.51 0 1 1 201.02 0a100.51 100.51 0 1 1 -201.02 0M179.81 196.78a92.91 92.91 0 1 1 185.83 0a92.91 92.91 0 1 1 -185.83 0M280.31 198.98a45.25 45.25 0 1 1 90.49 0a45.25 45.25 0 1 1 -90.49 0M62.87 192.41a151.93 151.93 0 1 1 303.87 0a151.93 151.93 0 1 1 -303.87 0M321.58 204.91a22.95 22.95 0 1 1 45.9 0a22.95 22.95 0 1 1 -45.9 0M107.29 198.32a128.96 128.96 0 1 1 257.91 0a128.96 128.96 0 1 1 -257.91 0M120.97 200.07a125.03 125.03 0 1 1 250.05 0a125.03 125.03 0 1 1 -250.05 0M155.11 203.14a106.09 106.09 0 1 1 212.18 0a106.09 106.09 0 1 1 -212.18 0M148.41 203.08a108.64 108.64 0 1 1 217.27 0a108.64 108.64 0 1 1 -217.27 0M299.3 198.69a34.27 34.27 0 1 1 68.54 0a34.27 34.27 0 1 1 -68.54 0M191.57 205.59a88.98 88.98 0 1 1 177.96 0a88.98 88.98 0 1 1 -177.96 0M183.13 205.98a92.51 92.51 0 1 1 185.02 0a92.51 92.51 0 1 1 -185.02 0M138.74 203.85a113.93 113.93 0 1 1 227.85 0a113.93 113.93 0 1 1 -227.85 0M152.96 206.77a107.44 107.44 0 1 1 214.89 0a107.44 107.44 0 1 1 -214.89 0M235.45 200.59a66.8 66.8 0 1 1 133.6 0a66.8 66.8 0 1 1 -133.6 0M201.15 205.9a82.6 82.6 0 1 1 165.2 0a82.6 82.6 0 1 1 -165.2 0M77.76 195.59a144.85 144.85 0 1 1 289.7 0a144.85 144.85 0 1 1 -289.7 0M298.13 199.01a35.4 35.4 0 1 1 70.81 0a35.4 35.4 0 1 1 -70.81 0M158.38 202.47a105.93 105.93 0 1 1 211.86 0a105.93 105.93 0 1 1 -211.86 0M110.71 207.47a128.17 128.17 0 1 1 256.34 0a128.17 128.17 0 1 1 -256.34 0M193.31 202.58a87.2 87.2 0 1 1 174.4 0a87.2 87.2 0 1 1 -174.4 0M91.25 196.69a139.6 139.6 0 1 1 279.19 0a139.6 139.6 0 1 1 -279.19 0M54.39 193.38a156 156 0 1 1 312 0a156 156 0 1 1 -312 0M77.15 207.25a146.27 146.27 0 1 1 292.54 0a146.27 146.27 0 1 1 -292.54 0M168.25 198.28a98.88 98.88 0 1 1 197.75 0a98.88 98.88 0 1 1 -197.75 0M150.79 199.17a107.38 107.38 0 1 1 214.75 0a107.38 107.38 0 1 1 -214.75 0M316.25 198.98a24.72 24.72 0 1 1 49.43 0a24.72 24.72 0 1 1 -49.43 0M160.59 199.64a102.51 102.51 0 1 1 205.01 0a102.51 102.51 0 1 1 -205.01 0M113.99 206.69a125.8 125.8 0 1 1 251.6 0a125.8 125.8 0 1 1 -251.6 0M258.32 206.42a54.69 54.69 0 1 1 109.39 0a54.69 54.69 0 1 1 -109.39 0M72.29 206.48a148.2 148.2 0 1 1 296.4 0a148.2 148.2 0 1 1 -296.4 0M325.44 197.34a22.07 22.07 0 1 1 44.14 0a22.07 22.07 0 1 1 -44.14 0M244.35 193.08a61.25 61.25 0 1 1 122.51 0a61.25 61.25 0 1 1 -122.51 0M249.51 203.98a60.22 60.22 0 1 1 120.44 0a60.22 60.22 0 1 1 -120.44 0M256.21 200.32a55.82 55.82 0 1 1 111.63 0a55.82 55.82 0 1 1 -111.63 0M210.67 196.99a78.84 78.84 0 1 1 157.69 0a78.84 78.84 0 1 1 -157.69 0M186.38 200.41a91.68 91.68 0 1 1 183.35 0a91.68 91.68 0 1 1 -183.35 0M270.67 201.55a47.3 47.3 0 1 1 94.61 0a47.3 47.3 0 1 1 -94.61 0M280.35 203.59a43.55 43.55 0 1 1 87.1 0a43.55 43.55 0 1 1 -87.1 0M288.87 204.02a39.02 39.02 0 1 1 78.05 0a39.02 39.02 0 1 1 -78.05 0M242.15 198.37a62.74 62.74 0 1 1 125.47 0a62.74 62.74 0 1 1 -125.47 0M77.37 193.82a146.58 146.58 0 1 1 293.15 0a146.58 146.58 0 1 1 -293.15 0M302.03 192.91a34.46 34.46 0 1 1 68.92 0a34.46 34.46 0 1 1 -68.92 0M66.43 205.83a149.95 149.95 0 1 1 299.91 0a149.95 149.95 0 1 1 -299.91 0M156.67 203.56a106.17 106.17 0 1 1 212.34 0a106.17 106.17 0 1 1 -212.34 0M228.74 197.86a68.34 68.34 0 1 1 136.68 0a68.34 68.34 0 1 1 -136.68 0M118.09 203.35a124.79 124.79 0 1 1 249.58 0a124.79 124.79 0 1 1 -249.58 0M253.04 197.38a58.94 58.94 0 1 1 117.89 0a58.94 58.94 0 1 1 -117.89 0M101.07 193.97a134.51 134.51 0 1 1 269.02 0a134.51 134.51 0 1 1 -269.02 0M153.56 196.48a107.49 107.49 0 1 1 214.98 0a107.49 107.49 0 1 1 -214.98 0M175.39 198.1a96.98 96.98 0 1 1 193.96 0a96.98 96.98 0 1 1 -193.96 0M147.66 193.32a109.67 109.67 0 1 1 219.33 0a109.67 109.67 0 1 1 -219.33 0M55.19 193.86a156 156 0 1 1 312 0a156 156 0 1 1 -312 0M57.05 195.28a154.36 154.36 0 1 1 308.73 0a154.36 154.36 0 1 1 -308.73 0M218.64 202.48a74.06 74.06 0 1 1 148.11 0a74.06 74.06 0 1 1 -148.11 0M333.44 199.59a18.03 18.03 0 1 1 36.07 0a18.03 18.03 0 1 1 -36.07 0M263.2 194.55a53.12 53.12 0 1 1 106.24 0a53.12 53.12 0 1 1 -106.24 0M141.74 193.96a113.77 113.77 0 1 1 227.54 0a113.77 113.77 0 1 1 -227.54 0M148.08 193.86a111.13 111.13 0 1 1 222.27 0a111.13 111.13 0 1 1 -222.27 0M101.66 203.36a134.2 134.2 0 1 1 268.41 0a134.2 134.2 0 1 1 -268.41 0M55.26 207.25a156 156 0 1 1 312 0a156 156 0 1 1 -312 0M165 201.57a101.17 101.17 0 1 1 202.35 0a101.17 101.17 0 1 1 -202.35 0M78.3 197.03a143.34 143.34 0 1 1 286.67 0a143.34 143.34 0 1 1 -286.67 0M185.97 197.47a91.59 91.59 0 1 1 183.18 0a91.59 91.59 0 1 1 -183.18 0M55.7 194.57a156 156 0 1 1 312 0a156 156 0 1 1 -312 0M73.24 203.27a148.71 148.71 0 1 1 297.43 0a148.71 148.71 0 1 1 -297.43 0M200.55 197.83a84.72 84.72 0 1 1 169.44 0a84.72 84.72 0 1 1 -169.44 0M289.81 196.29a39.45 39.45 0 1 1 78.9 0a39.45 39.45 0 1 1 -78.9 0M320.38 193.38a23.08 23.08 0 1 1 46.17 0a23.08 23.08 0 1 1 -46.17 0M232.53 204.3a68.53 68.53 0 1 1 137.06 0a68.53 68.53 0 1 1 -137.06 0M123.81 204.06a120.71 120.71 0 1 1 241.43 0a120.71 120.71 0 1 1 -241.43 0M115.68 194.65a126.48 126.48 0 1 1 252.96 0a126.48 126.48 0 1 1 -252.96 0M231.59 195.54a67.13 67.13 0 1 1 134.25 0a67.13 67.13 0 1 1 -134.25 0M137.06 193.19a116.78 116.78 0 1 1 233.56 0a116.78 116.78 0 1 1 -233.56 0M196.46 201.97a85.3 85.3 0 1 1 170.6 0a85.3 85.3 0 1 1 -170.6 0M259.74 194.7a55.24 55.24 0 1 1 110.49 0a55.24 55.24 0 1 1 -110.49 0M83.62 194.28a142.37 142.37 0 1 1 284.73 0a142.37 142.37 0 1 1 -284.73 0M322.88 196.4a21.75 21.75 0 1 1 43.5 0a21.75 21.75 0 1 1 -43.5 0M155.61 207.48a104.81 104.81 0 1 1 209.61 0a104.81 104.81 0 1 1 -209.61 0M125.48 205.15a122.07 122.07 0 1 1 244.14 0a122.07 122.07 0 1 1 -244.14 0M191.98 206.1a87.9 87.9 0 1 1 175.8 0a87.9 87.9 0 1 1 -175.8 0M269.42 197.42a47.91 47.91 0 1 1 95.83 0a47.91 47.91 0 1 1 -95.83 0M93.65 202.14a138.11 138.11 0 1 1 276.22 0a138.11 138.11 0 1 1 -276.22 0M136.29 202a115.92 115.92 0 1 1 231.84 0a115.92 115.92 0 1 1 -231.84 0M300.96 206.37a32.94 32.94 0 1 1 65.88 0a32.94 32.94 0 1 1 -65.88 0"/><path class="lq" d="M370.42 194.53a104.09 104.09 0 1 1 208.18 0a104.09 104.09 0 1 1 -208.18 0M364.94 192.53a76.16 76.16 0 1 1 152.31 0a76.16 76.16 0 1 1 -152.31 0M369.71 201.74a19.88 19.88 0 1 1 39.76 0a19.88 19.88 0 1 1 -39.76 0M365.97 200.08a125.07 125.07 0 1 1 250.15 0a125.07 125.07 0 1 1 -250.15 0M365.97 200.11a46.56 46.56 0 1 1 93.13 0a46.56 46.56 0 1 1 -93.13 0M368.75 195.11a136.97 136.97 0 1 1 273.93 0a136.97 136.97 0 1 1 -273.93 0M368.5 203.59a112.76 112.76 0 1 1 225.51 0a112.76 112.76 0 1 1 -225.51 0M370.33 198.97a98.29 98.29 0 1 1 196.57 0a98.29 98.29 0 1 1 -196.57 0M366.68 204.77a156 156 0 1 1 312 0a156 156 0 1 1 -312 0M369.86 201.57a139.36 139.36 0 1 1 278.72 0a139.36 139.36 0 1 1 -278.72 0M366.29 193.61a81.62 81.62 0 1 1 163.24 0a81.62 81.62 0 1 1 -163.24 0M365.24 195.58a91.6 91.6 0 1 1 183.2 0a91.6 91.6 0 1 1 -183.2 0M369.7 196.55a134.41 134.41 0 1 1 268.81 0a134.41 134.41 0 1 1 -268.81 0M369.87 197.27a41.22 41.22 0 1 1 82.44 0a41.22 41.22 0 1 1 -82.44 0M370.34 195.11a71.7 71.7 0 1 1 143.39 0a71.7 71.7 0 1 1 -143.39 0M369.89 200.55a70.35 70.35 0 1 1 140.7 0a70.35 70.35 0 1 1 -140.7 0M370.15 198.53a47.11 47.11 0 1 1 94.23 0a47.11 47.11 0 1 1 -94.23 0M366.45 200.22a67.06 67.06 0 1 1 134.11 0a67.06 67.06 0 1 1 -134.11 0M366.66 195.27a72.89 72.89 0 1 1 145.77 0a72.89 72.89 0 1 1 -145.77 0M370.74 197.69a26.74 26.74 0 1 1 53.47 0a26.74 26.74 0 1 1 -53.47 0M367.68 194.89a134.74 134.74 0 1 1 269.49 0a134.74 134.74 0 1 1 -269.49 0M365.68 193.19a33.36 33.36 0 1 1 66.73 0a33.36 33.36 0 1 1 -66.73 0M368.13 203.68a90.34 90.34 0 1 1 180.69 0a90.34 90.34 0 1 1 -180.69 0M369.46 195.6a84.71 84.71 0 1 1 169.42 0a84.71 84.71 0 1 1 -169.42 0M366.47 206.02a68.12 68.12 0 1 1 136.24 0a68.12 68.12 0 1 1 -136.24 0M366.51 197.19a134.56 134.56 0 1 1 269.12 0a134.56 134.56 0 1 1 -269.12 0M370.19 203.44a119.87 119.87 0 1 1 239.75 0a119.87 119.87 0 1 1 -239.75 0M369.95 202.72a53.61 53.61 0 1 1 107.22 0a53.61 53.61 0 1 1 -107.22 0M365.73 204.67a55.95 55.95 0 1 1 111.91 0a55.95 55.95 0 1 1 -111.91 0M365.2 200.88a150.02 150.02 0 1 1 300.04 0a150.02 150.02 0 1 1 -300.04 0M368.37 194.14a64.18 64.18 0 1 1 128.36 0a64.18 64.18 0 1 1 -128.36 0M367.47 207.67a133.94 133.94 0 1 1 267.88 0a133.94 133.94 0 1 1 -267.88 0M365.72 206.42a43.4 43.4 0 1 1 86.8 0a43.4 43.4 0 1 1 -86.8 0M369.33 207.52a44.25 44.25 0 1 1 88.5 0a44.25 44.25 0 1 1 -88.5 0M368.1 198.26a34.96 34.96 0 1 1 69.93 0a34.96 34.96 0 1 1 -69.93 0M366.27 192.28a52.67 52.67 0 1 1 105.33 0a52.67 52.67 0 1 1 -105.33 0M367.25 195.81a83.97 83.97 0 1 1 167.94 0a83.97 83.97 0 1 1 -167.94 0M368.33 196.18a57.83 57.83 0 1 1 115.65 0a57.83 57.83 0 1 1 -115.65 0M365.19 202.99a122.22 122.22 0 1 1 244.44 0a122.22 122.22 0 1 1 -244.44 0M370.5 203.31a138.41 138.41 0 1 1 276.82 0a138.41 138.41 0 1 1 -276.82 0M365.42 205.35a108.29 108.29 0 1 1 216.57 0a108.29 108.29 0 1 1 -216.57 0M368.17 198.95a53.53 53.53 0 1 1 107.06 0a53.53 53.53 0 1 1 -107.06 0M368.7 196.28a71.7 71.7 0 1 1 143.39 0a71.7 71.7 0 1 1 -143.39 0M369.35 197.01a82.55 82.55 0 1 1 165.11 0a82.55 82.55 0 1 1 -165.11 0M369.92 201.91a112.48 112.48 0 1 1 224.96 0a112.48 112.48 0 1 1 -224.96 0M369.2 192.39a32.73 32.73 0 1 1 65.45 0a32.73 32.73 0 1 1 -65.45 0M365.17 205.38a75.17 75.17 0 1 1 150.33 0a75.17 75.17 0 1 1 -150.33 0M366.72 194.28a63.42 63.42 0 1 1 126.83 0a63.42 63.42 0 1 1 -126.83 0M366.27 194.89a42.31 42.31 0 1 1 84.61 0a42.31 42.31 0 1 1 -84.61 0M366.59 204.87a30.23 30.23 0 1 1 60.46 0a30.23 30.23 0 1 1 -60.46 0M370.86 201.08a130.77 130.77 0 1 1 261.53 0a130.77 130.77 0 1 1 -261.53 0M367.65 206.55a62.8 62.8 0 1 1 125.59 0a62.8 62.8 0 1 1 -125.59 0M365.87 197.25a98.76 98.76 0 1 1 197.51 0a98.76 98.76 0 1 1 -197.51 0M368.39 193.01a114.98 114.98 0 1 1 229.95 0a114.98 114.98 0 1 1 -229.95 0M364.98 194.95a133.7 133.7 0 1 1 267.4 0a133.7 133.7 0 1 1 -267.4 0M368.57 192.64a64.68 64.68 0 1 1 129.37 0a64.68 64.68 0 1 1 -129.37 0M366.53 203.94a143.15 143.15 0 1 1 286.3 0a143.15 143.15 0 1 1 -286.3 0M369.66 200.87a117.3 117.3 0 1 1 234.61 0a117.3 117.3 0 1 1 -234.61 0M368.02 207.75a105.51 105.51 0 1 1 211.02 0a105.51 105.51 0 1 1 -211.02 0M368.62 202.41a43.03 43.03 0 1 1 86.07 0a43.03 43.03 0 1 1 -86.07 0M369.38 192.59a48.1 48.1 0 1 1 96.19 0a48.1 48.1 0 1 1 -96.19 0M366.72 193.92a109.33 109.33 0 1 1 218.67 0a109.33 109.33 0 1 1 -218.67 0M365.57 203.03a28.77 28.77 0 1 1 57.54 0a28.77 28.77 0 1 1 -57.54 0M369.1 198.54a72.39 72.39 0 1 1 144.78 0a72.39 72.39 0 1 1 -144.78 0M365.72 196.18a75.46 75.46 0 1 1 150.92 0a75.46 75.46 0 1 1 -150.92 0M366.97 206.96a149.75 149.75 0 1 1 299.51 0a149.75 149.75 0 1 1 -299.51 0M370.06 202.33a81.74 81.74 0 1 1 163.49 0a81.74 81.74 0 1 1 -163.49 0M364.97 199.8a25.72 25.72 0 1 1 51.45 0a25.72 25.72 0 1 1 -51.45 0M370.29 196.32a75.75 75.75 0 1 1 151.51 0a75.75 75.75 0 1 1 -151.51 0M368.51 202.43a85.46 85.46 0 1 1 170.93 0a85.46 85.46 0 1 1 -170.93 0M367.53 194.62a77.37 77.37 0 1 1 154.75 0a77.37 77.37 0 1 1 -154.75 0M369.53 204.82a104.5 104.5 0 1 1 208.99 0a104.5 104.5 0 1 1 -208.99 0M370.22 194.56a140.96 140.96 0 1 1 281.92 0a140.96 140.96 0 1 1 -281.92 0M365 198.71a140.74 140.74 0 1 1 281.49 0a140.74 140.74 0 1 1 -281.49 0M369.45 200.64a140.86 140.86 0 1 1 281.72 0a140.86 140.86 0 1 1 -281.72 0M365.96 199.11a29.44 29.44 0 1 1 58.88 0a29.44 29.44 0 1 1 -58.88 0M366.24 192.58a101.95 101.95 0 1 1 203.91 0a101.95 101.95 0 1 1 -203.91 0M366.91 205.5a113.67 113.67 0 1 1 227.35 0a113.67 113.67 0 1 1 -227.35 0M367.31 197.87a37.98 37.98 0 1 1 75.96 0a37.98 37.98 0 1 1 -75.96 0M370.34 201.52a134.29 134.29 0 1 1 268.58 0a134.29 134.29 0 1 1 -268.58 0M366.42 199.03a76.33 76.33 0 1 1 152.67 0a76.33 76.33 0 1 1 -152.67 0M369.46 198.14a102.64 102.64 0 1 1 205.29 0a102.64 102.64 0 1 1 -205.29 0M369.82 201.19a30.38 30.38 0 1 1 60.75 0a30.38 30.38 0 1 1 -60.75 0M370.64 199.36a79.23 79.23 0 1 1 158.45 0a79.23 79.23 0 1 1 -158.45 0M366.32 201.51a92.15 92.15 0 1 1 184.3 0a92.15 92.15 0 1 1 -184.3 0M366.23 193.61a115.25 115.25 0 1 1 230.5 0a115.25 115.25 0 1 1 -230.5 0M367.4 203.39a119.08 119.08 0 1 1 238.17 0a119.08 119.08 0 1 1 -238.17 0M367.69 205.73a121.1 121.1 0 1 1 242.2 0a121.1 121.1 0 1 1 -242.2 0M369.19 199.71a34.15 34.15 0 1 1 68.31 0a34.15 34.15 0 1 1 -68.31 0M367.52 193.38a41.04 41.04 0 1 1 82.08 0a41.04 41.04 0 1 1 -82.08 0M369.99 200.32a128.08 128.08 0 1 1 256.17 0a128.08 128.08 0 1 1 -256.17 0M366.81 201.33a113.1 113.1 0 1 1 226.2 0a113.1 113.1 0 1 1 -226.2 0M368.56 199.97a148.53 148.53 0 1 1 297.06 0a148.53 148.53 0 1 1 -297.06 0M370.83 203.68a52.68 52.68 0 1 1 105.35 0a52.68 52.68 0 1 1 -105.35 0M367.17 201.64a137.23 137.23 0 1 1 274.46 0a137.23 137.23 0 1 1 -274.46 0M366.27 193.15a121.06 121.06 0 1 1 242.12 0a121.06 121.06 0 1 1 -242.12 0M367.92 196.92a136.44 136.44 0 1 1 272.88 0a136.44 136.44 0 1 1 -272.88 0M365.56 203.83a66.24 66.24 0 1 1 132.48 0a66.24 66.24 0 1 1 -132.48 0M369.69 201.02a60.66 60.66 0 1 1 121.33 0a60.66 60.66 0 1 1 -121.33 0M366.47 199.59a85.61 85.61 0 1 1 171.23 0a85.61 85.61 0 1 1 -171.23 0M367.1 194.07a28.11 28.11 0 1 1 56.22 0a28.11 28.11 0 1 1 -56.22 0M367.57 196.12a153 153 0 1 1 305.99 0a153 153 0 1 1 -305.99 0M367.92 199.63a83.56 83.56 0 1 1 167.13 0a83.56 83.56 0 1 1 -167.13 0M365.17 197.76a32.19 32.19 0 1 1 64.37 0a32.19 32.19 0 1 1 -64.37 0M366.99 201.72a105.39 105.39 0 1 1 210.79 0a105.39 105.39 0 1 1 -210.79 0M367.25 193.77a132.29 132.29 0 1 1 264.59 0a132.29 132.29 0 1 1 -264.59 0M368.29 196.02a104.65 104.65 0 1 1 209.29 0a104.65 104.65 0 1 1 -209.29 0M370.47 196.89a95.26 95.26 0 1 1 190.52 0a95.26 95.26 0 1 1 -190.52 0M366.67 201.99a156 156 0 1 1 312 0a156 156 0 1 1 -312 0M368.5 203.56a65.92 65.92 0 1 1 131.84 0a65.92 65.92 0 1 1 -131.84 0M369.6 202.13a56.37 56.37 0 1 1 112.75 0a56.37 56.37 0 1 1 -112.75 0M369.18 200a127.38 127.38 0 1 1 254.76 0a127.38 127.38 0 1 1 -254.76 0M370.63 197.49a82.75 82.75 0 1 1 165.51 0a82.75 82.75 0 1 1 -165.51 0M367.59 204.94a79.66 79.66 0 1 1 159.31 0a79.66 79.66 0 1 1 -159.31 0M368.86 197.39a63.91 63.91 0 1 1 127.81 0a63.91 63.91 0 1 1 -127.81 0M370.75 193.98a149.26 149.26 0 1 1 298.53 0a149.26 149.26 0 1 1 -298.53 0M368.72 203.63a29.03 29.03 0 1 1 58.06 0a29.03 29.03 0 1 1 -58.06 0M367.4 195.42a71.14 71.14 0 1 1 142.28 0a71.14 71.14 0 1 1 -142.28 0M370.04 199.85a82.76 82.76 0 1 1 165.53 0a82.76 82.76 0 1 1 -165.53 0M368.78 207.56a39.46 39.46 0 1 1 78.93 0a39.46 39.46 0 1 1 -78.93 0M369.3 198.45a104.8 104.8 0 1 1 209.61 0a104.8 104.8 0 1 1 -209.61 0M366.42 193.7a140.04 140.04 0 1 1 280.08 0a140.04 140.04 0 1 1 -280.08 0M370.9 207.38a45.16 45.16 0 1 1 90.31 0a45.16 45.16 0 1 1 -90.31 0M366.26 206.24a71.67 71.67 0 1 1 143.35 0a71.67 71.67 0 1 1 -143.35 0M367.97 200.6a97.06 97.06 0 1 1 194.12 0a97.06 97.06 0 1 1 -194.12 0M368.54 204.47a92.45 92.45 0 1 1 184.91 0a92.45 92.45 0 1 1 -184.91 0M367.81 193.11a115.56 115.56 0 1 1 231.11 0a115.56 115.56 0 1 1 -231.11 0M366.74 196.64a149.13 149.13 0 1 1 298.27 0a149.13 149.13 0 1 1 -298.27 0M368.76 201.08a141.99 141.99 0 1 1 283.97 0a141.99 141.99 0 1 1 -283.97 0M369.8 206.95a75.1 75.1 0 1 1 150.21 0a75.1 75.1 0 1 1 -150.21 0M368.38 204.83a49.93 49.93 0 1 1 99.86 0a49.93 49.93 0 1 1 -99.86 0M365.87 198.13a104.65 104.65 0 1 1 209.3 0a104.65 104.65 0 1 1 -209.3 0M367.53 195.16a129.44 129.44 0 1 1 258.87 0a129.44 129.44 0 1 1 -258.87 0M366.76 202.02a126.26 126.26 0 1 1 252.52 0a126.26 126.26 0 1 1 -252.52 0M367.35 204.92a116.21 116.21 0 1 1 232.43 0a116.21 116.21 0 1 1 -232.43 0M370.91 205.22a27.63 27.63 0 1 1 55.26 0a27.63 27.63 0 1 1 -55.26 0M365.79 197.4a38.46 38.46 0 1 1 76.92 0a38.46 38.46 0 1 1 -76.92 0M369.59 206a32.03 32.03 0 1 1 64.06 0a32.03 32.03 0 1 1 -64.06 0M365.63 196.78a114.87 114.87 0 1 1 229.75 0a114.87 114.87 0 1 1 -229.75 0M370.8 198.98a75.25 75.25 0 1 1 150.49 0a75.25 75.25 0 1 1 -150.49 0M366.73 192.41a78.12 78.12 0 1 1 156.24 0a78.12 78.12 0 1 1 -156.24 0M367.48 204.91a114.4 114.4 0 1 1 228.8 0a114.4 114.4 0 1 1 -228.8 0M365.2 198.32a136.45 136.45 0 1 1 272.89 0a136.45 136.45 0 1 1 -272.89 0M371.02 200.07a107.4 107.4 0 1 1 214.8 0a107.4 107.4 0 1 1 -214.8 0M367.3 203.14a138.47 138.47 0 1 1 276.94 0a138.47 138.47 0 1 1 -276.94 0M365.68 203.08a156 156 0 1 1 312 0a156 156 0 1 1 -312 0M367.84 198.69a82.6 82.6 0 1 1 165.21 0a82.6 82.6 0 1 1 -165.21 0M369.54 205.59a95.54 95.54 0 1 1 191.07 0a95.54 95.54 0 1 1 -191.07 0M368.15 205.98a61.19 61.19 0 1 1 122.38 0a61.19 61.19 0 1 1 -122.38 0M366.59 203.85a156 156 0 1 1 312 0a156 156 0 1 1 -312 0M367.85 206.77a112.58 112.58 0 1 1 225.17 0a112.58 112.58 0 1 1 -225.17 0M369.05 200.59a76.15 76.15 0 1 1 152.3 0a76.15 76.15 0 1 1 -152.3 0M366.35 205.9a75.49 75.49 0 1 1 150.97 0a75.49 75.49 0 1 1 -150.97 0M367.46 195.59a43.97 43.97 0 1 1 87.95 0a43.97 43.97 0 1 1 -87.95 0M368.94 199.01a112.23 112.23 0 1 1 224.47 0a112.23 112.23 0 1 1 -224.47 0M370.24 202.47a48.55 48.55 0 1 1 97.11 0a48.55 48.55 0 1 1 -97.11 0M367.05 207.47a138.66 138.66 0 1 1 277.33 0a138.66 138.66 0 1 1 -277.33 0M367.71 202.58a76.18 76.18 0 1 1 152.36 0a76.18 76.18 0 1 1 -152.36 0M370.44 196.69a41.58 41.58 0 1 1 83.17 0a41.58 41.58 0 1 1 -83.17 0M366.39 193.38a118.14 118.14 0 1 1 236.27 0a118.14 118.14 0 1 1 -236.27 0M369.69 207.25a77.09 77.09 0 1 1 154.18 0a77.09 77.09 0 1 1 -154.18 0M366 198.28a67.68 67.68 0 1 1 135.36 0a67.68 67.68 0 1 1 -135.36 0M365.54 199.17a128.16 128.16 0 1 1 256.33 0a128.16 128.16 0 1 1 -256.33 0M365.68 198.98a103.91 103.91 0 1 1 207.81 0a103.91 103.91 0 1 1 -207.81 0M365.6 199.64a142.31 142.31 0 1 1 284.62 0a142.31 142.31 0 1 1 -284.62 0M365.58 206.69a112.48 112.48 0 1 1 224.95 0a112.48 112.48 0 1 1 -224.95 0M367.71 206.42a62.82 62.82 0 1 1 125.64 0a62.82 62.82 0 1 1 -125.64 0M368.69 206.48a127.66 127.66 0 1 1 255.31 0a127.66 127.66 0 1 1 -255.31 0M369.58 197.34a147.2 147.2 0 1 1 294.39 0a147.2 147.2 0 1 1 -294.39 0M366.85 193.08a63.22 63.22 0 1 1 126.44 0a63.22 63.22 0 1 1 -126.44 0M369.95 203.98a82.98 82.98 0 1 1 165.97 0a82.98 82.98 0 1 1 -165.97 0M367.85 200.32a120.91 120.91 0 1 1 241.82 0a120.91 120.91 0 1 1 -241.82 0M368.36 196.99a120.63 120.63 0 1 1 241.26 0a120.63 120.63 0 1 1 -241.26 0M369.74 200.41a87.37 87.37 0 1 1 174.75 0a87.37 87.37 0 1 1 -174.75 0M365.27 201.55a129.04 129.04 0 1 1 258.08 0a129.04 129.04 0 1 1 -258.08 0M367.45 203.59a66.3 66.3 0 1 1 132.6 0a66.3 66.3 0 1 1 -132.6 0M366.91 204.02a68.15 68.15 0 1 1 136.3 0a68.15 68.15 0 1 1 -136.3 0M367.62 198.37a38.16 38.16 0 1 1 76.32 0a38.16 38.16 0 1 1 -76.32 0M370.53 193.82a74.84 74.84 0 1 1 149.68 0a74.84 74.84 0 1 1 -149.68 0M370.95 192.91a125.66 125.66 0 1 1 251.32 0a125.66 125.66 0 1 1 -251.32 0M366.34 205.83a21.86 21.86 0 1 1 43.72 0a21.86 21.86 0 1 1 -43.72 0M369.01 203.56a71.93 71.93 0 1 1 143.85 0a71.93 71.93 0 1 1 -143.85 0M365.42 197.86a103.27 103.27 0 1 1 206.54 0a103.27 103.27 0 1 1 -206.54 0M367.66 203.35a100.36 100.36 0 1 1 200.72 0a100.36 100.36 0 1 1 -200.72 0M370.93 197.38a120.92 120.92 0 1 1 241.85 0a120.92 120.92 0 1 1 -241.85 0M370.1 193.97a67.1 67.1 0 1 1 134.2 0a67.1 67.1 0 1 1 -134.2 0M368.54 196.48a94.77 94.77 0 1 1 189.54 0a94.77 94.77 0 1 1 -189.54 0M369.35 198.1a64.09 64.09 0 1 1 128.17 0a64.09 64.09 0 1 1 -128.17 0M366.99 193.32a111.03 111.03 0 1 1 222.07 0a111.03 111.03 0 1 1 -222.07 0M367.19 193.86a68.48 68.48 0 1 1 136.96 0a68.48 68.48 0 1 1 -136.96 0M365.77 195.28a116.62 116.62 0 1 1 233.25 0a116.62 116.62 0 1 1 -233.25 0M366.75 202.48a128.55 128.55 0 1 1 257.1 0a128.55 128.55 0 1 1 -257.1 0M369.51 199.59a60.53 60.53 0 1 1 121.06 0a60.53 60.53 0 1 1 -121.06 0M369.44 194.55a141.22 141.22 0 1 1 282.44 0a141.22 141.22 0 1 1 -282.44 0M369.27 193.96a114.61 114.61 0 1 1 229.22 0a114.61 114.61 0 1 1 -229.22 0M370.34 193.86a56.24 56.24 0 1 1 112.48 0a56.24 56.24 0 1 1 -112.48 0M370.07 203.36a110.78 110.78 0 1 1 221.57 0a110.78 110.78 0 1 1 -221.57 0M367.26 207.25a155.89 155.89 0 1 1 311.77 0a155.89 155.89 0 1 1 -311.77 0M367.34 201.57a122.62 122.62 0 1 1 245.25 0a122.62 122.62 0 1 1 -245.25 0M364.97 197.03a49.5 49.5 0 1 1 98.99 0a49.5 49.5 0 1 1 -98.99 0M369.15 197.47a25.2 25.2 0 1 1 50.4 0a25.2 25.2 0 1 1 -50.4 0M367.7 194.57a27.93 27.93 0 1 1 55.86 0a27.93 27.93 0 1 1 -55.86 0M370.67 203.27a137.35 137.35 0 1 1 274.69 0a137.35 137.35 0 1 1 -274.69 0M369.98 197.83a42.95 42.95 0 1 1 85.9 0a42.95 42.95 0 1 1 -85.9 0M368.72 196.29a31.1 31.1 0 1 1 62.2 0a31.1 31.1 0 1 1 -62.2 0M366.55 193.38a65.75 65.75 0 1 1 131.5 0a65.75 65.75 0 1 1 -131.5 0M369.58 204.3a128.55 128.55 0 1 1 257.11 0a128.55 128.55 0 1 1 -257.11 0M365.24 204.06a150.19 150.19 0 1 1 300.38 0a150.19 150.19 0 1 1 -300.38 0M368.64 194.65a46.7 46.7 0 1 1 93.4 0a46.7 46.7 0 1 1 -93.4 0M365.84 195.54a140.35 140.35 0 1 1 280.7 0a140.35 140.35 0 1 1 -280.7 0M370.62 193.19a135.24 135.24 0 1 1 270.47 0a135.24 135.24 0 1 1 -270.47 0M367.05 201.97a42.42 42.42 0 1 1 84.84 0a42.42 42.42 0 1 1 -84.84 0M370.23 194.7a55.01 55.01 0 1 1 110.02 0a55.01 55.01 0 1 1 -110.02 0M368.35 194.28a65.92 65.92 0 1 1 131.84 0a65.92 65.92 0 1 1 -131.84 0M366.38 196.4a132.93 132.93 0 1 1 265.87 0a132.93 132.93 0 1 1 -265.87 0M365.23 207.48a134.82 134.82 0 1 1 269.63 0a134.82 134.82 0 1 1 -269.63 0M369.62 205.15a35.55 35.55 0 1 1 71.09 0a35.55 35.55 0 1 1 -71.09 0M367.78 206.1a64.4 64.4 0 1 1 128.8 0a64.4 64.4 0 1 1 -128.8 0M365.25 197.42a65.01 65.01 0 1 1 130.01 0a65.01 65.01 0 1 1 -130.01 0M369.87 202.14a85.28 85.28 0 1 1 170.56 0a85.28 85.28 0 1 1 -170.56 0M368.13 202a100.35 100.35 0 1 1 200.7 0a100.35 100.35 0 1 1 -200.7 0M366.84 206.37a138.8 138.8 0 1 1 277.61 0a138.8 138.8 0 1 1 -277.61 0"/><circle class="k" cx="368" cy="200" r="13.26"/></svg><svg class="still narrow" viewBox="0 0 354 226" aria-hidden="true"><path class="lp" d="M121.64 109.93a29.24 29.24 0 1 1 58.48 0a29.24 29.24 0 1 1 -58.48 0M9.1 108.81a83.96 83.96 0 1 1 167.93 0a83.96 83.96 0 1 1 -167.93 0M90.99 113.98a44.36 44.36 0 1 1 88.72 0a44.36 44.36 0 1 1 -88.72 0M158.72 113.05a9.45 9.45 0 1 1 18.89 0a9.45 9.45 0 1 1 -18.89 0M9.07 113.06a84.27 84.27 0 1 1 168.55 0a84.27 84.27 0 1 1 -168.55 0M138.59 110.25a20.29 20.29 0 1 1 40.59 0a20.29 20.29 0 1 1 -40.59 0M114.65 115.01a32.19 32.19 0 1 1 64.38 0a32.19 32.19 0 1 1 -64.38 0M74.14 112.42a52.96 52.96 0 1 1 105.92 0a52.96 52.96 0 1 1 -105.92 0M156.88 115.68a10.57 10.57 0 1 1 21.13 0a10.57 10.57 0 1 1 -21.13 0M24.57 113.88a77.61 77.61 0 1 1 155.23 0a77.61 77.61 0 1 1 -155.23 0M137.97 109.41a19.91 19.91 0 1 1 39.83 0a19.91 19.91 0 1 1 -39.83 0M16.95 110.52a80.13 80.13 0 1 1 160.25 0a80.13 80.13 0 1 1 -160.25 0M136.61 111.06a21.55 21.55 0 1 1 43.1 0a21.55 21.55 0 1 1 -43.1 0M113.36 111.47a33.22 33.22 0 1 1 66.44 0a33.22 33.22 0 1 1 -66.44 0M40.12 110.25a69.98 69.98 0 1 1 139.95 0a69.98 69.98 0 1 1 -139.95 0M107.34 113.31a36.24 36.24 0 1 1 72.47 0a36.24 36.24 0 1 1 -72.47 0M158.31 112.17a10.83 10.83 0 1 1 21.65 0a10.83 10.83 0 1 1 -21.65 0M130.97 113.13a23.46 23.46 0 1 1 46.91 0a23.46 23.46 0 1 1 -46.91 0M34.95 110.35a71.52 71.52 0 1 1 143.05 0a71.52 71.52 0 1 1 -143.05 0M83.26 111.7a48.52 48.52 0 1 1 97.04 0a48.52 48.52 0 1 1 -97.04 0M5.24 110.13a86.67 86.67 0 1 1 173.33 0a86.67 86.67 0 1 1 -173.33 0M70.49 109.17a53.48 53.48 0 1 1 106.95 0a53.48 53.48 0 1 1 -106.95 0M92.1 115.06a43.37 43.37 0 1 1 86.73 0a43.37 43.37 0 1 1 -86.73 0M76.06 110.53a51.75 51.75 0 1 1 103.51 0a51.75 51.75 0 1 1 -103.51 0M86.45 116.38a45.72 45.72 0 1 1 91.44 0a45.72 45.72 0 1 1 -91.44 0M31.84 111.42a73.04 73.04 0 1 1 146.07 0a73.04 73.04 0 1 1 -146.07 0M151.78 114.93a14.1 14.1 0 1 1 28.2 0a14.1 14.1 0 1 1 -28.2 0M18.06 114.53a80.9 80.9 0 1 1 161.79 0a80.9 80.9 0 1 1 -161.79 0M99.12 115.62a39.18 39.18 0 1 1 78.36 0a39.18 39.18 0 1 1 -78.36 0M105.7 113.5a35.74 35.74 0 1 1 71.48 0a35.74 35.74 0 1 1 -71.48 0M114.95 109.71a32.01 32.01 0 1 1 64.01 0a32.01 32.01 0 1 1 -64.01 0M28.66 117.31a74.9 74.9 0 1 1 149.8 0a74.9 74.9 0 1 1 -149.8 0M77.61 116.61a49.93 49.93 0 1 1 99.86 0a49.93 49.93 0 1 1 -99.86 0M148.98 117.23a15.26 15.26 0 1 1 30.52 0a15.26 15.26 0 1 1 -30.52 0M151.69 112.02a13.56 13.56 0 1 1 27.12 0a13.56 13.56 0 1 1 -27.12 0M127.57 108.66a25.1 25.1 0 1 1 50.21 0a25.1 25.1 0 1 1 -50.21 0M115.47 110.65a31.43 31.43 0 1 1 62.86 0a31.43 31.43 0 1 1 -62.86 0M55.62 110.86a61.66 61.66 0 1 1 123.32 0a61.66 61.66 0 1 1 -123.32 0M100.23 114.68a38.47 38.47 0 1 1 76.94 0a38.47 38.47 0 1 1 -76.94 0M72.81 114.86a53.68 53.68 0 1 1 107.35 0a53.68 53.68 0 1 1 -107.35 0M48.22 116a64.54 64.54 0 1 1 129.09 0a64.54 64.54 0 1 1 -129.09 0M109.51 112.41a34.67 34.67 0 1 1 69.34 0a34.67 34.67 0 1 1 -69.34 0M129.02 110.91a25.06 25.06 0 1 1 50.13 0a25.06 25.06 0 1 1 -50.13 0M56.27 111.32a61.62 61.62 0 1 1 123.24 0a61.62 61.62 0 1 1 -123.24 0M102.4 114.07a38.72 38.72 0 1 1 77.43 0a38.72 38.72 0 1 1 -77.43 0M67.42 108.73a56.01 56.01 0 1 1 112.01 0a56.01 56.01 0 1 1 -112.01 0M84.57 116.02a46.3 46.3 0 1 1 92.6 0a46.3 46.3 0 1 1 -92.6 0M108.43 109.79a34.8 34.8 0 1 1 69.61 0a34.8 34.8 0 1 1 -69.61 0M114.45 110.13a31.67 31.67 0 1 1 63.33 0a31.67 31.67 0 1 1 -63.33 0M52.04 115.73a62.96 62.96 0 1 1 125.92 0a62.96 62.96 0 1 1 -125.92 0M17.77 113.6a81.29 81.29 0 1 1 162.59 0a81.29 81.29 0 1 1 -162.59 0M31.98 116.68a73.29 73.29 0 1 1 146.58 0a73.29 73.29 0 1 1 -146.58 0M6.28 111.45a85.64 85.64 0 1 1 171.27 0a85.64 85.64 0 1 1 -171.27 0M28.63 109.07a75.17 75.17 0 1 1 150.34 0a75.17 75.17 0 1 1 -150.34 0M10.91 110.16a83.07 83.07 0 1 1 166.15 0a83.07 83.07 0 1 1 -166.15 0M34.61 108.86a72.23 72.23 0 1 1 144.47 0a72.23 72.23 0 1 1 -144.47 0M91.84 115.21a43.04 43.04 0 1 1 86.09 0a43.04 43.04 0 1 1 -86.09 0M68.12 113.49a55.78 55.78 0 1 1 111.56 0a55.78 55.78 0 1 1 -111.56 0M94.02 117.36a42.37 42.37 0 1 1 84.74 0a42.37 42.37 0 1 1 -84.74 0M64.78 114.35a57.16 57.16 0 1 1 114.32 0a57.16 57.16 0 1 1 -114.32 0M149.3 108.84a15.11 15.11 0 1 1 30.23 0a15.11 15.11 0 1 1 -30.23 0M36.8 109.59a70.62 70.62 0 1 1 141.23 0a70.62 70.62 0 1 1 -141.23 0M8.9 114.7a84.24 84.24 0 1 1 168.49 0a84.24 84.24 0 1 1 -168.49 0M45.12 112.18a67.12 67.12 0 1 1 134.24 0a67.12 67.12 0 1 1 -134.24 0M66.78 110.86a55.34 55.34 0 1 1 110.69 0a55.34 55.34 0 1 1 -110.69 0M21.06 116.91a78.56 78.56 0 1 1 157.11 0a78.56 78.56 0 1 1 -157.11 0M65.31 114.31a57.3 57.3 0 1 1 114.61 0a57.3 57.3 0 1 1 -114.61 0M51.3 112.89a62.87 62.87 0 1 1 125.75 0a62.87 62.87 0 1 1 -125.75 0M141.6 110.94a19.22 19.22 0 1 1 38.44 0a19.22 19.22 0 1 1 -38.44 0M103.32 114.37a37.86 37.86 0 1 1 75.72 0a37.86 37.86 0 1 1 -75.72 0M26.1 109.98a76.2 76.2 0 1 1 152.39 0a76.2 76.2 0 1 1 -152.39 0M58.52 115.71a60.54 60.54 0 1 1 121.09 0a60.54 60.54 0 1 1 -121.09 0M55.22 109.94a62.39 62.39 0 1 1 124.77 0a62.39 62.39 0 1 1 -124.77 0M22.3 112.27a77.38 77.38 0 1 1 154.76 0a77.38 77.38 0 1 1 -154.76 0M161.31 113.36a9.13 9.13 0 1 1 18.25 0a9.13 9.13 0 1 1 -18.25 0M10.85 112.5a83.38 83.38 0 1 1 166.76 0a83.38 83.38 0 1 1 -166.76 0M79.58 108.83a49.09 49.09 0 1 1 98.18 0a49.09 49.09 0 1 1 -98.18 0M15.91 116.09a81.11 81.11 0 1 1 162.23 0a81.11 81.11 0 1 1 -162.23 0M8.23 111.81a85.07 85.07 0 1 1 170.14 0a85.07 85.07 0 1 1 -170.14 0M67.9 113.86a56.08 56.08 0 1 1 112.17 0a56.08 56.08 0 1 1 -112.17 0M18.54 112.45a79.66 79.66 0 1 1 159.32 0a79.66 79.66 0 1 1 -159.32 0M84.96 111.95a47.31 47.31 0 1 1 94.61 0a47.31 47.31 0 1 1 -94.61 0M121.17 113.67a29.3 29.3 0 1 1 58.61 0a29.3 29.3 0 1 1 -58.61 0M60.94 112.64a59.65 59.65 0 1 1 119.3 0a59.65 59.65 0 1 1 -119.3 0M31.27 113.85a73.27 73.27 0 1 1 146.54 0a73.27 73.27 0 1 1 -146.54 0M124.57 109.41a26.59 26.59 0 1 1 53.19 0a26.59 26.59 0 1 1 -53.19 0M22.48 114.91a77.97 77.97 0 1 1 155.93 0a77.97 77.97 0 1 1 -155.93 0M127.7 116.22a25.44 25.44 0 1 1 50.87 0a25.44 25.44 0 1 1 -50.87 0M150.66 112.84a14.38 14.38 0 1 1 28.76 0a14.38 14.38 0 1 1 -28.76 0M4.65 109.28a86.92 86.92 0 1 1 173.84 0a86.92 86.92 0 1 1 -173.84 0M70.99 113.18a54.44 54.44 0 1 1 108.88 0a54.44 54.44 0 1 1 -108.88 0M104.8 113.75a36.64 36.64 0 1 1 73.28 0a36.64 36.64 0 1 1 -73.28 0M142.3 112.98a18.39 18.39 0 1 1 36.77 0a18.39 18.39 0 1 1 -36.77 0M77.53 115.06a51.4 51.4 0 1 1 102.81 0a51.4 51.4 0 1 1 -102.81 0M48.63 113.92a64.83 64.83 0 1 1 129.65 0a64.83 64.83 0 1 1 -129.65 0M27.5 109.15a75.14 75.14 0 1 1 150.28 0a75.14 75.14 0 1 1 -150.28 0M29.77 111.27a74.47 74.47 0 1 1 148.94 0a74.47 74.47 0 1 1 -148.94 0M107.28 115.15a35.05 35.05 0 1 1 70.11 0a35.05 35.05 0 1 1 -70.11 0M75.79 113.57a51.95 51.95 0 1 1 103.91 0a51.95 51.95 0 1 1 -103.91 0M38.15 112.77a69.87 69.87 0 1 1 139.74 0a69.87 69.87 0 1 1 -139.74 0M157.29 109.67a10.48 10.48 0 1 1 20.95 0a10.48 10.48 0 1 1 -20.95 0M72.95 110.82a52.78 52.78 0 1 1 105.56 0a52.78 52.78 0 1 1 -105.56 0M64.49 112.79a57.11 57.11 0 1 1 114.22 0a57.11 57.11 0 1 1 -114.22 0M35.46 111.74a70.85 70.85 0 1 1 141.71 0a70.85 70.85 0 1 1 -141.71 0M2.94 113.97a87.62 87.62 0 1 1 175.25 0a87.62 87.62 0 1 1 -175.25 0M29.99 109.5a74.17 74.17 0 1 1 148.34 0a74.17 74.17 0 1 1 -148.34 0M97.73 110.77a40.59 40.59 0 1 1 81.19 0a40.59 40.59 0 1 1 -81.19 0M152.15 111.25a13.99 13.99 0 1 1 27.99 0a13.99 13.99 0 1 1 -27.99 0M52.4 114.12a62.8 62.8 0 1 1 125.6 0a62.8 62.8 0 1 1 -125.6 0M25.93 115a76.55 76.55 0 1 1 153.1 0a76.55 76.55 0 1 1 -153.1 0M59.67 114.2a59.99 59.99 0 1 1 119.98 0a59.99 59.99 0 1 1 -119.98 0M46.8 113a66.31 66.31 0 1 1 132.61 0a66.31 66.31 0 1 1 -132.61 0M88.57 111.59a45.83 45.83 0 1 1 91.66 0a45.83 45.83 0 1 1 -91.66 0M105.78 115.78a36.37 36.37 0 1 1 72.74 0a36.37 36.37 0 1 1 -72.74 0M47.04 111.54a66.09 66.09 0 1 1 132.19 0a66.09 66.09 0 1 1 -132.19 0M40.78 109.62a69.76 69.76 0 1 1 139.52 0a69.76 69.76 0 1 1 -139.52 0M120.34 115.04a29.41 29.41 0 1 1 58.82 0a29.41 29.41 0 1 1 -58.82 0M120.97 110.43a28.72 28.72 0 1 1 57.44 0a28.72 28.72 0 1 1 -57.44 0M151.25 112.92a14.32 14.32 0 1 1 28.65 0a14.32 14.32 0 1 1 -28.65 0M46.5 117.25a66.34 66.34 0 1 1 132.69 0a66.34 66.34 0 1 1 -132.69 0M151.7 112.13a13.89 13.89 0 1 1 27.78 0a13.89 13.89 0 1 1 -27.78 0M69.07 109.46a54.4 54.4 0 1 1 108.79 0a54.4 54.4 0 1 1 -108.79 0M91.31 117.15a44.54 44.54 0 1 1 89.07 0a44.54 44.54 0 1 1 -89.07 0M75.09 116.5a51.35 51.35 0 1 1 102.69 0a51.35 51.35 0 1 1 -102.69 0M81.51 113.34a48.62 48.62 0 1 1 97.23 0a48.62 48.62 0 1 1 -97.23 0M94.03 115.51a42.51 42.51 0 1 1 85.03 0a42.51 42.51 0 1 1 -85.03 0M139.65 109.13a19.5 19.5 0 1 1 38.99 0a19.5 19.5 0 1 1 -38.99 0M119.56 111.12a29.24 29.24 0 1 1 58.48 0a29.24 29.24 0 1 1 -58.48 0M67.72 113.61a55.73 55.73 0 1 1 111.46 0a55.73 55.73 0 1 1 -111.46 0M71.48 116.9a54.14 54.14 0 1 1 108.29 0a54.14 54.14 0 1 1 -108.29 0M71.29 115.71a53.84 53.84 0 1 1 107.68 0a53.84 53.84 0 1 1 -107.68 0M95.17 111.95a41.19 41.19 0 1 1 82.39 0a41.19 41.19 0 1 1 -82.39 0M66.19 110.28a56.15 56.15 0 1 1 112.3 0a56.15 56.15 0 1 1 -112.3 0M36.75 114.14a70.65 70.65 0 1 1 141.31 0a70.65 70.65 0 1 1 -141.31 0M21.85 115.76a78.27 78.27 0 1 1 156.54 0a78.27 78.27 0 1 1 -156.54 0M18.18 115.93a81.11 81.11 0 1 1 162.21 0a81.11 81.11 0 1 1 -162.21 0M90.53 111.54a43.49 43.49 0 1 1 86.98 0a43.49 43.49 0 1 1 -86.98 0M66.73 116.37a56.46 56.46 0 1 1 112.91 0a56.46 56.46 0 1 1 -112.91 0M73.05 111.19a52.19 52.19 0 1 1 104.38 0a52.19 52.19 0 1 1 -104.38 0M129.5 112.43a25.41 25.41 0 1 1 50.83 0a25.41 25.41 0 1 1 -50.83 0M7.36 108.74a85.34 85.34 0 1 1 170.68 0a85.34 85.34 0 1 1 -170.68 0M152.68 115.76a12.89 12.89 0 1 1 25.78 0a12.89 12.89 0 1 1 -25.78 0M32.31 112.05a72.43 72.43 0 1 1 144.87 0a72.43 72.43 0 1 1 -144.87 0M40 113.04a70.23 70.23 0 1 1 140.45 0a70.23 70.23 0 1 1 -140.45 0M59.18 114.76a59.59 59.59 0 1 1 119.18 0a59.59 59.59 0 1 1 -119.18 0M55.41 114.73a61.02 61.02 0 1 1 122.04 0a61.02 61.02 0 1 1 -122.04 0M140.16 112.27a19.25 19.25 0 1 1 38.5 0a19.25 19.25 0 1 1 -38.5 0M79.66 116.14a49.98 49.98 0 1 1 99.96 0a49.98 49.98 0 1 1 -99.96 0M74.91 116.36a51.96 51.96 0 1 1 103.92 0a51.96 51.96 0 1 1 -103.92 0M49.98 115.16a63.99 63.99 0 1 1 127.98 0a63.99 63.99 0 1 1 -127.98 0M57.97 116.8a60.35 60.35 0 1 1 120.7 0a60.35 60.35 0 1 1 -120.7 0M104.3 113.33a37.52 37.52 0 1 1 75.04 0a37.52 37.52 0 1 1 -75.04 0M85.03 116.32a46.4 46.4 0 1 1 92.79 0a46.4 46.4 0 1 1 -92.79 0M15.73 110.52a81.36 81.36 0 1 1 162.72 0a81.36 81.36 0 1 1 -162.72 0M139.51 112.44a19.89 19.89 0 1 1 39.77 0a19.89 19.89 0 1 1 -39.77 0M61.01 114.39a59.5 59.5 0 1 1 119 0a59.5 59.5 0 1 1 -119 0M34.24 117.2a71.99 71.99 0 1 1 143.98 0a71.99 71.99 0 1 1 -143.98 0M80.63 114.45a48.98 48.98 0 1 1 97.96 0a48.98 48.98 0 1 1 -97.96 0M23.3 111.14a78.41 78.41 0 1 1 156.82 0a78.41 78.41 0 1 1 -156.82 0M2.6 109.28a87.62 87.62 0 1 1 175.25 0a87.62 87.62 0 1 1 -175.25 0M15.38 117.07a82.16 82.16 0 1 1 164.32 0a82.16 82.16 0 1 1 -164.32 0M66.55 112.03a55.54 55.54 0 1 1 111.07 0a55.54 55.54 0 1 1 -111.07 0M56.75 112.53a60.31 60.31 0 1 1 120.62 0a60.31 60.31 0 1 1 -120.62 0M149.68 112.43a13.88 13.88 0 1 1 27.77 0a13.88 13.88 0 1 1 -27.77 0M62.25 112.8a57.58 57.58 0 1 1 115.15 0a57.58 57.58 0 1 1 -115.15 0M36.08 116.76a70.66 70.66 0 1 1 141.32 0a70.66 70.66 0 1 1 -141.32 0M117.15 116.61a30.72 30.72 0 1 1 61.44 0a30.72 30.72 0 1 1 -61.44 0M12.66 116.64a83.24 83.24 0 1 1 166.49 0a83.24 83.24 0 1 1 -166.49 0M154.85 111.51a12.4 12.4 0 1 1 24.79 0a12.4 12.4 0 1 1 -24.79 0M109.3 109.11a34.41 34.41 0 1 1 68.81 0a34.41 34.41 0 1 1 -68.81 0M112.2 115.24a33.82 33.82 0 1 1 67.65 0a33.82 33.82 0 1 1 -67.65 0M115.96 113.18a31.35 31.35 0 1 1 62.7 0a31.35 31.35 0 1 1 -62.7 0M90.38 111.31a44.29 44.29 0 1 1 88.57 0a44.29 44.29 0 1 1 -88.57 0M76.74 113.23a51.49 51.49 0 1 1 102.99 0a51.49 51.49 0 1 1 -102.99 0M124.08 113.87a26.57 26.57 0 1 1 53.14 0a26.57 26.57 0 1 1 -53.14 0M129.52 115.01a24.46 24.46 0 1 1 48.92 0a24.46 24.46 0 1 1 -48.92 0M134.3 115.26a21.92 21.92 0 1 1 43.84 0a21.92 21.92 0 1 1 -43.84 0M108.06 112.09a35.24 35.24 0 1 1 70.48 0a35.24 35.24 0 1 1 -70.48 0M15.51 109.53a82.33 82.33 0 1 1 164.66 0a82.33 82.33 0 1 1 -164.66 0M141.7 109.02a19.36 19.36 0 1 1 38.71 0a19.36 19.36 0 1 1 -38.71 0M9.36 116.27a84.23 84.23 0 1 1 168.46 0a84.23 84.23 0 1 1 -168.46 0M60.05 115a59.63 59.63 0 1 1 119.27 0a59.63 59.63 0 1 1 -119.27 0M100.53 111.8a38.39 38.39 0 1 1 76.77 0a38.39 38.39 0 1 1 -76.77 0M38.38 114.88a70.09 70.09 0 1 1 140.19 0a70.09 70.09 0 1 1 -140.19 0M114.18 111.53a33.11 33.11 0 1 1 66.22 0a33.11 33.11 0 1 1 -66.22 0M28.82 109.61a75.55 75.55 0 1 1 151.11 0a75.55 75.55 0 1 1 -151.11 0M58.3 111.03a60.37 60.37 0 1 1 120.75 0a60.37 60.37 0 1 1 -120.75 0M70.56 111.93a54.47 54.47 0 1 1 108.95 0a54.47 54.47 0 1 1 -108.95 0M54.99 109.25a61.6 61.6 0 1 1 123.2 0a61.6 61.6 0 1 1 -123.2 0M3.05 109.55a87.62 87.62 0 1 1 175.25 0a87.62 87.62 0 1 1 -175.25 0M4.09 110.35a86.7 86.7 0 1 1 173.41 0a86.7 86.7 0 1 1 -173.41 0M94.86 114.4a41.6 41.6 0 1 1 83.19 0a41.6 41.6 0 1 1 -83.19 0M159.34 112.77a10.13 10.13 0 1 1 20.26 0a10.13 10.13 0 1 1 -20.26 0M119.89 109.94a29.84 29.84 0 1 1 59.67 0a29.84 29.84 0 1 1 -59.67 0M51.66 109.61a63.9 63.9 0 1 1 127.81 0a63.9 63.9 0 1 1 -127.81 0M55.22 109.55a62.42 62.42 0 1 1 124.85 0a62.42 62.42 0 1 1 -124.85 0M29.15 114.89a75.38 75.38 0 1 1 150.76 0a75.38 75.38 0 1 1 -150.76 0M3.09 117.07a87.62 87.62 0 1 1 175.25 0a87.62 87.62 0 1 1 -175.25 0M64.73 113.88a56.83 56.83 0 1 1 113.66 0a56.83 56.83 0 1 1 -113.66 0M16.03 111.33a80.51 80.51 0 1 1 161.02 0a80.51 80.51 0 1 1 -161.02 0M76.51 111.58a51.45 51.45 0 1 1 102.89 0a51.45 51.45 0 1 1 -102.89 0M3.34 109.95a87.62 87.62 0 1 1 175.25 0a87.62 87.62 0 1 1 -175.25 0M13.19 114.84a83.53 83.53 0 1 1 167.06 0a83.53 83.53 0 1 1 -167.06 0M84.7 111.78a47.59 47.59 0 1 1 95.17 0a47.59 47.59 0 1 1 -95.17 0M134.84 110.92a22.16 22.16 0 1 1 44.32 0a22.16 22.16 0 1 1 -44.32 0M152.01 109.28a12.97 12.97 0 1 1 25.93 0a12.97 12.97 0 1 1 -25.93 0M102.66 115.41a38.49 38.49 0 1 1 76.98 0a38.49 38.49 0 1 1 -76.98 0M41.59 115.28a67.8 67.8 0 1 1 135.61 0a67.8 67.8 0 1 1 -135.61 0M37.03 110a71.04 71.04 0 1 1 142.08 0a71.04 71.04 0 1 1 -142.08 0M102.13 110.49a37.7 37.7 0 1 1 75.41 0a37.7 37.7 0 1 1 -75.41 0M49.03 109.18a65.6 65.6 0 1 1 131.19 0a65.6 65.6 0 1 1 -131.19 0M82.4 114.1a47.91 47.91 0 1 1 95.82 0a47.91 47.91 0 1 1 -95.82 0M117.94 110.02a31.03 31.03 0 1 1 62.06 0a31.03 31.03 0 1 1 -62.06 0M19.02 109.79a79.97 79.97 0 1 1 159.93 0a79.97 79.97 0 1 1 -159.93 0M153.41 110.98a12.22 12.22 0 1 1 24.43 0a12.22 12.22 0 1 1 -24.43 0M59.46 117.2a58.87 58.87 0 1 1 117.74 0a58.87 58.87 0 1 1 -117.74 0M42.53 115.89a68.57 68.57 0 1 1 137.13 0a68.57 68.57 0 1 1 -137.13 0M79.88 116.43a49.37 49.37 0 1 1 98.74 0a49.37 49.37 0 1 1 -98.74 0M123.38 111.55a26.91 26.91 0 1 1 53.83 0a26.91 26.91 0 1 1 -53.83 0M24.65 114.2a77.58 77.58 0 1 1 155.15 0a77.58 77.58 0 1 1 -155.15 0M48.6 114.12a65.11 65.11 0 1 1 130.22 0a65.11 65.11 0 1 1 -130.22 0M141.09 116.58a18.5 18.5 0 1 1 37 0a18.5 18.5 0 1 1 -37 0"/><path class="lq" d="M180.11 109.93a58.47 58.47 0 1 1 116.94 0a58.47 58.47 0 1 1 -116.94 0M177.03 108.81a42.78 42.78 0 1 1 85.55 0a42.78 42.78 0 1 1 -85.55 0M179.71 113.98a11.17 11.17 0 1 1 22.33 0a11.17 11.17 0 1 1 -22.33 0M177.61 113.05a70.25 70.25 0 1 1 140.51 0a70.25 70.25 0 1 1 -140.51 0M177.61 113.06a26.15 26.15 0 1 1 52.31 0a26.15 26.15 0 1 1 -52.31 0M179.18 110.25a76.93 76.93 0 1 1 153.86 0a76.93 76.93 0 1 1 -153.86 0M179.03 115.01a63.33 63.33 0 1 1 126.67 0a63.33 63.33 0 1 1 -126.67 0M180.06 112.42a55.21 55.21 0 1 1 110.41 0a55.21 55.21 0 1 1 -110.41 0M178.01 115.68a87.62 87.62 0 1 1 175.25 0a87.62 87.62 0 1 1 -175.25 0M179.8 113.88a78.28 78.28 0 1 1 156.56 0a78.28 78.28 0 1 1 -156.56 0M177.79 109.41a45.85 45.85 0 1 1 91.69 0a45.85 45.85 0 1 1 -91.69 0M177.2 110.52a51.45 51.45 0 1 1 102.9 0a51.45 51.45 0 1 1 -102.9 0M179.71 111.06a75.49 75.49 0 1 1 150.99 0a75.49 75.49 0 1 1 -150.99 0M179.8 111.47a23.15 23.15 0 1 1 46.31 0a23.15 23.15 0 1 1 -46.31 0M180.07 110.25a40.27 40.27 0 1 1 80.54 0a40.27 40.27 0 1 1 -80.54 0M179.82 113.31a39.52 39.52 0 1 1 79.03 0a39.52 39.52 0 1 1 -79.03 0M179.96 112.17a26.46 26.46 0 1 1 52.93 0a26.46 26.46 0 1 1 -52.93 0M177.88 113.13a37.66 37.66 0 1 1 75.33 0a37.66 37.66 0 1 1 -75.33 0M178 110.35a40.94 40.94 0 1 1 81.88 0a40.94 40.94 0 1 1 -81.88 0M180.29 111.7a15.02 15.02 0 1 1 30.04 0a15.02 15.02 0 1 1 -30.04 0M178.57 110.13a75.68 75.68 0 1 1 151.37 0a75.68 75.68 0 1 1 -151.37 0M177.45 109.17a18.74 18.74 0 1 1 37.48 0a18.74 18.74 0 1 1 -37.48 0M178.83 115.06a50.75 50.75 0 1 1 101.49 0a50.75 50.75 0 1 1 -101.49 0M179.57 110.53a47.58 47.58 0 1 1 95.16 0a47.58 47.58 0 1 1 -95.16 0M177.89 116.38a38.26 38.26 0 1 1 76.53 0a38.26 38.26 0 1 1 -76.53 0M177.91 111.42a75.58 75.58 0 1 1 151.16 0a75.58 75.58 0 1 1 -151.16 0M179.98 114.93a67.33 67.33 0 1 1 134.66 0a67.33 67.33 0 1 1 -134.66 0M179.85 114.53a30.11 30.11 0 1 1 60.23 0a30.11 30.11 0 1 1 -60.23 0M177.48 115.62a31.43 31.43 0 1 1 62.86 0a31.43 31.43 0 1 1 -62.86 0M177.18 113.5a84.27 84.27 0 1 1 168.53 0a84.27 84.27 0 1 1 -168.53 0M178.96 109.71a36.05 36.05 0 1 1 72.1 0a36.05 36.05 0 1 1 -72.1 0M178.46 117.31a75.23 75.23 0 1 1 150.46 0a75.23 75.23 0 1 1 -150.46 0M177.47 116.61a24.38 24.38 0 1 1 48.75 0a24.38 24.38 0 1 1 -48.75 0M179.5 117.23a24.85 24.85 0 1 1 49.71 0a24.85 24.85 0 1 1 -49.71 0M178.81 112.02a19.64 19.64 0 1 1 39.28 0a19.64 19.64 0 1 1 -39.28 0M177.78 108.66a29.58 29.58 0 1 1 59.17 0a29.58 29.58 0 1 1 -59.17 0M178.33 110.65a47.16 47.16 0 1 1 94.33 0a47.16 47.16 0 1 1 -94.33 0M178.94 110.86a32.48 32.48 0 1 1 64.96 0a32.48 32.48 0 1 1 -64.96 0M177.17 114.68a68.65 68.65 0 1 1 137.3 0a68.65 68.65 0 1 1 -137.3 0M180.16 114.86a77.74 77.74 0 1 1 155.48 0a77.74 77.74 0 1 1 -155.48 0M177.3 116a60.82 60.82 0 1 1 121.65 0a60.82 60.82 0 1 1 -121.65 0M178.85 112.41a30.07 30.07 0 1 1 60.14 0a30.07 30.07 0 1 1 -60.14 0M179.14 110.91a40.27 40.27 0 1 1 80.54 0a40.27 40.27 0 1 1 -80.54 0M179.51 111.32a46.37 46.37 0 1 1 92.74 0a46.37 46.37 0 1 1 -92.74 0M179.83 114.07a63.18 63.18 0 1 1 126.36 0a63.18 63.18 0 1 1 -126.36 0M179.43 108.73a18.38 18.38 0 1 1 36.77 0a18.38 18.38 0 1 1 -36.77 0M177.16 116.02a42.22 42.22 0 1 1 84.44 0a42.22 42.22 0 1 1 -84.44 0M178.03 109.79a35.62 35.62 0 1 1 71.24 0a35.62 35.62 0 1 1 -71.24 0M177.78 110.13a23.76 23.76 0 1 1 47.53 0a23.76 23.76 0 1 1 -47.53 0M177.96 115.73a16.98 16.98 0 1 1 33.96 0a16.98 16.98 0 1 1 -33.96 0M180.36 113.6a73.45 73.45 0 1 1 146.9 0a73.45 73.45 0 1 1 -146.9 0M178.56 116.68a35.27 35.27 0 1 1 70.54 0a35.27 35.27 0 1 1 -70.54 0M177.55 111.45a55.47 55.47 0 1 1 110.94 0a55.47 55.47 0 1 1 -110.94 0M178.97 109.07a64.58 64.58 0 1 1 129.16 0a64.58 64.58 0 1 1 -129.16 0M177.06 110.16a75.1 75.1 0 1 1 150.2 0a75.1 75.1 0 1 1 -150.2 0M179.07 108.86a36.33 36.33 0 1 1 72.66 0a36.33 36.33 0 1 1 -72.66 0M177.93 115.21a80.41 80.41 0 1 1 160.81 0a80.41 80.41 0 1 1 -160.81 0M179.68 113.49a65.89 65.89 0 1 1 131.78 0a65.89 65.89 0 1 1 -131.78 0M178.76 117.36a59.26 59.26 0 1 1 118.53 0a59.26 59.26 0 1 1 -118.53 0M179.1 114.35a24.17 24.17 0 1 1 48.34 0a24.17 24.17 0 1 1 -48.34 0M179.53 108.84a27.02 27.02 0 1 1 54.03 0a27.02 27.02 0 1 1 -54.03 0M178.03 109.59a61.41 61.41 0 1 1 122.82 0a61.41 61.41 0 1 1 -122.82 0M177.39 114.7a16.16 16.16 0 1 1 32.32 0a16.16 16.16 0 1 1 -32.32 0M179.37 112.18a40.66 40.66 0 1 1 81.32 0a40.66 40.66 0 1 1 -81.32 0M177.47 110.86a42.38 42.38 0 1 1 84.77 0a42.38 42.38 0 1 1 -84.77 0M178.17 116.91a84.11 84.11 0 1 1 168.23 0a84.11 84.11 0 1 1 -168.23 0M179.91 114.31a45.92 45.92 0 1 1 91.83 0a45.92 45.92 0 1 1 -91.83 0M177.05 112.89a14.45 14.45 0 1 1 28.9 0a14.45 14.45 0 1 1 -28.9 0M180.04 110.94a42.55 42.55 0 1 1 85.1 0a42.55 42.55 0 1 1 -85.1 0M179.04 114.37a48 48 0 1 1 96.01 0a48 48 0 1 1 -96.01 0M178.49 109.98a43.46 43.46 0 1 1 86.92 0a43.46 43.46 0 1 1 -86.92 0M179.61 115.71a58.69 58.69 0 1 1 117.39 0a58.69 58.69 0 1 1 -117.39 0M180 109.94a79.18 79.18 0 1 1 158.35 0a79.18 79.18 0 1 1 -158.35 0M177.07 112.27a79.05 79.05 0 1 1 158.11 0a79.05 79.05 0 1 1 -158.11 0M179.57 113.36a79.12 79.12 0 1 1 158.24 0a79.12 79.12 0 1 1 -158.24 0M177.61 112.5a16.54 16.54 0 1 1 33.07 0a16.54 16.54 0 1 1 -33.07 0M177.76 108.83a57.27 57.27 0 1 1 114.53 0a57.27 57.27 0 1 1 -114.53 0M178.14 116.09a63.85 63.85 0 1 1 127.7 0a63.85 63.85 0 1 1 -127.7 0M178.37 111.81a21.33 21.33 0 1 1 42.66 0a21.33 21.33 0 1 1 -42.66 0M180.07 113.86a75.43 75.43 0 1 1 150.86 0a75.43 75.43 0 1 1 -150.86 0M177.86 112.45a42.88 42.88 0 1 1 85.75 0a42.88 42.88 0 1 1 -85.75 0M179.57 111.95a57.65 57.65 0 1 1 115.31 0a57.65 57.65 0 1 1 -115.31 0M179.77 113.67a17.06 17.06 0 1 1 34.12 0a17.06 17.06 0 1 1 -34.12 0M180.23 112.64a44.5 44.5 0 1 1 89 0a44.5 44.5 0 1 1 -89 0M177.81 113.85a51.76 51.76 0 1 1 103.52 0a51.76 51.76 0 1 1 -103.52 0M177.76 109.41a64.73 64.73 0 1 1 129.47 0a64.73 64.73 0 1 1 -129.47 0M178.42 114.91a66.89 66.89 0 1 1 133.78 0a66.89 66.89 0 1 1 -133.78 0M178.58 116.22a68.02 68.02 0 1 1 136.04 0a68.02 68.02 0 1 1 -136.04 0M179.42 112.84a19.18 19.18 0 1 1 38.37 0a19.18 19.18 0 1 1 -38.37 0M178.48 109.28a23.05 23.05 0 1 1 46.1 0a23.05 23.05 0 1 1 -46.1 0M179.87 113.18a71.94 71.94 0 1 1 143.89 0a71.94 71.94 0 1 1 -143.89 0M178.08 113.75a63.53 63.53 0 1 1 127.06 0a63.53 63.53 0 1 1 -127.06 0M179.07 112.98a83.43 83.43 0 1 1 166.86 0a83.43 83.43 0 1 1 -166.86 0M180.34 115.06a29.59 29.59 0 1 1 59.17 0a29.59 29.59 0 1 1 -59.17 0M178.29 113.92a77.08 77.08 0 1 1 154.16 0a77.08 77.08 0 1 1 -154.16 0M177.78 109.15a68 68 0 1 1 136 0a68 68 0 1 1 -136 0M178.71 111.27a76.64 76.64 0 1 1 153.27 0a76.64 76.64 0 1 1 -153.27 0M177.38 115.15a37.21 37.21 0 1 1 74.41 0a37.21 37.21 0 1 1 -74.41 0M179.7 113.57a34.07 34.07 0 1 1 68.15 0a34.07 34.07 0 1 1 -68.15 0M177.89 112.77a48.09 48.09 0 1 1 96.18 0a48.09 48.09 0 1 1 -96.18 0M178.25 109.67a15.79 15.79 0 1 1 31.58 0a15.79 15.79 0 1 1 -31.58 0M178.51 110.82a85.94 85.94 0 1 1 171.87 0a85.94 85.94 0 1 1 -171.87 0M178.71 112.79a46.94 46.94 0 1 1 93.87 0a46.94 46.94 0 1 1 -93.87 0M177.17 111.74a18.08 18.08 0 1 1 36.16 0a18.08 18.08 0 1 1 -36.16 0M178.19 113.97a59.2 59.2 0 1 1 118.4 0a59.2 59.2 0 1 1 -118.4 0M178.33 109.5a74.31 74.31 0 1 1 148.62 0a74.31 74.31 0 1 1 -148.62 0M178.92 110.77a58.78 58.78 0 1 1 117.56 0a58.78 58.78 0 1 1 -117.56 0M180.14 111.25a53.51 53.51 0 1 1 107.01 0a53.51 53.51 0 1 1 -107.01 0M178 114.12a87.62 87.62 0 1 1 175.25 0a87.62 87.62 0 1 1 -175.25 0M179.04 115a37.03 37.03 0 1 1 74.05 0a37.03 37.03 0 1 1 -74.05 0M179.65 114.2a31.67 31.67 0 1 1 63.33 0a31.67 31.67 0 1 1 -63.33 0M179.41 113a71.55 71.55 0 1 1 143.1 0a71.55 71.55 0 1 1 -143.1 0M180.23 111.59a46.48 46.48 0 1 1 92.96 0a46.48 46.48 0 1 1 -92.96 0M178.52 115.78a44.74 44.74 0 1 1 89.48 0a44.74 44.74 0 1 1 -89.48 0M179.23 111.54a35.9 35.9 0 1 1 71.79 0a35.9 35.9 0 1 1 -71.79 0M180.3 109.62a83.84 83.84 0 1 1 167.68 0a83.84 83.84 0 1 1 -167.68 0M179.16 115.04a16.3 16.3 0 1 1 32.61 0a16.3 16.3 0 1 1 -32.61 0M178.41 110.43a39.96 39.96 0 1 1 79.92 0a39.96 39.96 0 1 1 -79.92 0M179.9 112.92a46.49 46.49 0 1 1 92.97 0a46.49 46.49 0 1 1 -92.97 0M179.19 117.25a22.17 22.17 0 1 1 44.33 0a22.17 22.17 0 1 1 -44.33 0M179.48 112.13a58.87 58.87 0 1 1 117.73 0a58.87 58.87 0 1 1 -117.73 0M177.87 109.46a78.66 78.66 0 1 1 157.32 0a78.66 78.66 0 1 1 -157.32 0M180.38 117.15a25.36 25.36 0 1 1 50.73 0a25.36 25.36 0 1 1 -50.73 0M177.78 116.5a40.26 40.26 0 1 1 80.52 0a40.26 40.26 0 1 1 -80.52 0M178.74 113.34a54.52 54.52 0 1 1 109.04 0a54.52 54.52 0 1 1 -109.04 0M179.06 115.51a51.93 51.93 0 1 1 103.86 0a51.93 51.93 0 1 1 -103.86 0M178.65 109.13a64.91 64.91 0 1 1 129.81 0a64.91 64.91 0 1 1 -129.81 0M178.04 111.12a83.77 83.77 0 1 1 167.53 0a83.77 83.77 0 1 1 -167.53 0M179.18 113.61a79.75 79.75 0 1 1 159.51 0a79.75 79.75 0 1 1 -159.51 0M179.76 116.9a42.19 42.19 0 1 1 84.37 0a42.19 42.19 0 1 1 -84.37 0M178.97 115.71a28.05 28.05 0 1 1 56.09 0a28.05 28.05 0 1 1 -56.09 0M177.56 111.95a58.78 58.78 0 1 1 117.56 0a58.78 58.78 0 1 1 -117.56 0M178.49 110.28a72.7 72.7 0 1 1 145.4 0a72.7 72.7 0 1 1 -145.4 0M178.05 114.14a70.92 70.92 0 1 1 141.84 0a70.92 70.92 0 1 1 -141.84 0M178.39 115.76a65.28 65.28 0 1 1 130.55 0a65.28 65.28 0 1 1 -130.55 0M180.39 115.93a15.52 15.52 0 1 1 31.04 0a15.52 15.52 0 1 1 -31.04 0M177.51 111.54a21.6 21.6 0 1 1 43.2 0a21.6 21.6 0 1 1 -43.2 0M179.64 116.37a17.99 17.99 0 1 1 35.98 0a17.99 17.99 0 1 1 -35.98 0M177.42 111.19a64.52 64.52 0 1 1 129.05 0a64.52 64.52 0 1 1 -129.05 0M180.33 112.43a42.27 42.27 0 1 1 84.53 0a42.27 42.27 0 1 1 -84.53 0M178.04 108.74a43.88 43.88 0 1 1 87.76 0a43.88 43.88 0 1 1 -87.76 0M178.46 115.76a64.26 64.26 0 1 1 128.51 0a64.26 64.26 0 1 1 -128.51 0M177.18 112.05a76.64 76.64 0 1 1 153.28 0a76.64 76.64 0 1 1 -153.28 0M180.45 113.04a60.32 60.32 0 1 1 120.65 0a60.32 60.32 0 1 1 -120.65 0M178.36 114.76a77.78 77.78 0 1 1 155.55 0a77.78 77.78 0 1 1 -155.55 0M177.45 114.73a87.62 87.62 0 1 1 175.25 0a87.62 87.62 0 1 1 -175.25 0M178.66 112.27a46.4 46.4 0 1 1 92.8 0a46.4 46.4 0 1 1 -92.8 0M179.62 116.14a53.66 53.66 0 1 1 107.32 0a53.66 53.66 0 1 1 -107.32 0M178.84 116.36a34.37 34.37 0 1 1 68.74 0a34.37 34.37 0 1 1 -68.74 0M177.96 115.16a87.62 87.62 0 1 1 175.25 0a87.62 87.62 0 1 1 -175.25 0M178.67 116.8a63.24 63.24 0 1 1 126.48 0a63.24 63.24 0 1 1 -126.48 0M179.34 113.33a42.77 42.77 0 1 1 85.54 0a42.77 42.77 0 1 1 -85.54 0M177.83 116.32a42.4 42.4 0 1 1 84.8 0a42.4 42.4 0 1 1 -84.8 0M178.45 110.52a24.7 24.7 0 1 1 49.4 0a24.7 24.7 0 1 1 -49.4 0M179.28 112.44a63.04 63.04 0 1 1 126.08 0a63.04 63.04 0 1 1 -126.08 0M180.01 114.39a27.27 27.27 0 1 1 54.55 0a27.27 27.27 0 1 1 -54.55 0M178.22 117.2a77.89 77.89 0 1 1 155.77 0a77.89 77.89 0 1 1 -155.77 0M178.59 114.45a42.79 42.79 0 1 1 85.58 0a42.79 42.79 0 1 1 -85.58 0M180.12 111.14a23.36 23.36 0 1 1 46.71 0a23.36 23.36 0 1 1 -46.71 0M177.85 109.28a66.36 66.36 0 1 1 132.71 0a66.36 66.36 0 1 1 -132.71 0M179.7 117.07a43.3 43.3 0 1 1 86.6 0a43.3 43.3 0 1 1 -86.6 0M177.63 112.03a38.01 38.01 0 1 1 76.03 0a38.01 38.01 0 1 1 -76.03 0M177.37 112.53a71.99 71.99 0 1 1 143.98 0a71.99 71.99 0 1 1 -143.98 0M177.45 112.43a58.36 58.36 0 1 1 116.73 0a58.36 58.36 0 1 1 -116.73 0M177.4 112.8a79.93 79.93 0 1 1 159.87 0a79.93 79.93 0 1 1 -159.87 0M177.4 116.76a63.18 63.18 0 1 1 126.35 0a63.18 63.18 0 1 1 -126.35 0M178.59 116.61a35.28 35.28 0 1 1 70.57 0a35.28 35.28 0 1 1 -70.57 0M179.14 116.64a71.7 71.7 0 1 1 143.41 0a71.7 71.7 0 1 1 -143.41 0M179.64 111.51a82.68 82.68 0 1 1 165.36 0a82.68 82.68 0 1 1 -165.36 0M178.11 109.11a35.51 35.51 0 1 1 71.02 0a35.51 35.51 0 1 1 -71.02 0M179.85 115.24a46.61 46.61 0 1 1 93.22 0a46.61 46.61 0 1 1 -93.22 0M178.67 113.18a67.91 67.91 0 1 1 135.83 0a67.91 67.91 0 1 1 -135.83 0M178.96 111.31a67.76 67.76 0 1 1 135.51 0a67.76 67.76 0 1 1 -135.51 0M179.73 113.23a49.08 49.08 0 1 1 98.15 0a49.08 49.08 0 1 1 -98.15 0M177.22 113.87a72.48 72.48 0 1 1 144.96 0a72.48 72.48 0 1 1 -144.96 0M178.44 115.01a37.24 37.24 0 1 1 74.48 0a37.24 37.24 0 1 1 -74.48 0M178.14 115.26a38.28 38.28 0 1 1 76.56 0a38.28 38.28 0 1 1 -76.56 0M178.54 112.09a21.43 21.43 0 1 1 42.87 0a21.43 21.43 0 1 1 -42.87 0M180.17 109.53a42.04 42.04 0 1 1 84.07 0a42.04 42.04 0 1 1 -84.07 0M180.41 109.02a70.58 70.58 0 1 1 141.16 0a70.58 70.58 0 1 1 -141.16 0M177.82 116.27a12.28 12.28 0 1 1 24.56 0a12.28 12.28 0 1 1 -24.56 0M179.32 115a40.4 40.4 0 1 1 80.8 0a40.4 40.4 0 1 1 -80.8 0M177.3 111.8a58 58 0 1 1 116.01 0a58 58 0 1 1 -116.01 0M178.56 114.88a56.37 56.37 0 1 1 112.74 0a56.37 56.37 0 1 1 -112.74 0M180.4 111.53a67.92 67.92 0 1 1 135.84 0a67.92 67.92 0 1 1 -135.84 0M179.93 109.61a37.69 37.69 0 1 1 75.38 0a37.69 37.69 0 1 1 -75.38 0M179.05 111.03a53.23 53.23 0 1 1 106.46 0a53.23 53.23 0 1 1 -106.46 0M179.51 111.93a36 36 0 1 1 71.99 0a36 36 0 1 1 -71.99 0M178.19 109.25a62.37 62.37 0 1 1 124.73 0a62.37 62.37 0 1 1 -124.73 0M178.3 109.55a38.47 38.47 0 1 1 76.93 0a38.47 38.47 0 1 1 -76.93 0M177.5 110.35a65.51 65.51 0 1 1 131.01 0a65.51 65.51 0 1 1 -131.01 0M178.05 114.4a72.21 72.21 0 1 1 144.41 0a72.21 72.21 0 1 1 -144.41 0M179.6 112.77a34 34 0 1 1 68 0a34 34 0 1 1 -68 0M179.56 109.94a79.32 79.32 0 1 1 158.64 0a79.32 79.32 0 1 1 -158.64 0M179.47 109.61a64.38 64.38 0 1 1 128.75 0a64.38 64.38 0 1 1 -128.75 0M180.07 109.55a31.59 31.59 0 1 1 63.18 0a31.59 31.59 0 1 1 -63.18 0M179.92 114.89a62.23 62.23 0 1 1 124.45 0a62.23 62.23 0 1 1 -124.45 0M178.34 117.07a87.56 87.56 0 1 1 175.12 0a87.56 87.56 0 1 1 -175.12 0M178.38 113.88a68.88 68.88 0 1 1 137.75 0a68.88 68.88 0 1 1 -137.75 0M177.05 111.33a27.8 27.8 0 1 1 55.6 0a27.8 27.8 0 1 1 -55.6 0M179.4 111.58a14.16 14.16 0 1 1 28.31 0a14.16 14.16 0 1 1 -28.31 0M178.58 109.95a15.69 15.69 0 1 1 31.38 0a15.69 15.69 0 1 1 -31.38 0M180.25 114.84a77.15 77.15 0 1 1 154.29 0a77.15 77.15 0 1 1 -154.29 0M179.87 111.78a24.12 24.12 0 1 1 48.25 0a24.12 24.12 0 1 1 -48.25 0M179.16 110.92a17.47 17.47 0 1 1 34.94 0a17.47 17.47 0 1 1 -34.94 0M177.94 109.28a36.93 36.93 0 1 1 73.86 0a36.93 36.93 0 1 1 -73.86 0M179.64 115.41a72.21 72.21 0 1 1 144.41 0a72.21 72.21 0 1 1 -144.41 0M177.2 115.28a84.36 84.36 0 1 1 168.72 0a84.36 84.36 0 1 1 -168.72 0M179.11 110a26.23 26.23 0 1 1 52.46 0a26.23 26.23 0 1 1 -52.46 0M177.54 110.49a78.83 78.83 0 1 1 157.67 0a78.83 78.83 0 1 1 -157.67 0M180.22 109.18a75.96 75.96 0 1 1 151.92 0a75.96 75.96 0 1 1 -151.92 0M178.22 114.1a23.83 23.83 0 1 1 47.65 0a23.83 23.83 0 1 1 -47.65 0M180 110.02a30.9 30.9 0 1 1 61.8 0a30.9 30.9 0 1 1 -61.8 0M178.95 109.79a37.03 37.03 0 1 1 74.05 0a37.03 37.03 0 1 1 -74.05 0M177.84 110.98a74.67 74.67 0 1 1 149.34 0a74.67 74.67 0 1 1 -149.34 0M177.2 117.2a75.73 75.73 0 1 1 151.45 0a75.73 75.73 0 1 1 -151.45 0M179.66 115.89a19.97 19.97 0 1 1 39.93 0a19.97 19.97 0 1 1 -39.93 0M178.63 116.43a36.17 36.17 0 1 1 72.34 0a36.17 36.17 0 1 1 -72.34 0M177.21 111.55a36.51 36.51 0 1 1 73.03 0a36.51 36.51 0 1 1 -73.03 0M179.8 114.2a47.9 47.9 0 1 1 95.8 0a47.9 47.9 0 1 1 -95.8 0M178.82 114.12a56.36 56.36 0 1 1 112.73 0a56.36 56.36 0 1 1 -112.73 0M178.1 116.58a77.96 77.96 0 1 1 155.93 0a77.96 77.96 0 1 1 -155.93 0"/><circle class="k" cx="178.75" cy="113" r="7.45"/></svg></div>
+    <fieldset class="ctl pick" data-for="loop">
+      <legend class="vh">Which use of the phone?</legend>
+      <label><input type="radio" name="use" value="all" checked>All</label>
+      <label><input type="radio" name="use" value="talk">Messaging</label>
+      <label><input type="radio" name="use" value="feed">Feeds</label>
+      <label><input type="radio" name="use" value="rest">The rest</label>
+      <p class="out" id="use-out" aria-live="polite">One line for each of the <b>222 episodes</b>: how it felt before, and how it felt after.</p>
+    </fieldset>
+  </figure>
+  <p class="ask">How do teenagers feel before they open an app, and after they close it?</p>
+  <p class="facts"><b>Intervening in the Digital Cycle.</b> With <b>Anja Stevic</b> and <b>Sunny Xun Liu</b>, Stanford Social Media Lab. I analyzed the 222 episodes of use that teenagers drew. The paper was <b>presented at Cambridge</b> and is <b>under review at New Media &amp; Society</b>. June to August 2026.</p>
+  <a class="go" href="before-and-after/"><span class="duo" aria-hidden="true"><i></i><i></i><i><b></b></i></span><span>Draw your own loop</span></a>
+</section>
 </div>
 
-<section id="about">
-  <div class="wrap sec-grid reveal">
-    <div class="sec-label"><span class="n">01</span>About</div>
-    <div class="prose">
-      <h2>Psychological insight in the service of better decisions.</h2>
-      <p>I am a psychology graduate and MSc student at the University of Navarra, conducting research with faculty at Berkeley Haas and Stanford GSB. My academic interests center on social psychology and its applications to business and management.</p>
-      <p>Drawing on a background in clinical and developmental psychology, I study the psychological processes underlying human judgment, decision-making and social behavior.</p>
-      <p>I am driven by a vocation for the <em>res publica</em>: I believe psychological insight should serve the public good, a conviction reflected in my leadership at Llotja Catalunya and my public-service work at San Francisco City Hall.</p>
-      <div class="interests">
-        <span class="chip">Social psychology</span><span class="chip">Judgment &amp; decision-making</span><span class="chip">Organizational behavior</span><span class="chip">Consumer behavior</span><span class="chip">Human vs. AI judgment</span><span class="chip">Experimental design</span><span class="chip">Quantitative research</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="research">
-  <div class="wrap sec-grid">
-    <div class="sec-label reveal"><span class="n">02</span>Research</div>
+<section class="exp" id="experience" tabindex="-1">
+  <div class="head">
     <div>
-      <h2 class="reveal">Current and recent projects</h2>
-      <div class="projects reveal">
-        <article class="proj">
-          <div class="proj-top"><span class="inst">Stanford GSB</span><span class="status live">Aug 2026 – present</span></div>
-          <h3>AI Job Insecurity: How Workers Think and Decide</h3>
-          <p>A multi-study organizational behavior project examining how AI-related job insecurity shapes worker behavior, self-concept and decision-making. I lead the Understanding America Study workstream: secondary-data analysis, behavioral measurement, and research on future orientation and intertemporal choice.</p>
-          <div class="with">Co-author with <b>Dr. Sebnem Ture</b> and <b>Prof. Brian S. Lowery</b></div>
-        </article>
-        <article class="proj">
-          <div class="proj-top"><span class="inst">Berkeley Haas</span><span class="status live">Aug 2026 – present</span></div>
-          <h3>Personalized Social Media Feedback: Motivation or Defensiveness?</h3>
-          <p>An experimental consumer behavior project on how people respond to personalized versus general feedback about their social media use, and whether feedback that challenges self-perceptions triggers defensiveness. I am developing the design, measures, feedback materials and participant classification for the first study.</p>
-          <div class="with">With <b>Prof. Clayton R. Critcher</b></div>
-        </article>
-        <article class="proj">
-          <div class="proj-top"><span class="inst">Berkeley Haas</span><span class="status live">Jun 2026 – present</span></div>
-          <h3>Human vs. AI: Rule Learning, Accuracy and Confidence</h3>
-          <p>Behavioral research on how people and large language models learn rules, make judgments and calibrate confidence. I developed a Rule Learning Task with systematically varied difficulty and contributed to its implementation and to the accuracy and confidence measures used to compare human and AI performance.</p>
-          <div class="with">With <b>Prof. Don A. Moore</b></div>
-        </article>
-        <article class="proj">
-          <div class="proj-top"><span class="inst">Stanford Social Media Lab</span><span class="status">Jun – Aug 2026</span></div>
-          <h3>The Digital Loop: Emotions Before and After Social Media Use</h3>
-          <p>Contributed to a project examining emotional changes around episodes of social and digital media use: episode-level analyses, emotion-transition coding, platform classification and sensitivity checks, feeding a submitted manuscript.</p>
-          <div class="with">Led by <b>Dr. Anja Stevic</b> · lab directed by Prof. Jeff Hancock</div>
-        </article>
-      </div>
+      <h2>Experience</h2>
+      <p class="lead">Where I learned to mind my&nbsp;p’s&nbsp;and&nbsp;q’s.</p>
+    </div>
+    <div class="when ctl">
+      <label for="month" id="month-out">In August 2026, five of these were happening at once. Pick any month.</label>
+      <input type="range" id="month" min="0" max="41" value="41" data-rest="In August 2026, five of these were happening at once. Pick any month.">
+      <p class="years" aria-hidden="true"><span style="left:14.6%">2024</span><span style="left:43.9%">2025</span><span style="left:73.2%">2026</span></p>
+      <button type="button" id="month-all">Show everything</button>
     </div>
   </div>
+  <ol class="jobs" id="work">
+    <li class="a" data-from="37" data-to="41"><h3>Stanford <span class="nw">GSB<span class="i"><svg viewBox="0 0 188 644" aria-hidden="true"><path d="M94 194A316.28 316.28 0 0 1 94 644A316.28 316.28 0 0 1 94 194Z"/><circle cx="94" cy="80" r="80"/></svg><span class="vh"> and </span></span></span></h3><p>Research assistant and co-author in organizational behavior, with <b>Brian S. Lowery</b> and <b>Şebnem Türe</b>. Since August 2026.</p></li>
+    <li class="a" data-from="35" data-to="41"><h3>Berkeley <span class="nw">Haas<span class="i"><svg viewBox="0 0 188 644" aria-hidden="true"><path d="M94 194A316.28 316.28 0 0 1 94 644A316.28 316.28 0 0 1 94 194Z"/><circle cx="94" cy="80" r="80"/></svg><span class="vh"> and </span></span></span></h3><p>Research assistant, with <b>Don A. Moore</b> on judgment and <b>Clayton R. Critcher</b> on consumer behavior. Since June 2026.</p></li>
+    <li class="b" data-from="35" data-to="38"><h3>San Francisco<br>City <span class="nw">Hall<span class="i"><svg viewBox="0 0 188 644" aria-hidden="true"><path d="M94 194A316.28 316.28 0 0 1 94 644A316.28 316.28 0 0 1 94 194Z"/><circle cx="94" cy="80" r="80"/></svg><span class="vh"> and </span></span></span></h3><p>Legislative intern to Supervisor Stephen Sherrill. I led research on housing and zoning, retail theft and big public events, and wrote it up as policy briefs. June to September 2026.</p></li>
+    <li class="c" data-from="22" data-to="38">
+      <div class="stage"><img src="assets/llotja-700.2fd86cf92f.webp" srcset="assets/llotja-700.2fd86cf92f.webp 700w, assets/llotja-1360.639118632d.webp 1360w" sizes="(min-width:900px) 46vw, 84vw" width="700" height="502" loading="lazy" decoding="async" alt="Pere Aragonès and Pau Piqué face to face on stage, a small table with two bottles between them"></div>
+      <div><h3>Llotja<br><span class="nw">Catalunya<span class="i"><svg viewBox="0 0 188 644" aria-hidden="true"><path d="M94 194A316.28 316.28 0 0 1 94 644A316.28 316.28 0 0 1 94 194Z"/><circle cx="94" cy="80" r="80"/></svg><span class="vh"> and </span></span></span></h3><p>Head of projects and member of the board. A student-led platform that puts young people face to face with those who run politics, business and universities. May 2025 to September 2026.</p>
+      <p>On stage: a conversation with Pere Aragonès, 132nd President of Catalonia, at the Reial Cercle Artístic in Barcelona. For once, I am the q.</p></div>
+    </li>
+    <li class="d" data-from="35" data-to="37"><h3>Stanford Social Media <span class="nw">Lab<span class="i"><svg viewBox="0 0 236 680" aria-hidden="true"><path d="M118 230A273.51 273.51 0 0 1 118 680A273.51 273.51 0 0 1 118 230Z"/><circle cx="118" cy="98" r="98"/></svg><span class="vh"> and </span></span></span></h3><p>Research assistant, with <b>Anja Stevic</b> on how teenagers feel before and after social media, and <b>Anthony Chen</b> on how they may respond to new age limits. June to August 2026.</p></li>
+    <li class="d" data-from="31" data-to="34"><h3>Clínica <span class="nw">Support<span class="i"><svg viewBox="0 0 236 680" aria-hidden="true"><path d="M118 230A273.51 273.51 0 0 1 118 680A273.51 273.51 0 0 1 118 230Z"/><circle cx="118" cy="98" r="98"/></svg><span class="vh"> and </span></span></span></h3><p>Clinical psychology intern, with children, adolescents and adults. February to May 2026.</p></li>
+    <li class="d" data-from="5" data-to="35"><h3>Dale Una <span class="nw">Vuelta<span class="i"><svg viewBox="0 0 236 680" aria-hidden="true"><path d="M118 230A273.51 273.51 0 0 1 118 680A273.51 273.51 0 0 1 118 230Z"/><circle cx="118" cy="98" r="98"/></svg><span class="vh"> and </span></span></span></h3><p>Institutional partnerships for an NGO on problematic pornography use. December 2023 to June 2026.</p></li>
+    <li class="d" data-from="19" data-to="22"><h3>La Farga <span class="nw">school<span class="i"><svg viewBox="0 0 236 680" aria-hidden="true"><path d="M118 230A273.51 273.51 0 0 1 118 680A273.51 273.51 0 0 1 118 230Z"/><circle cx="118" cy="98" r="98"/></svg><span class="vh"> and </span></span></span></h3><p>Educational psychology intern. I drew sociograms of who gets along with whom. February to May 2025.</p></li>
+    <li class="d" data-from="2" data-to="22"><h3>Col·legi Major <span class="nw">Pedralbes<span class="i"><svg viewBox="0 0 236 680" aria-hidden="true"><path d="M118 230A273.51 273.51 0 0 1 118 680A273.51 273.51 0 0 1 118 230Z"/><circle cx="118" cy="98" r="98"/></svg><span class="vh"> and </span></span></span></h3><p>Ran the public talks. Guests: Miquel Roca, a father of the Spanish Constitution, former Catalan president Artur Mas and US Consul General Katie Stana. September 2023 to May 2025.</p></li>
+    <li class="d" data-from="0" data-to="4"><h3>Nairobi and El Raval</h3><p>Volunteer. Taught English, math and science in the Mukuru settlement, and with Braval in Barcelona. 2022 and 2023.</p></li>
+  </ol>
 </section>
 
-<section id="experience">
-  <div class="wrap sec-grid">
-    <div class="sec-label reveal"><span class="n">03</span>Experience</div>
-    <div>
-      <h2 class="reveal">Research, public service and leadership</h2>
+<section class="stu" id="studies" tabindex="-1">
+  <h2>Studies</h2>
+  <figure data-fig="chain" class="bleed">
+    <div class="box"><svg class="still wide" viewBox="0 0 1440 440" aria-hidden="true"><circle class="p" cx="169.19" cy="220" r="36.71"/><circle class="p" cx="282.04" cy="220" r="88.68"/><circle class="p" cx="488.68" cy="220" r="140.93"/><circle class="p" cx="757.59" cy="220" r="157.85"/><circle class="open" cx="1092.85" cy="220" r="212.92" stroke-width="3.5"/><path class="k" d="M196.74 195.74A36.71 36.71 0 0 1 196.74 244.26A88.68 88.68 0 0 1 196.74 195.74Z"/><path class="k" d="M356.33 171.58A88.68 88.68 0 0 1 356.33 268.42A140.93 140.93 0 0 1 356.33 171.58Z"/><path class="k" d="M613.74 155.01A140.93 140.93 0 0 1 613.74 284.99A157.85 157.85 0 0 1 613.74 155.01Z"/><path class="k" d="M893.65 139.99A157.85 157.85 0 0 1 893.65 300.01A214.67 214.67 0 0 1 893.65 139.99Z"/><text class="t w" x="162.92" y="224.32" font-size="15.42" text-anchor="middle">Lleida</text><text class="t w" x="276.82" y="227.13" font-size="25.46" text-anchor="middle">Barcelona</text><text class="t w" x="485.23" y="232.95" font-size="46.25" text-anchor="middle">Berkeley</text><text class="t w" x="753.9" y="238.56" font-size="66.3" text-anchor="middle">Madrid</text><text class="t w" x="1111.48" y="191.15" font-size="36.06" text-anchor="middle">Next: a PhD in</text><text class="t w" x="1111.48" y="230.82" font-size="36.06" text-anchor="middle">organizational</text><text class="t w" x="1111.48" y="270.49" font-size="36.06" text-anchor="middle">behavior</text></svg><svg class="still narrow" viewBox="0 0 390 132" aria-hidden="true"><circle class="p" cx="34.09" cy="66" r="10.77"/><circle class="p" cx="67.21" cy="66" r="26.02"/><circle class="p" cx="127.85" cy="66" r="41.36"/><circle class="p" cx="206.77" cy="66" r="46.32"/><circle class="open" cx="305.16" cy="66" r="62" stroke-width="2"/><path class="k" d="M42.18 58.88A10.77 10.77 0 0 1 42.18 73.12A26.02 26.02 0 0 1 42.18 58.88Z"/><path class="k" d="M89.01 51.79A26.02 26.02 0 0 1 89.01 80.21A41.36 41.36 0 0 1 89.01 51.79Z"/><path class="k" d="M164.55 46.93A41.36 41.36 0 0 1 164.55 85.07A46.32 46.32 0 0 1 164.55 46.93Z"/><path class="k" d="M246.7 42.52A46.32 46.32 0 0 1 246.7 89.48A63 63 0 0 1 246.7 42.52Z"/><text class="t w" x="126.84" y="69.8" font-size="13.57" text-anchor="middle">Berkeley</text><text class="t w" x="205.69" y="71.45" font-size="19.46" text-anchor="middle">Madrid</text><text class="t w" x="310.63" y="54.91" font-size="13.86" text-anchor="middle">Next: a PhD in</text><text class="t w" x="310.63" y="70.16" font-size="13.86" text-anchor="middle">organizational</text><text class="t w" x="310.63" y="85.4" font-size="13.86" text-anchor="middle">behavior</text></svg></div>
+    <p class="vh">Next: a PhD in organizational behavior</p>
+  </figure>
+  <ol class="places">
+    <li><b>Lleida</b> Institució Lleida, 2010 to 2022. Science track. Research thesis, 10&nbsp;out&nbsp;of&nbsp;10.</li>
+    <li><b>Barcelona</b> BSc in Psychology, Universitat Internacional de Catalunya, 2022 to 2026. Elected to the student council.</li>
+    <li><b>Berkeley</b> Visiting student in psychology, UC Berkeley, summer 2026, on a <span class="nw">UIC–Berkeley</span> scholarship.</li>
+    <li><b>Madrid</b> MSc in Psychology, University of Navarra, 2026 to 2028. Elected class representative.</li>
+  </ol>
+  <ul class="more">
+    <li><b>Speaks</b> Catalan, Spanish and English, plus some French. Cambridge C2 Proficiency, 221&nbsp;out&nbsp;of&nbsp;230.</li>
+    <li><b>Works with</b> experiments, longitudinal and secondary data, behavioral measures, psychological assessment, content analysis and interviews.</li>
+    <li><b>Honored by</b> the San Francisco Board of Supervisors, with a Certificate of Honor, August 2026.</li>
+    <li><b>Belongs to</b> the Society for Consumer Psychology and Nova Talent.</li>
+  </ul>
+</section>
 
-      <div class="group reveal">
-        <h4>Research</h4>
-        <div class="item">
-          <div class="when">Aug 2026 – present<span class="place">Palo Alto, CA · Hybrid</span></div>
-          <div><h3>Research Assistant</h3><div class="org">Stanford Graduate School of Business</div>
-            <ul><li>Research assistant and co-author with Dr. Sebnem Ture and Prof. Brian S. Lowery on a multi-study project on how AI-related job insecurity influences worker behavior and decision-making.</li>
-            <li>Quantitative research with the Understanding America Study: longitudinal survey-data integration, behavioral measurement and statistical analysis of future orientation and intertemporal choice.</li></ul></div>
-        </div>
-        <div class="item">
-          <div class="when">Jun 2026 – present<span class="place">Berkeley, CA · Hybrid</span></div>
-          <div><h3>Research Assistant</h3><div class="org">UC Berkeley, Haas School of Business</div>
-            <ul><li>Research assistant to Prof. Don A. Moore in judgment and decision-making and to Prof. Clayton R. Critcher in consumer behavior.</li>
-            <li>Developing experimental studies on how personalized social media feedback affects self-perception and motivation to change, and contributing to research comparing human and AI rule learning, judgment accuracy and confidence.</li></ul></div>
-        </div>
-        <div class="item">
-          <div class="when">Jun – Aug 2026<span class="place">Palo Alto, CA</span></div>
-          <div><h3>Research Assistant</h3><div class="org">Stanford University · Social Media Lab</div>
-            <ul><li>Research assistant to Dr. Anja Stevic, examining adolescent social media use, emotional experiences and self-regulation.</li>
-            <li>Analyzed digital-use episodes and pre/post emotional changes for the Digital Loop project, contributing to a research manuscript.</li></ul></div>
-        </div>
-      </div>
-
-      <div class="group reveal">
-        <h4>Public service &amp; leadership</h4>
-        <div class="item">
-          <div class="when">Jun – Sep 2026<span class="place">San Francisco, CA</span></div>
-          <div><h3>Legislative Intern, Office of Supervisor Stephen Sherrill</h3><div class="org">City and County of San Francisco</div>
-            <ul><li>Served in the Office of the District 2 Supervisor across legislative research, constituent services and government operations.</li>
-            <li>Led research on housing and zoning, retail theft, major public events and digital communication, preparing policy briefs and analytical reports for senior staff.</li></ul></div>
-        </div>
-        <div class="item">
-          <div class="when">May 2025 – Sep 2026<span class="place">Barcelona</span></div>
-          <div><h3>Head of Projects</h3><div class="org">Llotja Catalunya</div>
-            <ul><li>Board member, leading institutional events, visits and roundtables with figures from politics, business and academia.</li>
-            <li>Coordinated speaker relations and institutional partnerships connecting young talent in Catalonia with leaders in public affairs and civil society.</li></ul></div>
-        </div>
-        <div class="item">
-          <div class="when">Dec 2023 – Jun 2026<span class="place">Barcelona</span></div>
-          <div><h3>Institutional Partnerships Liaison</h3><div class="org">Dale Una Vuelta</div>
-            <ul><li>Built relationships with institutions and external partners supporting the non-profit's prevention, education and recovery mission.</li>
-            <li>Supported institutional outreach, partnership development and public-facing initiatives across Catalonia.</li></ul></div>
-        </div>
-        <div class="item">
-          <div class="when">Sep 2023 – May 2025<span class="place">Barcelona</span></div>
-          <div><h3>Public Programs Manager</h3><div class="org">Col·legi Major Pedralbes</div>
-            <ul><li>Curated guest talks bringing prominent figures in politics, business, law and diplomacy into the residential college's intellectual life.</li>
-            <li>Managed speaker relations, event planning and institutional outreach.</li></ul>
-            <p class="speakers">Speakers included <b>Miquel Roca Junyent</b>, <b>Katie Stana</b> (U.S. Consul General in Barcelona) and <b>Artur Mas</b>.</p></div>
-        </div>
-        <div class="item">
-          <div class="when">Sep 2023 – Sep 2024<span class="place">Barcelona</span></div>
-          <div><h3>Solidarity Commission President</h3><div class="org">Col·legi Major Pedralbes</div>
-            <ul><li>Organized volunteering with local NGOs, nursing homes, food support and special-education schools, including Escola Moragas and Fundació ESMEN.</li></ul></div>
-        </div>
-      </div>
-
-      <div class="group reveal">
-        <h4>Clinical &amp; educational practice</h4>
-        <div class="item">
-          <div class="when">Feb – May 2026<span class="place">Sant Cugat del Vallès</span></div>
-          <div><h3>Clinical Psychology Intern</h3><div class="org">Universitat Internacional de Catalunya · Clínica Support</div>
-            <ul><li>Assisted psychologists in supervised assessment and clinical sessions across child, adolescent and adult services.</li>
-            <li>Supported psychometric testing, clinical documentation, case histories and structured observation.</li></ul></div>
-        </div>
-        <div class="item">
-          <div class="when">Feb – May 2025<span class="place">Sant Cugat del Vallès</span></div>
-          <div><h3>Educational Psychology Intern</h3><div class="org">Col·legi La Farga</div>
-            <ul><li>Supported the Psychology &amp; Student Support Department on students' academic, social and emotional development.</li>
-            <li>Assisted with psychological and educational assessment, sociograms, individualized support planning and standardized testing.</li></ul></div>
-        </div>
-      </div>
+<section class="con" id="contact" tabindex="-1">
+  <h2 class="vh">Pau<span class="i"><svg viewBox="0 0 188 644" aria-hidden="true"><path d="M94 194A316.28 316.28 0 0 1 94 644A316.28 316.28 0 0 1 94 194Z"/><circle cx="94" cy="80" r="80"/></svg><span class="vh"> and </span></span>you</h2>
+  <div class="meet">
+    <figure data-fig="pair">
+      <div class="box"><svg class="still wide" viewBox="0 0 860 470" aria-hidden="true"><circle class="p" cx="202.1" cy="202.1" r="202.1"/><path class="q" d="M695.22 0H735.64V470H695.22V323.36A202.1 202.1 0 1 1 695.22 80.84Z"/><text x="175.58" y="224.33" font-size="101.05" class="t w" text-anchor="middle">Pau</text><text x="551.98" y="224.33" font-size="101.05" class="t w" text-anchor="middle">you</text><path class="k" d="M367.82 86.43A202.1 202.1 0 0 1 367.82 317.77A202.1 202.1 0 0 1 367.82 86.43Z"/></svg><svg class="still narrow" viewBox="0 0 390 250" aria-hidden="true"><circle class="p" cx="94.77" cy="94.77" r="94.77"/><path class="q" d="M326.01 0H344.96V250H326.01V151.63A94.77 94.77 0 1 1 326.01 37.91Z"/><text x="82.34" y="105.19" font-size="47.39" class="t w" text-anchor="middle">Pau</text><text x="258.84" y="105.19" font-size="47.39" class="t w" text-anchor="middle">you</text><path class="k" d="M172.48 40.53A94.77 94.77 0 0 1 172.48 149.01A94.77 94.77 0 0 1 172.48 40.53Z"/></svg></div>
+    </figure>
+    <div class="ctl" data-for="pair">
+      <p class="out" id="close-out" aria-live="polite">You know one word of Catalan.</p>
+      <input type="range" id="close" min="1" max="7" step="1" value="4" data-steps='["We are strangers.","You opened the page.","You moved a circle.","You know one word of Catalan.","You wrote to me.","We disagreed over coffee.","We are co-authors."]'>
+      <label for="close">How close are we?</label>
     </div>
   </div>
-</section>
-
-<section id="education">
-  <div class="wrap sec-grid">
-    <div class="sec-label reveal"><span class="n">04</span>Education</div>
-    <div class="reveal">
-      <h2>Education</h2>
-      <div class="item">
-        <div class="when">Sep 2026 – Feb 2028<span class="place">Madrid</span></div>
-        <div><h3>MSc in Psychology</h3><div class="org">Universidad de Navarra · Madrid Graduate Campus</div>
-          <ul><li>Graduate studies focused on human behavior, research methodology and behavioral interventions.</li><li>Elected Class Representative.</li></ul></div>
-      </div>
-      <div class="item">
-        <div class="when">Jun – Aug 2026<span class="place">Berkeley, CA</span></div>
-        <div><h3>Visiting Student, Psychology</h3><div class="org">University of California, Berkeley</div>
-          <ul><li>Scholarship recipient through the UIC Barcelona – UC Berkeley partner program; coursework in social psychology and human behavior.</li></ul></div>
-      </div>
-      <div class="item">
-        <div class="when">Sep 2022 – Jun 2026<span class="place">Barcelona</span></div>
-        <div><h3>BSc in Psychology</h3><div class="org">Universitat Internacional de Catalunya</div>
-          <ul><li>Training across clinical, developmental and social psychology, with foundations in research methods and psychological assessment.</li><li>Elected Student Council Representative.</li></ul></div>
-      </div>
-      <div class="item">
-        <div class="when">2010 – 2022<span class="place">Alpicat, Lleida</span></div>
-        <div><h3>High School Diploma, Science Track</h3><div class="org">Institució Lleida · Col·legi Terraferma</div>
-          <ul><li>Final Research Project graded 10/10, on behavioral patterns associated with antisocial personality disorder.</li></ul></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="honors">
-  <div class="wrap sec-grid">
-    <div class="sec-label reveal"><span class="n">05</span>Honors</div>
-    <div class="reveal">
-      <h2>Honors, memberships and languages</h2>
-      <div class="cols">
-        <div>
-          <div class="honor"><div class="y">Aug 2026</div><h3>Certificate of Honor</h3><p>San Francisco Board of Supervisors, for distinction, merit and outstanding service to District 2 and the City and County of San Francisco.</p></div>
-          <div class="honor"><div class="y">May 2026</div><h3>UIC Barcelona – UC Berkeley Scholarship</h3><p>Competitive scholarship from Universitat Internacional de Catalunya for an academic and research exchange at UC Berkeley.</p></div>
-        </div>
-        <div>
-          <div class="honor"><div class="y">Oct 2026</div><h3>Society for Consumer Psychology</h3><p>Member of the international academic society for consumer psychology research.</p></div>
-          <div class="honor"><div class="y">Jun 2026</div><h3>Nova Talent</h3><p>Member of the selective global network for high-potential students and professionals.</p></div>
-          <div class="honor"><div class="y">Jun 2024</div><h3>C2 Proficiency in English</h3><p>University of Cambridge · score 221/230.</p></div>
-        </div>
-      </div>
-      <div class="langs">
-        <div class="lang"><b>Catalan</b><span>Native</span></div>
-        <div class="lang"><b>Spanish</b><span>Native</span></div>
-        <div class="lang"><b>English</b><span>Bilingual · C2</span></div>
-        <div class="lang"><b>French</b><span>Basic</span></div>
-      </div>
-    </div>
+  <div class="write">
+    <a class="mail" href="mailto:paupique04@gmail.com">paupique04@gmail.com</a>
+    <a class="in" href="https://www.linkedin.com/in/pau-pique-ayala/" rel="noopener">LinkedIn</a>
+    <a class="in" href="cv/">CV</a>
   </div>
 </section>
 </main>
-
-<footer id="contact">
-  <div class="wrap">
-    <p class="eyebrow">Contact</p>
-    <p class="big">Based in <em>Madrid</em>, working with research teams in California. Open to research collaborations and conversations.</p>
-    <div class="contact">
-      <a class="cbtn primary" href="mailto:paupique04@gmail.com">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3z M3 7l9 6 9-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
-        <span>paupique04@gmail.com</span>
-      </a>
-      <a class="cbtn" href="https://www.linkedin.com/in/pau-pique-ayala/" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.2c0-1.24-.02-2.84-1.73-2.84-1.73 0-2 1.35-2 2.75V21h-4z"/></svg>
-        <span>LinkedIn</span>
-      </a>
-    </div>
-    <div class="foot-bottom"><small>© 2026 Pau Piqué Ayala</small><a href="#top">Back to top ↑</a></div>
-  </div>
+<footer class="end">
+  <p>Pau Piqué<span class="i"><svg viewBox="0 0 188 644" aria-hidden="true"><path d="M94 194A316.28 316.28 0 0 1 94 644A316.28 316.28 0 0 1 94 194Z"/><circle cx="94" cy="80" r="80"/></svg><span class="vh"> and </span></span>Ayala, 2026. The seven pairs in the margin are the Inclusion of Other in the Self scale (Aron, Aron and Smollan, 1992), which psychologists use to ask how close two people feel. Photographs by The Aletheia Studio.</p>
 </footer>
+</div>
+<script>(()=>{'use strict';
+// Every figure is already drawn in the page as a fixed image. When it comes near the
+// screen a live copy takes its place; when it goes away, so does the copy. If a copy
+// breaks, the fixed image comes back and the rest of the figures never notice.
+const NS = 'http://www.w3.org/2000/svg';
+const F = [];
+const calm = matchMedia('(prefers-reduced-motion: reduce)');
+let raf = 0, last = 0;
 
-<script>
-(function(){
-  var nav=document.querySelector('header.nav');
-  function onScroll(){nav.classList.toggle('scrolled',window.scrollY>8)}
-  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
-  var els=document.querySelectorAll('.reveal');
-  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
-  var io=new IntersectionObserver(function(entries){entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{rootMargin:'0px 0px -8% 0px'});
-  els.forEach(function(e){io.observe(e)});
+function wake() {
+  if (raf || document.hidden) return;
+  last = 0;
+  raf = requestAnimationFrame(tick);
+}
+
+function tick(t) {
+  raf = 0;
+  const dt = last ? Math.min(.05, (t - last) / 1000) : 1 / 60;
+  last = t;
+  let go = false;
+  for (const f of F) {
+    if (!f.live) continue;
+    try { if (step(f, dt)) go = true; } catch (e) { fail(f, e); }
+  }
+  if (go && !document.hidden) raf = requestAnimationFrame(tick);
+}
+
+function step(f, dt) {
+  let moving = false;
+  const goal = f.entered ? f.to : f.st;
+  for (const k in goal) {
+    if (f.def.free && f.def.free.includes(k)) continue;
+    const d = goal[k] - f.st[k];
+    if (!d) continue;
+    f.dirty = true;
+    const rate = f.def.linear && f.def.linear[k];
+    if (calm.matches || Math.abs(d) < .0015) { f.st[k] = goal[k]; continue; }
+    f.st[k] += rate ? Math.sign(d) * Math.min(Math.abs(d), rate * dt) : d * (1 - Math.exp(-dt * (f.def.speed || 7)));
+    moving = true;
+  }
+  if (f.def.idle && f.seen && !calm.matches) { f.def.idle(f.st, dt); f.dirty = moving = true; }
+  if (f.dirty) { f.dirty = false; paint(f); }
+  return moving;
+}
+
+function paint(f) {
+  if (!f.w || !f.h) return;
+  if (f.def.canvas) {
+    const r = Math.min(2, devicePixelRatio || 1), c = f.live;
+    if (c.width !== Math.round(f.w * r) || c.height !== Math.round(f.h * r)) { c.width = Math.round(f.w * r); c.height = Math.round(f.h * r); }
+    const g = c.getContext('2d');
+    g.setTransform(r, 0, 0, r, 0, 0);
+    g.clearRect(0, 0, f.w, f.h);
+    f.def.canvas(g, f.w, f.h, f.st, getComputedStyle(f.root));
+  } else {
+    f.live.setAttribute('viewBox', `0 0 ${f.w} ${f.h}`);
+    f.live.innerHTML = f.def.draw(f.w, f.h, f.st);
+  }
+}
+
+function mount(f) {
+  if (f.live || f.dead) return;
+  try {
+    f.w = f.box.clientWidth; f.h = f.box.clientHeight;
+    const r = f.box.getBoundingClientRect();
+    if (r.top < innerHeight && r.bottom > 0) f.entered = true;
+    if (f.entered) f.st = { ...f.st, ...f.to };
+    f.live = f.def.canvas ? document.createElement('canvas') : document.createElementNS(NS, 'svg');
+    f.live.setAttribute('class', 'live');
+    f.live.setAttribute('aria-hidden', 'true');
+    paint(f);
+    f.box.append(f.live);
+    f.root.classList.add('on');
+    wake();
+  } catch (e) { fail(f, e); }
+}
+
+function unmount(f) {
+  if (!f.live) return;
+  f.root.classList.remove('on');
+  if (f.def.canvas) f.live.width = f.live.height = 0;
+  f.live.remove();
+  f.live = null;
+}
+
+function fail(f, e) {
+  f.dead = true;
+  unmount(f);
+  f.root.classList.add('off');
+  document.querySelectorAll(`[data-for="${f.name}"]`).forEach(c => c.classList.add('off'));
+  console.warn('figure', f.name, e);
+}
+
+const near = new IntersectionObserver(es => {
+  for (const e of es) { const f = F.find(f => f.box === e.target); if (f) (e.isIntersecting ? mount : unmount)(f); }
+}, { rootMargin: '70% 0px' });
+
+const seen = new IntersectionObserver(es => {
+  for (const e of es) {
+    const f = F.find(f => f.box === e.target);
+    if (!f) continue;
+    f.seen = e.isIntersecting;
+    // Seen well enough, or already gone past: it goes to its place.
+    if (e.intersectionRatio >= .35 || e.intersectionRect.height > innerHeight * .4 || (e.isIntersecting && e.boundingClientRect.top < 0)) f.entered = true;
+  }
+  wake();
+}, { threshold: [0, .35, .6] });
+
+const size = new ResizeObserver(es => {
+  for (const e of es) {
+    const f = F.find(f => f.box === e.target);
+    if (!f || !f.live) continue;
+    const w = f.box.clientWidth, h = f.box.clientHeight;
+    if (w === f.w && h === f.h) continue;
+    f.w = w; f.h = h; f.dirty = true;
+  }
+  wake();
+});
+
+// def: { state, start, draw(w,h,state) | canvas(ctx,w,h,state,css), speed, linear, idle }
+function fig(name, def) {
+  const root = document.querySelector(`[data-fig="${name}"]`);
+  const box = root && root.querySelector('.box');
+  if (!box) return { set() {} };
+  const f = { name, def, root, box, to: { ...def.state }, st: { ...(def.start || def.state) }, live: null, dead: false, entered: !def.start, seen: false, dirty: true, w: 0, h: 0 };
+  F.push(f);
+  root.classList.add('js');
+  near.observe(box); seen.observe(box); size.observe(box);
+  return { set(v) { Object.assign(f.to, v); f.entered = true; f.dirty = true; wake(); }, f };
+}
+
+document.addEventListener('visibilitychange', () => { if (!document.hidden) wake(); });
+addEventListener('pageshow', () => { for (const f of F) f.dirty = true; wake(); });
+calm.addEventListener('change', () => { for (const f of F) f.dirty = true; wake(); });
+
+// One block of behaviour that breaks must not take the others with it.
+function safely(name, fn) {
+  try { fn(); } catch (e) { console.warn(name, e); }
+}
+// Geometry shared by the build (to pre-draw every figure) and the browser (to move it).
+// A letter is a circle and a stem. p looks right, q looks left. Where two circles
+// overlap there is a lens: the i, "and".
+
+const n = v => Math.round(v * 100) / 100;
+
+// Lens between circle 1 (left) and circle 2 (right), both centred on y.
+function lens(x1, r1, x2, r2, y) {
+  const d = x2 - x1;
+  if (d >= r1 + r2 || r1 <= 0 || r2 <= 0) return '';
+  if (d <= Math.abs(r1 - r2)) {
+    const [x, r] = r1 < r2 ? [x1, r1] : [x2, r2];
+    return `M${n(x)} ${n(y - r)}A${n(r)} ${n(r)} 0 1 1 ${n(x)} ${n(y + r)}A${n(r)} ${n(r)} 0 1 1 ${n(x)} ${n(y - r)}Z`;
+  }
+  const a = (r1 * r1 - r2 * r2 + d * d) / (2 * d);
+  const h = Math.sqrt(Math.max(0, r1 * r1 - a * a));
+  const x = x1 + a, big1 = a < 0 ? 1 : 0, big2 = d - a < 0 ? 1 : 0;
+  return `M${n(x)} ${n(y - h)}A${n(r1)} ${n(r1)} 0 ${big1} 1 ${n(x)} ${n(y + h)}A${n(r2)} ${n(r2)} 0 ${big2} 1 ${n(x)} ${n(y - h)}Z`;
+}
+
+// Half the height of that lens and where it sits.
+function chord(x1, r1, x2, r2) {
+  const d = x2 - x1;
+  const a = (r1 * r1 - r2 * r2 + d * d) / (2 * d);
+  return { x: x1 + a, h: Math.sqrt(Math.max(0, r1 * r1 - a * a)) };
+}
+
+// The dot of the i: tangent to both letters, its top at `top`.
+function dot(x1, x2, R, y, top) {
+  const e = (x2 - x1) / 2, t = y - top;
+  const r = (e * e + t * t - R * R) / (2 * (R + t));
+  return { x: (x1 + x2) / 2, y: top + r, r };
+}
+
+function letter(kind, x, y, r, stem, drop, cls = '') {
+  const right = kind === 'q' || kind === 'd';
+  const up = kind === 'b' || kind === 'd';
+  const sx = right ? x + r - stem : x - r;
+  const y0 = up ? y - r - drop : y - r;
+  return `<g class="${cls || kind}"><path d="M${n(sx)} ${n(y0)}h${n(stem)}v${n(2 * r + drop)}h${n(-stem)}z"/><circle cx="${n(x)}" cy="${n(y)}" r="${n(r)}"/></g>`;
+}
+
+// One letter as a single outline: circle and stem already joined.
+// kind: p (looks right) q (looks left) b d (the same, standing on their heads).
+function glyph(kind, x, y, r, s, drop) {
+  const right = kind === 'q' || kind === 'd', up = kind === 'b' || kind === 'd';
+  const m = right ? 1 : -1, f = up ? -1 : 1;
+  const xo = x + m * r, xi = x + m * (r - s);
+  const t = Math.sqrt(Math.max(0, r * r - (r - s) * (r - s)));
+  const sweep = m * f > 0 ? 1 : 0;
+  return `M${n(xi)} ${n(y - f * r)}H${n(xo)}V${n(y + f * (r + drop))}H${n(xi)}V${n(y + f * t)}` +
+    `A${n(r)} ${n(r)} 0 1 ${sweep} ${n(xi)} ${n(y - f * t)}Z`;
+}
+
+const disc = (x, y, r) =>
+  `M${n(x - r)} ${n(y)}a${n(r)} ${n(r)} 0 1 1 ${n(2 * r)} 0a${n(r)} ${n(r)} 0 1 1 ${n(-2 * r)} 0z`;
+
+const mix = (a, b, t) => a + (b - a) * t;
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+const ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+
+// The same numbers every time: a drawing must not change between two visits.
+function seeded(seed) {
+  let a = seed >>> 0;
+  return () => {
+    a = (a + 0x6D2B79F5) >>> 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+// now i later. p is you today, and its stem is the stem of the page. Every q is you later,
+// looking back. A q at a delay of D years is drawn at 1 / (1 + kD) of its size: the formula
+// of perspective, and also the one of hyperbolic discounting. Far away looks small.
+const worth = (k, D) => 1 / (1 + k * D);
+
+const K0 = .075;
+const kOf = v => .012 * Math.pow(140, v / 100);
+
+function nowSVG(w, h, { k = K0 } = {}) {
+  const small = w < 760;
+  const years = small ? [1, 5, 15, 40] : [1, 2, 5, 10, 20, 40];
+  const fs = small ? 16 : Math.min(24, w * .0153), foot = fs * 2.9;
+  const side = Math.max(22, Math.min(148, w * .092));
+  const R = small ? Math.min(w * .235, (h - foot) * .42) : Math.min(w * .158, (h - foot) * .432);
+  const y = R, s = R * .2, drop = h - foot - 2 * R;
+  const xv = w - side + (small ? 6 : 0), x0 = R + 2 * R * .74;
+  let out = '';
+  const list = years.map(D => {
+    const v = worth(k, D);
+    return { D, v, r: R * v, x: xv - (xv - x0) * v };
+  });
+  // "later" is written on every head that has room for it, in front of the one before.
+  const word = (t, x, r) => `<text x="${n(x)}" y="${n(y + r * .125)}" font-size="${n(r * .58)}" class="t w" text-anchor="middle">${t}</text>`;
+  for (let i = list.length - 1; i >= 0; i--) {
+    const q = list[i], shown = i ? list[i - 1].x + list[i - 1].r + 6 : 0;
+    // Whatever is further away stays behind the stem: no scraps showing through the corners.
+    if (i < list.length - 1) out += `<path class="paper" d="M${n(q.x)} 0H${n(q.x + q.r + 3.5)}V${n(y + R + drop)}H${n(q.x)}z"/>`;
+    out += `<path class="q edge" d="${glyph('q', q.x, y, Math.max(q.r, 1.4), Math.max(q.r * .2, 1), drop * q.v)}"/>`;
+    if (!i) out += `<circle class="p" cx="${n(R)}" cy="${n(y)}" r="${n(R)}"/><path class="k" d="${lens(R, R, q.x, q.r, y)}"/>`;
+    const c = q.x + (i ? -q.r * .1 : q.r * .04);
+    if (q.r > 13 && c - q.r * .68 > shown) out += word('later', c, q.r);
+  }
+  out += word('now', R * (small ? 1.02 : .98), R);
+  // Labels stand under each stem, and only where there is room for them.
+  const base = h - fs * 1.45, line2 = h - fs * .22;
+  const label = (x, a, b, anchor) =>
+    `<text x="${n(x)}" y="${n(base)}" font-size="${n(fs)}" class="t" text-anchor="${anchor}">${a}</text>` +
+    `<text x="${n(x)}" y="${n(line2)}" font-size="${n(fs)}" class="t b" text-anchor="${anchor}">${b}</text>`;
+  out += label(side, 'today', '$100', 'start');
+  let edge = side + fs * 3;
+  for (const q of list) {
+    const X = q.x + q.r, wide = fs * (q.D < 2 ? 2.8 : q.D < 10 ? 3.3 : 3.8);
+    if (X - wide < edge || X > w) continue;
+    const toe = y + (R + drop) * q.v;
+    if (base - fs - toe > 14)
+      out += `<path class="tick" d="M${n(X - Math.max(q.r * .1, .5))} ${n(toe + 6)}V${n(base - fs * 1.05)}"/>`;
+    out += label(X, `${q.D} ${q.D === 1 ? 'year' : 'years'}`, `$${Math.round(100 * q.v)}`, 'end');
+    edge = X + fs * .7;
+  }
+  return out;
+}
+// person i machine. The same letter in the mirror, made of something else: p is solid, q is
+// made of lines and hangs from the stem of the page. How full a head is, is how sure it is.
+function machineSVG(w, h, { p = .8, q = .62 } = {}) {
+  const small = w < 520, over = .22;
+  const R = Math.min(w / (4 - 2 * over), h * .41);
+  const y = R + 1, s = R * .2, drop = h - 2 * R - 1;
+  const x2 = w - R, x1 = x2 - 2 * R * (1 - over);
+  const half = dy => Math.sqrt(Math.max(0, R * R - dy * dy));
+  const step = Math.max(5.5, R / 13), th = step * .56;
+  // p: pale to the brim, and ink up to its level.
+  const lp = y + R - 2 * R * p, hp = half(lp - y);
+  let out = `<circle class="p pale" cx="${n(x1)}" cy="${n(y)}" r="${n(R)}"/>`;
+  out += `<path class="p" d="M${n(x1 - R)} ${n(y - R)}h${n(s)}V${n(y + R + drop)}h${n(-s)}z"/>`;
+  if (p > .004) out += `<path class="p" d="M${n(x1 - hp)} ${n(lp)}A${n(R)} ${n(R)} 0 ${p > .5 ? 1 : 0} 0 ${n(x1 + hp)} ${n(lp)}Z"/>`;
+  // q: one bar per row, bright below its level, and dark where it crosses p's ink.
+  const lq = y + R - 2 * R * q;
+  let on = '', off = '', dark = '';
+  for (let yy = y - R + step * .2; yy < y + R; yy += step) {
+    const c = yy + th / 2, dy = c - y;
+    if (Math.abs(dy) >= R) continue;
+    const xl = x2 - half(dy), lit = c >= lq;
+    const bar = `M${n(xl)} ${n(yy)}H${n(w)}v${n(th)}H${n(xl)}z`;
+    if (lit) on += bar; else off += bar;
+    const xe = x1 + half(dy);
+    if (xe > xl && lit && c >= lp) dark += `M${n(xl)} ${n(yy)}H${n(xe)}v${n(th)}H${n(xl)}z`;
+  }
+  out += `<path class="q pale" d="${off}"/><path class="q" d="${on}"/><path class="k" d="${dark}"/>`;
+  const fs = small ? 24 : R * .2;
+  const at = Math.min(y + R * .8, Math.max(lp + fs * 1.12, y - R * .52));
+  out += `<text class="t w" x="${n(x1 - R * .06)}" y="${n(at)}" font-size="${n(fs)}" text-anchor="middle">${Math.round(p * 100)}%</text>`;
+  return out;
+}
+// you i everyone else. General feedback is a crowd facing you; personal feedback is one of
+// them stepping out of the rows. p hangs from the stem of the page.
+// t = 0 the crowd, t = 1 just the one. `me` and `them` are sizes; `near` moves p towards the
+// message (1) or away from it (-1).
+let copy = 0;
+const everyoneWide = (w, h, st) => everyoneSVG(w, h, { ...st, pad: w < 600 ? w * .092 : 0 });
+// `pad` keeps the rows clear of the stem when the drawing runs to the edge of the page.
+function everyoneSVG(w, h, { t = 0, me = 1, them = 1, near = 0, pad = 0 } = {}) {
+  const small = w < 460, W = w - pad;
+  const R = Math.min(w * .255, h * .44);
+  const y = R, drop = h - 2 * R, a = R * me;
+  const x1 = a + R * (near > 0 ? .42 : 1.1) * near, x2 = R + 2 * R * .84;
+  const cols = small ? 6 : 8, rows = 7;
+  const left = 2 * R + R * .2, dy = h / rows;
+  const r0 = Math.min((W - left) / (cols * 2.72), dy * .29);
+  const dx = (W - left - r0 * 2 - r0 * 1.36) / (cols - 1);
+  const pick = Math.floor(rows / 2) * cols;          // the one nearest to you
+  const px = i => left + r0 + (i % cols) * dx + (Math.floor(i / cols) % 2 ? r0 * 1.36 : 0);
+  const py = i => r0 + Math.floor(i / cols) * dy;
+  let crowd = '';
+  for (let i = 0; i < cols * rows; i++) {
+    if (i === pick) continue;
+    const lag = ((i % cols) / cols) * .5 + ((i * 7) % 5) * .02;
+    const r = r0 * them * (1 - ease(clamp(t * 1.7 - lag, 0, 1)));
+    if (r < .3) continue;
+    crowd += glyph('q', px(i), py(i), r, Math.max(r * .24, .6), Math.min(r * 1.4, dy - 2.1 * r));
+  }
+  const g = ease(clamp(t * 1.25 - .1, 0, 1));
+  const q = {
+    x: mix(px(pick), x2, g), y: mix(py(pick), y, g),
+    r: mix(r0 * them, R, g), drop: mix(Math.min(r0 * them * 1.4, dy - 2.1 * r0 * them), drop, g),
+  };
+  const one = glyph('q', q.x, q.y, q.r, q.r * mix(.24, .2, g), q.drop);
+  let out = `<circle class="p" cx="${n(x1)}" cy="${n(y)}" r="${n(a)}"/><path class="q" d="${crowd}${one}"/>`;
+  // Where p steps into them, ink on ink.
+  if (g > .98) out += `<path class="k" d="${lens(x1, a, q.x, q.r, y)}"/>`;
+  else if (x1 + a > left) { const id = 'ev' + (++copy); out += `<clipPath id="${id}"><circle cx="${n(x1)}" cy="${n(y)}" r="${n(a)}"/></clipPath><path class="k" clip-path="url(#${id})" d="${crowd}${one}"/>`; }
+  return out;
+}
+// before i after. 222 loops, one per episode of use. Each one is a single line: it goes round
+// before, crosses the moment of use, and goes round after. The head on the right hangs from
+// the stem of the page, and `lift` slides it up when after felt better, down when worse.
+const EPISODES = 222;
+const seeds = (() => {
+  const r = seeded(222);
+  return Array.from({ length: EPISODES }, () => [r(), r(), r(), r(), r()]);
 })();
-</script>
+
+function loopGeo(w, h, { lift = 0, turn = 0 } = {}) {
+  const R = Math.min(w / 4.04, h * .39);
+  const dy = lift * Math.min(R * .62, h - 2 * R - 4), x2 = w - R;
+  const y1 = h / 2 + dy / 2, y2 = h / 2 - dy / 2;
+  const dx = Math.sqrt(Math.max(0, 4 * R * R - dy * dy)), x1 = x2 - dx;
+  const ux = dx / (2 * R), uy = -dy / (2 * R), cx = (x1 + x2) / 2, cy = (y1 + y2) / 2;
+  const a = [], b = [];
+  for (let i = 0; i < EPISODES; i++) {
+    const [u, v, s, z, m] = seeds[i];
+    const wave = 1 + .045 * Math.sin(turn * (.6 + m) + s * 6.283);
+    const r1 = R * Math.min(1, mix(.1, .99, Math.pow(u, .85)) * wave), r2 = R * Math.min(1, mix(.1, .99, Math.pow(v, .85)) * wave);
+    const o = (s - .5) * R * .1, c = (z - .5) * R * .1;
+    a.push([cx + o * .4 - ux * r1, cy + c - uy * r1, r1]);
+    b.push([cx + o * .4 + ux * r2, cy + c + uy * r2, r2]);
+  }
+  return { a, b, cx, cy, R, x1, y1, x2, y2 };
+}
+
+function loopSVG(w, h, st = {}) {
+  const g = loopGeo(w, h, st);
+  const ring = l => l.map(([x, y, r]) => `M${n(x - r)} ${n(y)}a${n(r)} ${n(r)} 0 1 1 ${n(2 * r)} 0a${n(r)} ${n(r)} 0 1 1 ${n(-2 * r)} 0`).join('');
+  return `<path class="lp" d="${ring(g.a)}"/><path class="lq" d="${ring(g.b)}"/><circle class="k" cx="${n(g.cx)}" cy="${n(g.cy)}" r="${n(g.R * .085)}"/>`;
+}
+
+function loopCanvas(c, w, h, st, css) {
+  const g = loopGeo(w, h, st);
+  const ink = v => css.getPropertyValue(v).trim();
+  c.lineWidth = w < 460 ? .7 : .9;
+  for (const [list, col] of [[g.a, ink('--p')], [g.b, ink('--q')]]) {
+    c.strokeStyle = col;
+    c.beginPath();
+    for (const [x, y, r] of list) { c.moveTo(x + r, y); c.arc(x, y, r, 0, 6.2832); }
+    c.stroke();
+  }
+  c.fillStyle = ink('--k');
+  c.beginPath(); c.arc(g.cx, g.cy, g.R * .085, 0, 6.2832); c.fill();
+}
+// The seven pairs of the Inclusion of Other in the Self scale, from strangers to almost one.
+// Each number is how much of the diameter the two circles share.
+const SHARED = [0, .13, .28, .44, .6, .76, .92];
+
+// Pau i you. p stays at the edge of the page, where he has been since the first screen. q is
+// the visitor: it starts at the other edge and walks in. `c` is the step, from 1 to 7.
+function pairSVG(w, h, { c = 4 } = {}) {
+  const small = w < 520;
+  const R = Math.min(w * (small ? .243 : .247), h * .43);
+  const y = R, s = R * .2, drop = h - 2 * R;
+  // Steps 1 and 2 are apart; from 3 on, the two heads share more and more.
+  const far = w - R, touch = 3 * R, share = v => R + 2 * R * (1 - v);
+  const stop = [far, (far + touch) / 2, touch, share(.18), share(.4), share(.65), share(.9)];
+  const i = Math.max(0, Math.min(5, Math.floor(c - 1)));
+  const x = mix(stop[i], stop[i + 1], c - 1 - i), l = Math.max(0, 3 * R - x);
+  const fs = R * .5;
+  const word = (t, x) => `<text x="${n(x)}" y="${n(y + fs * .22)}" font-size="${n(fs)}" class="t w" text-anchor="middle">${t}</text>`;
+  let out = `<circle class="p" cx="${n(R)}" cy="${n(y)}" r="${n(R)}"/>`;
+  out += `<path class="q" d="${glyph('q', x, y, R, s, drop)}"/>`;
+  if (l < R * .9) out += word('Pau', R * 1.02 - l * .42) + word('you', x - R * .06 + l * .42);
+  return out + `<path class="k" d="${lens(R, R, x, R, y)}"/>`;
+}
+
+function pairIcon(i) {
+  const r = 9, d = 2 * r * (1 - SHARED[i]), w = 4 * r + 2, L = (w - d) / 2, x1 = L, x2 = L + d, y = r + 1;
+  return `<svg class="pr-i" viewBox="0 0 ${w} ${2 * r + 2}" aria-hidden="true"><circle class="a" cx="${n(x1)}" cy="${y}" r="${r}"/><circle class="a" cx="${n(x2)}" cy="${y}" r="${r}"/><path class="l" d="${lens(x1, r, x2, r, y)}"/></svg>`;
+}
+// Lleida i Barcelona i Berkeley i Madrid i the next one. The past shrinks with the same
+// formula as the future in the first figure. The last circle is open: nobody has filled it yet.
+const PLACES = [['Lleida', 11], ['Barcelona', 2.6], ['Berkeley', .4], ['Madrid', 0]];
+const NEXT = ['Next: a PhD in', 'organizational', 'behavior'];
+
+function chainGeo(w, h) {
+  const small = w < 760, side = small ? w * .056 : Math.min(148, w * .092);
+  const big = 1.36, over = .9, k = .3;
+  const all = [...PLACES.map(([, ago]) => 1 / (1 + k * ago)), big];
+  // Width of the chain for a unit radius, so that it runs exactly from margin to margin.
+  let u = all[0] + big;
+  for (let i = 1; i < all.length; i++) u += (all[i - 1] + all[i]) * over;
+  const R = Math.min((w - 2 * side) / u, (h / 2 - 3) / big);
+  const list = [];
+  let x = w - side - big * R;
+  for (let i = all.length - 1; i >= 0; i--) {
+    list.unshift({ x, r: all[i] * R, name: i < PLACES.length ? PLACES[i][0] : '' });
+    if (i) x -= (all[i] + all[i - 1]) * R * over;
+  }
+  return { list, y: h / 2, small };
+}
+
+// `grow` goes from 0 to 1 and draws the circles one after another, from the first town on.
+function chainSVG(w, h, { grow = 1 } = {}) {
+  const { list, y, small } = chainGeo(w, h), last = list.length - 1, line = small ? 2 : 3.5;
+  const part = i => { const t = Math.max(0, Math.min(1, grow * list.length - i)); return 1 - (1 - t) * (1 - t); };
+  const r = i => list[i].r * part(i);
+  let out = '';
+  list.forEach((c, i) => {
+    if (part(i) <= 0) return;
+    out += i === last ? `<circle class="open" cx="${n(c.x)}" cy="${n(y)}" r="${n(Math.max(0, r(i) - line / 2))}" stroke-width="${line}"/>`
+      : `<circle class="p" cx="${n(c.x)}" cy="${n(y)}" r="${n(r(i))}"/>`;
+  });
+  list.forEach((c, i) => {
+    if (i && part(i) > 0) out += `<path class="k" d="${lens(list[i - 1].x, r(i - 1), c.x, r(i), y)}"/>`;
+  });
+  // Each name sits between the two lenses of its circle.
+  list.forEach((c, i) => {
+    if (part(i) < 1) return;
+    if (i === last) {
+      const fs = c.r * (small ? .22 : .168), mid = (list[i - 1].x + list[i - 1].r + c.x + c.r) / 2;
+      NEXT.forEach((t, j) => { out += `<text class="t w" x="${n(mid)}" y="${n(y + fs * (.3 + (j - 1) * 1.1))}" font-size="${n(fs)}" text-anchor="middle">${t}</text>`; });
+      return;
+    }
+    const a = i ? list[i - 1].x + list[i - 1].r : c.x - c.r, b = list[i + 1].x - list[i + 1].r;
+    const fs = Math.min(c.r * .42, (b - a) * .84 / (c.name.length * .52));
+    if (fs > 9) out += `<text class="t w" x="${n((a + b) / 2)}" y="${n(y + fs * .28)}" font-size="${n(fs)}" text-anchor="middle">${c.name}</text>`;
+  });
+  return out;
+}
+// Seven sections, seven pairs. The one you are in lights up.
+function nav() {
+  const el = document.querySelector('.ios');
+  const links = [...el.querySelectorAll('ol a')], btn = el.querySelector('button');
+  const fixed = document.querySelector('[data-pair]');
+  const parts = links.map(a => document.getElementById(a.hash.slice(1)));
+  let now = '', ask = 0;
+  const show = (...on) => {
+    if (on.join() === now) return;
+    now = on.join();
+    links.forEach((a, k) => { if (on.includes(k)) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+    btn.querySelector('.now').innerHTML = pairIcon(Math.max(0, on[0]));
+  };
+  const look = () => {
+    ask = 0;
+    const line = innerHeight * .45, tops = parts.map(p => p ? p.getBoundingClientRect().top : 1e9);
+    let i = -1;
+    tops.forEach((t, k) => { if (t <= line) i = k; });
+    if (scrollY + innerHeight >= document.documentElement.scrollHeight - 4) i = parts.length - 1;
+    // On a wide screen two sections stand side by side: both light up.
+    show(...(i < 0 ? [-1] : tops.map((t, k) => Math.abs(t - tops[i]) < 4 ? k : -1).filter(k => k >= 0)));
+  };
+  if (fixed) show(+fixed.dataset.pair);
+  else {
+    const soon = () => { ask = ask || requestAnimationFrame(look); };
+    addEventListener('scroll', soon, { passive: true });
+    addEventListener('resize', soon);
+    addEventListener('pageshow', soon);
+    look();
+  }
+
+  const open = v => { el.classList.toggle('open', v); btn.setAttribute('aria-expanded', v); };
+  btn.addEventListener('click', () => open(!el.classList.contains('open')));
+  addEventListener('keydown', e => { if (e.key === 'Escape' && el.classList.contains('open')) { open(false); btn.focus(); } });
+  document.addEventListener('click', e => { if (!el.contains(e.target)) open(false); });
+  addEventListener('pageshow', () => open(false));
+  [...links, el.querySelector('.home')].forEach(a => a.addEventListener('click', () => open(false)));
+
+  // Opened straight from the disk, without a server, a folder does not know its index.
+  if (location.protocol === 'file:') document.querySelectorAll('a[href]').forEach(a => {
+    const h = a.getAttribute('href');
+    if (/^(\.\.\/|[\w-]+\/)/.test(h) && !/\.html/.test(h)) a.setAttribute('href', h.replace(/^([^#]*\/)/, '$1index.html'));
+  });
+}
+const $ = (q, r = document) => r.querySelector(q), $$ = (q, r = document) => [...r.querySelectorAll(q)];
+// A control is read when the page opens, when it changes, and when one comes back to it.
+const control = (el, fn) => {
+  const go = () => fn(el);
+  el.addEventListener('input', go);
+  addEventListener('pageshow', go);
+  go();
+};
+
+safely('nav', nav);
+
+safely('now', () => {
+  const f = fig('now', { state: { k: K0 }, start: { k: 1.6 }, draw: nowSVG, speed: 5 });
+  const say = $('#k-out');
+  control($('#k'), el => {
+    const k = kOf(+el.value), v = Math.round(100 * worth(k, 5));
+    if (el.value !== el.defaultValue || f.touched) { f.set({ k }); f.touched = true; }
+    say.innerHTML = `$100 in five years feels like <b>$${v}</b> today. ` + (v > 66 ? 'Now and later still touch.' : 'Now and later have <b>come apart</b>.');
+    el.setAttribute('aria-valuetext', `$${v}`);
+  });
+});
+
+safely('machine', () => {
+  const f = fig('machine', { state: { p: .8, q: .62 }, start: { p: .04, q: .04 }, draw: machineSVG, speed: 5 });
+  const say = $('#sure-out');
+  control($('#sure'), el => {
+    const v = +el.value;
+    if (el.value !== el.defaultValue || f.touched) { f.set({ p: v / 100 }); f.touched = true; }
+    const r = Math.round(v / 10);
+    say.innerHTML = `Say you are <b>${v}% sure</b>, ten times over. You should be right ${r === 10 ? 'every time' : r === 0 ? 'never' : r === 1 ? 'once' : `${['', '', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine'][r]} times`}.`;
+  });
+});
+
+safely('everyone', () => {
+  const f = fig('everyone', { state: { t: 0 }, draw: everyoneSVG, linear: { t: 1 } });
+  const say = $('#who-out');
+  const text = [
+    '<b>Most people</b> misjudge how long <b>they</b> spend on social media.',
+    '<b>You</b> misjudge how long <b>you</b> spend on social media.',
+  ];
+  const go = () => { const v = +$('[name=who]:checked').value; f.set({ t: v }); say.innerHTML = text[v]; };
+  $$('[name=who]').forEach(r => r.addEventListener('change', go));
+  addEventListener('pageshow', go); go();
+});
+
+safely('loop', () => {
+  const f = fig('loop', { state: { lift: 0, turn: 0 }, canvas: loopCanvas, speed: 4, free: ['turn'], idle: (st, dt) => { st.turn += dt * .9; } });
+  const say = $('#use-out');
+  const uses = {
+    all: [0, 'One line for each of the <b>222 episodes</b>: how it felt before, and how it felt after.'],
+    talk: [1, '<b>Messaging.</b> After felt clearly better than before.'],
+    feed: [-1, '<b>Feeds.</b> After felt clearly worse than before.'],
+    rest: [.55, '<b>Games, music, video.</b> After felt better than before.'],
+  };
+  const go = () => { const u = uses[$('[name=use]:checked').value]; f.set({ lift: u[0] }); say.innerHTML = u[1]; };
+  $$('[name=use]').forEach(r => r.addEventListener('change', go));
+  addEventListener('pageshow', go); go();
+});
+
+safely('months', () => {
+  const root = $('#work'), el = $('#month'), out = $('#month-out'), all = $('#month-all');
+  const items = $$('[data-from]', root).map(n => ({ n, a: +n.dataset.from, b: +n.dataset.to }));
+  const names = 'January February March April May June July August September October November December'.split(' ');
+  const words = ['Nothing yet', 'One thing', 'Two at once', 'Three at once', 'Four at once', 'Five at once', 'Six at once', 'Seven at once'];
+  const show = v => {
+    const y = 2022 + Math.floor((v + 6) / 12), m = (v + 6) % 12;
+    let c = 0;
+    for (const i of items) { const on = v >= i.a && v <= i.b; c += on; i.n.classList.toggle('dim', !on); }
+    out.innerHTML = `<b>${names[m]} ${y}</b> ${words[c] || c + ' at once'}`;
+    el.setAttribute('aria-valuetext', `${names[m]} ${y}, ${words[c]}`);
+    root.classList.add('picked'); all.style.visibility = 'visible';
+  };
+  const reset = () => { items.forEach(i => i.n.classList.remove('dim')); out.innerHTML = el.dataset.rest; root.classList.remove('picked'); all.style.visibility = ''; el.value = el.defaultValue; };
+  el.addEventListener('input', () => show(+el.value));
+  all.addEventListener('click', () => { reset(); el.focus(); });
+  addEventListener('pageshow', () => { if (!root.classList.contains('picked')) reset(); });
+  root.classList.add('js');
+});
+
+safely('studies', () => { fig('chain', { state: { grow: 1 }, start: { grow: 0 }, draw: chainSVG, linear: { grow: .7 } }); });
+
+safely('contact', () => {
+  const f = fig('pair', { state: { c: 4 }, start: { c: 1 }, draw: pairSVG, speed: 5 });
+  const say = $('#close-out'), el = $('#close');
+  const steps = JSON.parse(el.dataset.steps);
+  control(el, el => {
+    const v = +el.value;
+    if (el.value !== el.defaultValue || f.touched) { f.set({ c: v }); f.touched = true; }
+    say.textContent = steps[v - 1];
+    el.setAttribute('aria-valuetext', steps[v - 1]);
+  });
+});
+})();</script>
 </body>
 </html>

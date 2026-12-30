@@ -1,0 +1,668 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,minimum-scale=1,viewport-fit=cover">
+<title>you and everyone else · Pau Piqué</title>
+<meta name="description" content="Does feedback about you move you, or does it make you defend yourself? A project with Clayton R. Critcher at Berkeley Haas. Get the same message twice.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='%23ff6a3d' d='M2 14h7v46H2z'/%3E%3Ccircle fill='%23ff6a3d' cx='20' cy='32' r='18'/%3E%3Cpath fill='%235b9bff' d='M55 14h7v46h-7z'/%3E%3Ccircle fill='%235b9bff' cx='44' cy='32' r='18'/%3E%3Cpath fill='%2324123a' d='M32 18.6a18 18 0 0 1 0 26.8a18 18 0 0 1 0-26.8z'/%3E%3Ccircle fill='%2324123a' cx='32' cy='9' r='6'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="../assets/icono-180.49d0249f04.png">
+<link rel="canonical" href="https://enriquevela.github.io/paupique.com/you-and-everyone-else/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://enriquevela.github.io/paupique.com/you-and-everyone-else/">
+<meta property="og:title" content="you and everyone else · Pau Piqué"><meta property="og:description" content="Does feedback about you move you, or does it make you defend yourself? A project with Clayton R. Critcher at Berkeley Haas. Get the same message twice.">
+<meta property="og:image" content="https://enriquevela.github.io/paupique.com/assets/compartir.4b2ff8998d.png"><meta name="twitter:card" content="summary_large_image">
+
+<link rel="preload" href="../assets/pique-latin.92807f17db.woff2" as="font" type="font/woff2" crossorigin>
+<style>/* Jost with its a drawn like its q: a circle and a stem (see herramientas/tipografia.py). */
+@font-face{font-family:"Pique";src:url("../assets/pique-latin.92807f17db.woff2") format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Pique";src:url("../assets/pique-latin-ext.a9a16dc87c.woff2") format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F}
+
+:root{
+  --p:#ff6a3d; --q:#5b9bff; --k:#24123a; --paper:#fff;
+  --stem:clamp(10px,3.4vw,52px);
+  --side:clamp(22px,9.2vw,148px);
+  --f:"Pique","Futura","Avenir Next","Century Gothic",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smooth;background:var(--paper)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+body{margin:0;color:var(--k);background:var(--paper);font:430 19px/1.45 var(--f);overflow-x:clip;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;-webkit-tap-highlight-color:transparent}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,fieldset,legend{margin:0;padding:0;border:0;min-width:0}
+ul,ol{list-style:none}
+h1,h2,h3{font-weight:760;letter-spacing:-.03em;line-height:1}
+b,strong{font-weight:660}
+a{color:inherit;text-decoration-thickness:.09em;text-underline-offset:.16em;-webkit-text-decoration-skip:none;text-decoration-skip-ink:none}
+img{display:block;max-width:100%;height:auto}
+[tabindex="-1"]:focus{outline:none}
+:focus-visible{outline:3px solid var(--k);outline-offset:4px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.p{fill:var(--p)}.q{fill:var(--q)}.k{fill:var(--k)}
+.pale{opacity:.2}
+.edge{stroke:var(--paper);stroke-width:7;paint-order:stroke}
+.t{fill:var(--k);font-family:var(--f)}.t.b{font-weight:660}.t.w{font-weight:760;letter-spacing:-.03em}
+.paper{fill:var(--paper)}
+.tick{stroke:var(--k);stroke-width:1.5;fill:none}
+.lp,.lq{fill:none;stroke-width:1}.lp{stroke:var(--p)}.lq{stroke:var(--q)}
+.open{fill:none;stroke:var(--k)}
+
+/* The i that means and: two arcs and a dot, set like any other letter. */
+.i,.nw{white-space:nowrap}
+.i svg{height:.735em;width:auto;fill:currentColor;vertical-align:-.012em;margin:0 .19em}
+.piq{display:block;width:100%;height:auto}
+
+/* The stems of the p and the q run down the whole page. */
+.page{position:relative;overflow-x:clip;min-height:100vh;min-height:100svh}
+.page::before,.page::after{content:"";position:absolute;top:0;bottom:0;width:var(--stem);z-index:2;pointer-events:none}
+.page::before{left:0;background:var(--p)}
+.page::after{right:0;background:var(--q)}
+
+/* Figures: a fixed drawing underneath, a live one on top while it is near the screen. */
+.box{position:relative}
+.box svg,.box canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.on .still{visibility:hidden}
+.still.narrow{display:none}
+@media (max-width:899px){.still.wide{display:none}.still.narrow{display:block}}
+.off .ctl,.ctl.off{display:none!important}
+[hidden]{display:none!important}
+
+/* Controls. The handle is the dot of the i. */
+.ctl label,.ctl legend{font-weight:660}
+.ctl .out{font-weight:430;margin-top:.3em;text-wrap:balance}
+input[type=range]{-webkit-appearance:none;appearance:none;display:block;width:100%;height:48px;margin:0;background:none;color:inherit;cursor:grab;touch-action:pan-y}
+input[type=range]:active{cursor:grabbing}
+input[type=range]::-webkit-slider-runnable-track{height:3px;background:currentColor}
+input[type=range]::-moz-range-track{height:3px;background:currentColor}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:34px;height:34px;margin-top:-15.5px;border:0;border-radius:50%;background:currentColor}
+input[type=range]::-moz-range-thumb{width:34px;height:34px;border:0;border-radius:50%;background:currentColor}
+input[type=range]:focus-visible{outline:none}
+input[type=range]:focus-visible::-webkit-slider-thumb{outline:3px solid currentColor;outline-offset:4px}
+input[type=range]:focus-visible::-moz-range-thumb{outline:3px solid currentColor;outline-offset:4px}
+.pick{display:flex;flex-wrap:wrap;align-content:flex-start;column-gap:1.3em}
+.pick label{display:inline-flex;align-items:center;gap:.45em;min-height:46px;cursor:pointer}
+.pick input{-webkit-appearance:none;appearance:none;flex:none;width:23px;height:23px;margin:0;border:2.5px solid var(--k);border-radius:50%;cursor:pointer}
+.pick input:checked{background:var(--k)}
+.pick .out{flex-basis:100%}
+button{font:inherit;color:inherit}
+
+/* Links to the projects: two circles that come closer. */
+.go{display:inline-flex;align-items:center;gap:.55em;margin-top:1.1em;min-height:44px;font-size:clamp(21px,1.75vw,26px);line-height:1.15;font-weight:700;letter-spacing:-.02em;text-decoration:none}
+.go>span:last-child{text-decoration:underline;text-decoration-color:var(--p);text-decoration-thickness:.12em;text-underline-offset:.2em}
+.duo{position:relative;flex:none;display:block;width:50px;height:28px;--a:0px}
+.duo i,.duo b{position:absolute;top:0;width:28px;height:28px;border-radius:50%;transition:transform .35s cubic-bezier(.3,1.5,.5,1)}
+.duo i:nth-child(1){left:0;background:var(--p);transform:translateX(var(--a))}
+.duo i:nth-child(2){right:0;background:var(--q);transform:translateX(calc(var(--a)*-1))}
+.duo i:nth-child(3){left:0;clip-path:circle(50%);transform:translateX(var(--a))}
+.duo b{left:22px;background:var(--k);transform:translateX(calc(var(--a)*-2))}
+.go:hover .duo,.go:focus-visible .duo{--a:6px}
+
+/* Seven sections, seven pairs: strangers at the top, almost one at the end. */
+.pr-i{display:block;overflow:visible}
+.pr-i .a{fill:none;stroke:var(--k);stroke-width:2}
+.pr-i .l{fill:var(--k)}
+.ios{position:fixed;z-index:20;left:0}
+.ios a{text-decoration:none;font-weight:680}
+.ios [aria-current] .a{fill:var(--paper);stroke:var(--paper)}
+@media (min-width:900px){
+  .ios{top:50%;transform:translateY(-50%);width:var(--stem)}
+  .ios button,.ios .home{display:none}
+  .ios li a{position:relative;display:flex;align-items:center;justify-content:center;height:46px}
+  .ios li svg.pr-i{width:calc(var(--stem)*.66);height:auto}
+  .ios li a>span{position:absolute;left:100%;top:0;height:100%;display:flex;align-items:center;padding:0 20px 0 4px;background:var(--p);white-space:nowrap;font-size:18px;opacity:0;visibility:hidden;transform:translateX(-10px);transition:opacity .15s,transform .15s,visibility .15s}
+  .ios li a:hover>span,.ios li a:focus-visible>span{opacity:1;visibility:visible;transform:none}
+  .ios li a:focus-visible{outline-offset:-4px}
+}
+@media (max-width:899px){
+  /* On a phone the way around is the bowl of the p, small enough to stay in the margin. */
+  .ios{bottom:calc(22px + env(safe-area-inset-bottom))}
+  .ios button{display:block;position:relative;z-index:2;width:calc(var(--side) - 6px);max-width:40px;height:62px;padding:0;border:0;border-radius:0 31px 31px 0;background:var(--p);box-shadow:0 0 0 2.5px var(--paper)}
+  .ios button::after{content:"";position:absolute;inset:-9px -8px -9px 0}
+  .ios .now svg{width:23px;height:auto;margin:auto;transform:translateX(-2px)}
+  .ios .now .a{fill:var(--paper);stroke:var(--paper)}
+  .ios-list{position:fixed;left:0;top:0;bottom:0;width:min(84vw,340px);padding:30px 22px 110px 34px;background:var(--p);display:flex;flex-direction:column;justify-content:flex-end;overflow:auto;visibility:hidden;transform:translateX(-101%);transition:transform .3s cubic-bezier(.2,.8,.2,1),visibility .3s}
+  .ios.open .ios-list{visibility:visible;transform:none}
+  .ios-list .home{font-size:30px;letter-spacing:-.03em;padding:10px 0 14px}
+  .ios li a{display:flex;align-items:center;gap:16px;min-height:52px;font-size:21px}
+  .ios li svg.pr-i{width:38px;height:auto;flex:none}
+}
+@media print{.ios,.ctl{display:none}}
+
+/* The pages of the projects. The same letters: p on the left edge, q on the right edge, and
+   in the middle, where the i goes, the visitor. */
+.top{padding:clamp(20px,2.3vw,36px) var(--side) 0}
+.top a{display:inline-flex;align-items:center;gap:14px;min-height:44px;font-size:21px;font-weight:700;letter-spacing:-.02em;text-decoration:none}
+.top .piq{width:52px}
+.top a:hover span{text-decoration:underline;text-decoration-color:var(--p);text-decoration-thickness:3px;text-underline-offset:5px}
+.sub h1{padding:0 var(--side);margin-top:clamp(26px,2.4vw,40px);font-size:clamp(47px,9.4vw,152px);letter-spacing:-.05em;line-height:.92}
+.sub .title{padding:0 var(--side);margin-top:.7em;font-size:clamp(21px,2vw,31px);line-height:1.2;letter-spacing:-.015em;font-weight:520}
+
+.lab{position:relative;margin-top:clamp(26px,2.6vw,42px)}
+.mid{display:flex;flex-direction:column;gap:14px}
+.big{font-size:clamp(27px,2.5vw,38px);line-height:1.08;font-weight:700;letter-spacing:-.03em;text-wrap:balance}
+.mid p{text-wrap:balance}
+.mid .big+p,.mid p+p{margin-top:.55em}
+.mid .go,.res .go{margin:0;padding:0;background:none;border:0;cursor:pointer;text-align:left;align-self:flex-start}
+.quiet{background:none;border:0;padding:0;min-height:44px;cursor:pointer;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.2em;align-self:flex-start;text-align:left}
+.head{position:absolute;top:0;width:33vw;height:33vw;border-radius:50%;border:0;padding:0;color:var(--k);display:flex;flex-direction:column;align-items:center;justify-content:center;transition:transform .28s cubic-bezier(.3,1.4,.5,1)}
+.head.l{left:0;background:var(--p);transform-origin:0 50%}
+.head.r{right:0;background:var(--q);transform-origin:100% 50%}
+.head b{font-size:6.6vw;line-height:1;font-weight:760;letter-spacing:-.045em}
+.head span{font-size:2.2vw;line-height:1.15;font-weight:560;letter-spacing:-.02em}
+.head:focus-visible{outline-offset:-12px}
+@media (min-width:900px){
+  .lab{min-height:33vw}
+  .mid{margin:0 auto;width:28vw;min-height:33vw;justify-content:center}
+}
+@media (max-width:899px){
+  .heads{position:relative;height:47.5vw}
+  .head{width:47.5vw;height:47.5vw}
+  .head b{font-size:12.6vw}
+  .head span{font-size:4.5vw}
+  .mid{padding:26px var(--side) 0;min-height:236px}
+}
+
+/* An experiment with its drawing at one side: it hangs from the stem of that side. */
+.half .box{aspect-ratio:var(--box,680/440)}
+.half .ctl label{display:block}
+.half .ctl+.ctl{margin-top:14px}
+.ends{display:flex;justify-content:space-between;font-size:17px;margin-top:-6px}
+.half .pick{gap:0 1.2em}
+.half .pick label{display:inline-flex}
+@media (min-width:900px){
+  .half{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;min-height:0}
+  .half .mid{width:auto;min-height:31vw;margin:0;padding:0 var(--side) 0 5vw}
+  .half.flip .mid{padding:0 5vw 0 var(--side)}
+  .half.flip figure{order:2}
+}
+@media (max-width:899px){
+  /* The drawing stays in sight while the thumb is on the controls. */
+  .lab>figure{position:sticky;top:0;z-index:1;background:var(--paper)}
+  .half .mid{min-height:350px}
+}
+
+.about{padding:clamp(80px,8vw,130px) var(--side) 0}
+.about h2{font-size:clamp(27px,2.35vw,36px);letter-spacing:-.03em;margin-bottom:.45em}
+.about p+p{margin-top:.8em}
+.about p{text-wrap:pretty}
+.about .lede{font-size:clamp(28px,3.4vw,54px);line-height:1.08;letter-spacing:-.03em;font-weight:560;text-wrap:balance}
+@media (min-width:900px){
+  .about{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:26px;row-gap:clamp(40px,4vw,64px)}
+  .about .lede{grid-column:1/11}
+  .about>div{grid-column:span 4}
+}
+@media (max-width:899px){.about>*+*{margin-top:38px}}
+
+.next-p{display:block;margin-top:clamp(80px,8vw,130px);padding:clamp(40px,4.4vw,72px) var(--side) clamp(44px,5vw,80px);text-decoration:none;color:var(--k)}
+.next-p.p-ink{background:var(--p)}.next-p.q-ink{background:var(--q)}
+.next-p>span{display:block;font-size:clamp(20px,1.7vw,26px);font-weight:560}
+.next-p b{display:block;font-size:clamp(44px,7.4vw,118px);font-weight:760;letter-spacing:-.05em;line-height:1;margin-top:.08em}
+.next-p:hover b{text-decoration:underline;text-decoration-thickness:.06em;text-underline-offset:.12em}
+.sub-end{display:flex;flex-wrap:wrap;gap:.3em 2em;padding:clamp(34px,3.4vw,54px) var(--side) clamp(40px,4vw,64px);font-weight:660}
+@media (max-width:899px){.sub-end{padding-bottom:104px}}
+
+.half{--box:720/480}
+#message .big{font-size:clamp(31px,3.3vw,52px);line-height:1.04;letter-spacing:-.035em;min-height:4.2em;display:flex;align-items:flex-end}
+#message .ctl{margin-top:22px}
+#ask-size .ctl{margin-top:18px}
+#end .pick{margin:8px 0}
+@media (min-width:900px){.about .wide{grid-column:1/9}}
+@media (max-width:899px){.half{--box:390/236}#message .big{min-height:4.2em}}
+</style>
+<noscript><style>.ctl,.js-only,#go,#dots{display:none!important}</style></noscript>
+</head>
+<body>
+<nav class="ios" aria-label="Sections">
+  <button type="button" aria-expanded="false" aria-controls="ios-list"><span class="vh">Sections</span><span class="now"><svg class="pr-i" viewBox="0 0 38 20" aria-hidden="true"><circle class="a" cx="10" cy="10" r="9"/><circle class="a" cx="28" cy="10" r="9"/><path class="l" d=""/></svg></span></button>
+  <div class="ios-list" id="ios-list">
+    <a class="home" href="../#top">Pau Piqué</a>
+    <ol>
+      <li><a href="../#now-and-later"><svg class="pr-i" viewBox="0 0 38 20" aria-hidden="true"><circle class="a" cx="10" cy="10" r="9"/><circle class="a" cx="28" cy="10" r="9"/><path class="l" d=""/></svg><span>now<span class="i"><svg viewBox="0 0 236 680" aria-hidden="true"><path d="M118 230A273.51 273.51 0 0 1 118 680A273.51 273.51 0 0 1 118 230Z"/><circle cx="118" cy="98" r="98"/></svg><span class="vh"> and </span></span>later</span></a></li>
+      <li><a href="../#person-and-machine"><svg class="pr-i" viewBox="0 0 38 20" aria-hidden="true"><circle class="a" cx="11.17" cy="10" r="9"/><circle class="a" cx="26.83" cy="10" r="9"/><path class="l" d="M19 5.56A9 9 0 0 1 19 14.44A9 9 0 0 1 19 5.56Z"/></svg><span>person<span class="i"><svg viewBox="0 0 236 680" aria-hidden="true"><path d="M118 230A273.51 273.51 0 0 1 118 680A273.51 273.51 0 0 1 118 230Z"/><circle cx="118" cy="98" r="98"/></svg><span class="vh"> and </span></span>machine</span></a></li>
+      <li><a href="../#you-and-everyone-else"><svg class="pr-i" viewBox="0 0 38 20" aria-hidden="true"><circle class="a" cx="12.52" cy="10" r="9"/><circle class="a" cx="25.48" cy="10" r="9"/><path class="l" d="M19 3.75A9 9 0 0 1 19 16.25A9 9 0 0 1 19 3.75Z"/></svg><span>you<span class="i"><svg viewBox="0 0 236 680" aria-hidden="true"><path d="M118 230A273.51 273.51 0 0 1 118 680A273.51 273.51 0 0 1 118 230Z"/><circle cx="118" cy="98" r="98"/></svg><span class="vh"> and </span></span>everyone else</span></a></li>
+      <li><a href="../#before-and-after"><svg class="pr-i" viewBox="0 0 38 20" aria-hidden="true"><circle class="a" cx="13.96" cy="10" r="9"/><circle class="a" cx="24.04" cy="10" r="9"/><path class="l" d="M19 2.54A9 9 0 0 1 19 17.46A9 9 0 0 1 19 2.54Z"/></svg><span>before<span class="i"><svg viewBox="0 0 236 680" aria-hidden="true"><path d="M118 230A273.51 273.51 0 0 1 118 680A273.51 273.51 0 0 1 118 230Z"/><circle cx="118" cy="98" r="98"/></svg><span class="vh"> and </span></span>after</span></a></li>
+      <li><a href="../#experience"><svg class="pr-i" viewBox="0 0 38 20" aria-hidden="true"><circle class="a" cx="15.4" cy="10" r="9"/><circle class="a" cx="22.6" cy="10" r="9"/><path class="l" d="M19 1.75A9 9 0 0 1 19 18.25A9 9 0 0 1 19 1.75Z"/></svg><span>Experience</span></a></li>
+      <li><a href="../#studies"><svg class="pr-i" viewBox="0 0 38 20" aria-hidden="true"><circle class="a" cx="16.84" cy="10" r="9"/><circle class="a" cx="21.16" cy="10" r="9"/><path class="l" d="M19 1.26A9 9 0 0 1 19 18.74A9 9 0 0 1 19 1.26Z"/></svg><span>Studies</span></a></li>
+      <li><a href="../#contact"><svg class="pr-i" viewBox="0 0 38 20" aria-hidden="true"><circle class="a" cx="18.28" cy="10" r="9"/><circle class="a" cx="19.72" cy="10" r="9"/><path class="l" d="M19 1.03A9 9 0 0 1 19 18.97A9 9 0 0 1 19 1.03Z"/></svg><span>Contact</span></a></li>
+    </ol>
+  </div>
+</nav>
+
+<div class="page">
+<main class="sub" data-pair="2">
+<header class="top"><a href="../"><svg class="piq" viewBox="0 0 364 290" role="img" aria-label="p i q"><path class="p" d="M22 0H0V290H22V162.58A100 100 0 1 0 22 37.42Z"/><path class="q" d="M342 0H364V290H342V162.58A100 100 0 1 1 342 37.42Z"/><path class="k" d="M182 42.76A100 100 0 0 1 182 157.24A100 100 0 0 1 182 42.76Z"/><circle class="k" cx="182" cy="17.98" r="15.98"/></svg><span>Pau Piqué</span></a></header>
+
+<h1>you<span class="i"><svg viewBox="0 0 188 644" aria-hidden="true"><path d="M94 194A316.28 316.28 0 0 1 94 644A316.28 316.28 0 0 1 94 194Z"/><circle cx="94" cy="80" r="80"/></svg><span class="vh"> and </span></span>everyone else</h1>
+<p class="title">Personalized Social Media Feedback: Motivation or Defensiveness?</p>
+
+<section class="lab half" id="lab" aria-label="The same message, twice">
+  <figure data-fig="everyone"><div class="box"><svg class="still wide" viewBox="0 0 720 480" aria-hidden="true"><circle class="p" cx="126.68" cy="183.6" r="126.68"/><path class="q" d="M426.06 4.5H428.47V38.58H426.06V21.04A10.02 10.02 0 1 1 426.06 8.01ZM464.24 4.5H466.65V38.58H464.24V21.04A10.02 10.02 0 1 1 464.24 8.01ZM502.43 4.5H504.83V38.58H502.43V21.04A10.02 10.02 0 1 1 502.43 8.01ZM540.61 4.5H543.01V38.58H540.61V21.04A10.02 10.02 0 1 1 540.61 8.01ZM578.79 4.5H581.2V38.58H578.79V21.04A10.02 10.02 0 1 1 578.79 8.01ZM616.97 4.5H619.38V38.58H616.97V21.04A10.02 10.02 0 1 1 616.97 8.01ZM655.15 4.5H657.56V38.58H655.15V21.04A10.02 10.02 0 1 1 655.15 8.01ZM693.34 4.5H695.74V38.58H693.34V21.04A10.02 10.02 0 1 1 693.34 8.01ZM445.82 73.07H448.22V107.15H445.82V89.61A10.02 10.02 0 1 1 445.82 76.58ZM484 73.07H486.41V107.15H484V89.61A10.02 10.02 0 1 1 484 76.58ZM522.18 73.07H524.59V107.15H522.18V89.61A10.02 10.02 0 1 1 522.18 76.58ZM560.36 73.07H562.77V107.15H560.36V89.61A10.02 10.02 0 1 1 560.36 76.58ZM598.55 73.07H600.95V107.15H598.55V89.61A10.02 10.02 0 1 1 598.55 76.58ZM636.73 73.07H639.13V107.15H636.73V89.61A10.02 10.02 0 1 1 636.73 76.58ZM674.91 73.07H677.32V107.15H674.91V89.61A10.02 10.02 0 1 1 674.91 76.58ZM713.09 73.07H715.5V107.15H713.09V89.61A10.02 10.02 0 1 1 713.09 76.58ZM426.06 141.65H428.47V175.72H426.06V158.18A10.02 10.02 0 1 1 426.06 145.15ZM464.24 141.65H466.65V175.72H464.24V158.18A10.02 10.02 0 1 1 464.24 145.15ZM502.43 141.65H504.83V175.72H502.43V158.18A10.02 10.02 0 1 1 502.43 145.15ZM540.61 141.65H543.01V175.72H540.61V158.18A10.02 10.02 0 1 1 540.61 145.15ZM578.79 141.65H581.2V175.72H578.79V158.18A10.02 10.02 0 1 1 578.79 145.15ZM616.97 141.65H619.38V175.72H616.97V158.18A10.02 10.02 0 1 1 616.97 145.15ZM655.15 141.65H657.56V175.72H655.15V158.18A10.02 10.02 0 1 1 655.15 145.15ZM693.34 141.65H695.74V175.72H693.34V158.18A10.02 10.02 0 1 1 693.34 145.15ZM484 210.22H486.41V244.29H484V226.75A10.02 10.02 0 1 1 484 213.73ZM522.18 210.22H524.59V244.29H522.18V226.75A10.02 10.02 0 1 1 522.18 213.73ZM560.36 210.22H562.77V244.29H560.36V226.75A10.02 10.02 0 1 1 560.36 213.73ZM598.55 210.22H600.95V244.29H598.55V226.75A10.02 10.02 0 1 1 598.55 213.73ZM636.73 210.22H639.13V244.29H636.73V226.75A10.02 10.02 0 1 1 636.73 213.73ZM674.91 210.22H677.32V244.29H674.91V226.75A10.02 10.02 0 1 1 674.91 213.73ZM713.09 210.22H715.5V244.29H713.09V226.75A10.02 10.02 0 1 1 713.09 213.73ZM426.06 278.79H428.47V312.87H426.06V295.33A10.02 10.02 0 1 1 426.06 282.3ZM464.24 278.79H466.65V312.87H464.24V295.33A10.02 10.02 0 1 1 464.24 282.3ZM502.43 278.79H504.83V312.87H502.43V295.33A10.02 10.02 0 1 1 502.43 282.3ZM540.61 278.79H543.01V312.87H540.61V295.33A10.02 10.02 0 1 1 540.61 282.3ZM578.79 278.79H581.2V312.87H578.79V295.33A10.02 10.02 0 1 1 578.79 282.3ZM616.97 278.79H619.38V312.87H616.97V295.33A10.02 10.02 0 1 1 616.97 282.3ZM655.15 278.79H657.56V312.87H655.15V295.33A10.02 10.02 0 1 1 655.15 282.3ZM693.34 278.79H695.74V312.87H693.34V295.33A10.02 10.02 0 1 1 693.34 282.3ZM445.82 347.36H448.22V381.44H445.82V363.9A10.02 10.02 0 1 1 445.82 350.87ZM484 347.36H486.41V381.44H484V363.9A10.02 10.02 0 1 1 484 350.87ZM522.18 347.36H524.59V381.44H522.18V363.9A10.02 10.02 0 1 1 522.18 350.87ZM560.36 347.36H562.77V381.44H560.36V363.9A10.02 10.02 0 1 1 560.36 350.87ZM598.55 347.36H600.95V381.44H598.55V363.9A10.02 10.02 0 1 1 598.55 350.87ZM636.73 347.36H639.13V381.44H636.73V363.9A10.02 10.02 0 1 1 636.73 350.87ZM674.91 347.36H677.32V381.44H674.91V363.9A10.02 10.02 0 1 1 674.91 350.87ZM713.09 347.36H715.5V381.44H713.09V363.9A10.02 10.02 0 1 1 713.09 350.87ZM426.06 415.93H428.47V450.01H426.06V432.47A10.02 10.02 0 1 1 426.06 419.44ZM464.24 415.93H466.65V450.01H464.24V432.47A10.02 10.02 0 1 1 464.24 419.44ZM502.43 415.93H504.83V450.01H502.43V432.47A10.02 10.02 0 1 1 502.43 419.44ZM540.61 415.93H543.01V450.01H540.61V432.47A10.02 10.02 0 1 1 540.61 419.44ZM578.79 415.93H581.2V450.01H578.79V432.47A10.02 10.02 0 1 1 578.79 419.44ZM616.97 415.93H619.38V450.01H616.97V432.47A10.02 10.02 0 1 1 616.97 419.44ZM655.15 415.93H657.56V450.01H655.15V432.47A10.02 10.02 0 1 1 655.15 419.44ZM693.34 415.93H695.74V450.01H693.34V432.47A10.02 10.02 0 1 1 693.34 419.44ZM445.82 210.22H448.22V244.29H445.82V226.75A10.02 10.02 0 1 1 445.82 213.73Z"/></svg><svg class="still narrow" viewBox="0 0 390 236" aria-hidden="true"><circle class="p" cx="68.62" cy="99.45" r="68.62"/><path class="q" d="M231.43 2.57H232.8V22.02H231.43V12.01A5.72 5.72 0 1 1 231.43 4.57ZM252.92 2.57H254.3V22.02H252.92V12.01A5.72 5.72 0 1 1 252.92 4.57ZM274.42 2.57H275.79V22.02H274.42V12.01A5.72 5.72 0 1 1 274.42 4.57ZM295.91 2.57H297.28V22.02H295.91V12.01A5.72 5.72 0 1 1 295.91 4.57ZM317.41 2.57H318.78V22.02H317.41V12.01A5.72 5.72 0 1 1 317.41 4.57ZM338.9 2.57H340.27V22.02H338.9V12.01A5.72 5.72 0 1 1 338.9 4.57ZM242.71 36.28H244.08V55.74H242.71V45.73A5.72 5.72 0 1 1 242.71 38.29ZM264.2 36.28H265.58V55.74H264.2V45.73A5.72 5.72 0 1 1 264.2 38.29ZM285.7 36.28H287.07V55.74H285.7V45.73A5.72 5.72 0 1 1 285.7 38.29ZM307.19 36.28H308.56V55.74H307.19V45.73A5.72 5.72 0 1 1 307.19 38.29ZM328.68 36.28H330.06V55.74H328.68V45.73A5.72 5.72 0 1 1 328.68 38.29ZM350.18 36.28H351.55V55.74H350.18V45.73A5.72 5.72 0 1 1 350.18 38.29ZM231.43 70H232.8V89.45H231.43V79.44A5.72 5.72 0 1 1 231.43 72ZM252.92 70H254.3V89.45H252.92V79.44A5.72 5.72 0 1 1 252.92 72ZM274.42 70H275.79V89.45H274.42V79.44A5.72 5.72 0 1 1 274.42 72ZM295.91 70H297.28V89.45H295.91V79.44A5.72 5.72 0 1 1 295.91 72ZM317.41 70H318.78V89.45H317.41V79.44A5.72 5.72 0 1 1 317.41 72ZM338.9 70H340.27V89.45H338.9V79.44A5.72 5.72 0 1 1 338.9 72ZM264.2 103.71H265.58V123.17H264.2V113.15A5.72 5.72 0 1 1 264.2 105.72ZM285.7 103.71H287.07V123.17H285.7V113.15A5.72 5.72 0 1 1 285.7 105.72ZM307.19 103.71H308.56V123.17H307.19V113.15A5.72 5.72 0 1 1 307.19 105.72ZM328.68 103.71H330.06V123.17H328.68V113.15A5.72 5.72 0 1 1 328.68 105.72ZM350.18 103.71H351.55V123.17H350.18V113.15A5.72 5.72 0 1 1 350.18 105.72ZM231.43 137.43H232.8V156.88H231.43V146.87A5.72 5.72 0 1 1 231.43 139.43ZM252.92 137.43H254.3V156.88H252.92V146.87A5.72 5.72 0 1 1 252.92 139.43ZM274.42 137.43H275.79V156.88H274.42V146.87A5.72 5.72 0 1 1 274.42 139.43ZM295.91 137.43H297.28V156.88H295.91V146.87A5.72 5.72 0 1 1 295.91 139.43ZM317.41 137.43H318.78V156.88H317.41V146.87A5.72 5.72 0 1 1 317.41 139.43ZM338.9 137.43H340.27V156.88H338.9V146.87A5.72 5.72 0 1 1 338.9 139.43ZM242.71 171.14H244.08V190.6H242.71V180.58A5.72 5.72 0 1 1 242.71 173.15ZM264.2 171.14H265.58V190.6H264.2V180.58A5.72 5.72 0 1 1 264.2 173.15ZM285.7 171.14H287.07V190.6H285.7V180.58A5.72 5.72 0 1 1 285.7 173.15ZM307.19 171.14H308.56V190.6H307.19V180.58A5.72 5.72 0 1 1 307.19 173.15ZM328.68 171.14H330.06V190.6H328.68V180.58A5.72 5.72 0 1 1 328.68 173.15ZM350.18 171.14H351.55V190.6H350.18V180.58A5.72 5.72 0 1 1 350.18 173.15ZM231.43 204.86H232.8V224.31H231.43V214.3A5.72 5.72 0 1 1 231.43 206.86ZM252.92 204.86H254.3V224.31H252.92V214.3A5.72 5.72 0 1 1 252.92 206.86ZM274.42 204.86H275.79V224.31H274.42V214.3A5.72 5.72 0 1 1 274.42 206.86ZM295.91 204.86H297.28V224.31H295.91V214.3A5.72 5.72 0 1 1 295.91 206.86ZM317.41 204.86H318.78V224.31H317.41V214.3A5.72 5.72 0 1 1 317.41 206.86ZM338.9 204.86H340.27V224.31H338.9V214.3A5.72 5.72 0 1 1 338.9 206.86ZM242.71 103.71H244.08V123.17H242.71V113.15A5.72 5.72 0 1 1 242.71 105.72Z"/></svg></div></figure>
+  <div class="mid">
+    <div id="ask-size">
+      <p class="big">How much does social media change the way people think and behave?</p>
+      <div class="ctl js-only">
+        <label for="me">You</label>
+        <input type="range" id="me" min="0" max="100" value="60">
+      </div>
+      <div class="ctl js-only">
+        <label for="them">Everyone else</label>
+        <input type="range" id="them" min="0" max="100" value="60">
+        <p class="ends" aria-hidden="true"><span>not at all</span><span>a great deal</span></p>
+      </div>
+    </div>
+    <div id="message" hidden>
+      <p class="big" id="text" aria-live="polite"></p>
+      <div class="ctl">
+        <label for="near">Your first thought?</label>
+        <input type="range" id="near" min="0" max="100" value="50">
+        <p class="ends" aria-hidden="true"><span>That’s not me</span><span>I could change something</span></p>
+      </div>
+    </div>
+    <div id="end" hidden>
+      <p class="big" id="end-head"></p>
+      <p id="end-say"></p>
+      <fieldset class="ctl pick"><legend class="vh">See each answer again</legend>
+        <label><input type="radio" name="back" value="0">About people</label>
+        <label><input type="radio" name="back" value="1" checked>About you</label>
+      </fieldset>
+      <p>One person, always the same order and nobody to compare with: a demonstration, not the study. Your answers have not left this page.</p>
+    </div>
+    <button class="go js-only" type="button" id="go"><span class="duo" aria-hidden="true"><i></i><i></i><i><b></b></i></span><span>See my feedback</span></button>
+    <noscript><p>The two messages need JavaScript. The rest of the page does not.</p></noscript>
+  </div>
+</section>
+
+<section class="about">
+  <p class="lede">Our phones can tell each of us how we use them. Does hearing it make people change, or make them defend themselves?</p>
+  <div><h2>The question</h2><p>When feedback about social media is about you, and not about people in general, does it motivate, or does it raise your guard?</p><p>There are no results on this page. The first study is being designed.</p></div>
+  <div><h2>My part</h2><p>I am developing the experimental design, the measures, the feedback that people will read, and the way participants are sorted into groups.</p></div>
+  <div><h2>With</h2><p><a href="https://haas.berkeley.edu/faculty/critcher-clayton/" rel="noopener">Clayton R. Critcher</a>, Joe Shoong Professor of Business. Haas School of Business, University of California, Berkeley.</p><p>Since July 2026.</p></div>
+  <div class="wide"><h2>The two circles you moved</h2><p>To think that the media change others more than they change us is known as the third-person effect (Davison, 1983). I use it here because it fits in a minute. It is not what the study tests.</p></div>
+</section>
+</main>
+<a class="next-p q-ink" href="../before-and-after/"><span>Next</span><b>before<span class="i"><svg viewBox="0 0 188 644" aria-hidden="true"><path d="M94 194A316.28 316.28 0 0 1 94 644A316.28 316.28 0 0 1 94 194Z"/><circle cx="94" cy="80" r="80"/></svg><span class="vh"> and </span></span>after</b></a>
+<footer class="sub-end"><a href="../">Pau Piqué</a><a href="../cv/">CV</a><a href="mailto:paupique04@gmail.com">paupique04@gmail.com</a><a href="https://www.linkedin.com/in/pau-pique-ayala/" rel="noopener">LinkedIn</a></footer>
+
+</div>
+<script>(()=>{'use strict';
+// Every figure is already drawn in the page as a fixed image. When it comes near the
+// screen a live copy takes its place; when it goes away, so does the copy. If a copy
+// breaks, the fixed image comes back and the rest of the figures never notice.
+const NS = 'http://www.w3.org/2000/svg';
+const F = [];
+const calm = matchMedia('(prefers-reduced-motion: reduce)');
+let raf = 0, last = 0;
+
+function wake() {
+  if (raf || document.hidden) return;
+  last = 0;
+  raf = requestAnimationFrame(tick);
+}
+
+function tick(t) {
+  raf = 0;
+  const dt = last ? Math.min(.05, (t - last) / 1000) : 1 / 60;
+  last = t;
+  let go = false;
+  for (const f of F) {
+    if (!f.live) continue;
+    try { if (step(f, dt)) go = true; } catch (e) { fail(f, e); }
+  }
+  if (go && !document.hidden) raf = requestAnimationFrame(tick);
+}
+
+function step(f, dt) {
+  let moving = false;
+  const goal = f.entered ? f.to : f.st;
+  for (const k in goal) {
+    if (f.def.free && f.def.free.includes(k)) continue;
+    const d = goal[k] - f.st[k];
+    if (!d) continue;
+    f.dirty = true;
+    const rate = f.def.linear && f.def.linear[k];
+    if (calm.matches || Math.abs(d) < .0015) { f.st[k] = goal[k]; continue; }
+    f.st[k] += rate ? Math.sign(d) * Math.min(Math.abs(d), rate * dt) : d * (1 - Math.exp(-dt * (f.def.speed || 7)));
+    moving = true;
+  }
+  if (f.def.idle && f.seen && !calm.matches) { f.def.idle(f.st, dt); f.dirty = moving = true; }
+  if (f.dirty) { f.dirty = false; paint(f); }
+  return moving;
+}
+
+function paint(f) {
+  if (!f.w || !f.h) return;
+  if (f.def.canvas) {
+    const r = Math.min(2, devicePixelRatio || 1), c = f.live;
+    if (c.width !== Math.round(f.w * r) || c.height !== Math.round(f.h * r)) { c.width = Math.round(f.w * r); c.height = Math.round(f.h * r); }
+    const g = c.getContext('2d');
+    g.setTransform(r, 0, 0, r, 0, 0);
+    g.clearRect(0, 0, f.w, f.h);
+    f.def.canvas(g, f.w, f.h, f.st, getComputedStyle(f.root));
+  } else {
+    f.live.setAttribute('viewBox', `0 0 ${f.w} ${f.h}`);
+    f.live.innerHTML = f.def.draw(f.w, f.h, f.st);
+  }
+}
+
+function mount(f) {
+  if (f.live || f.dead) return;
+  try {
+    f.w = f.box.clientWidth; f.h = f.box.clientHeight;
+    const r = f.box.getBoundingClientRect();
+    if (r.top < innerHeight && r.bottom > 0) f.entered = true;
+    if (f.entered) f.st = { ...f.st, ...f.to };
+    f.live = f.def.canvas ? document.createElement('canvas') : document.createElementNS(NS, 'svg');
+    f.live.setAttribute('class', 'live');
+    f.live.setAttribute('aria-hidden', 'true');
+    paint(f);
+    f.box.append(f.live);
+    f.root.classList.add('on');
+    wake();
+  } catch (e) { fail(f, e); }
+}
+
+function unmount(f) {
+  if (!f.live) return;
+  f.root.classList.remove('on');
+  if (f.def.canvas) f.live.width = f.live.height = 0;
+  f.live.remove();
+  f.live = null;
+}
+
+function fail(f, e) {
+  f.dead = true;
+  unmount(f);
+  f.root.classList.add('off');
+  document.querySelectorAll(`[data-for="${f.name}"]`).forEach(c => c.classList.add('off'));
+  console.warn('figure', f.name, e);
+}
+
+const near = new IntersectionObserver(es => {
+  for (const e of es) { const f = F.find(f => f.box === e.target); if (f) (e.isIntersecting ? mount : unmount)(f); }
+}, { rootMargin: '70% 0px' });
+
+const seen = new IntersectionObserver(es => {
+  for (const e of es) {
+    const f = F.find(f => f.box === e.target);
+    if (!f) continue;
+    f.seen = e.isIntersecting;
+    // Seen well enough, or already gone past: it goes to its place.
+    if (e.intersectionRatio >= .35 || e.intersectionRect.height > innerHeight * .4 || (e.isIntersecting && e.boundingClientRect.top < 0)) f.entered = true;
+  }
+  wake();
+}, { threshold: [0, .35, .6] });
+
+const size = new ResizeObserver(es => {
+  for (const e of es) {
+    const f = F.find(f => f.box === e.target);
+    if (!f || !f.live) continue;
+    const w = f.box.clientWidth, h = f.box.clientHeight;
+    if (w === f.w && h === f.h) continue;
+    f.w = w; f.h = h; f.dirty = true;
+  }
+  wake();
+});
+
+// def: { state, start, draw(w,h,state) | canvas(ctx,w,h,state,css), speed, linear, idle }
+function fig(name, def) {
+  const root = document.querySelector(`[data-fig="${name}"]`);
+  const box = root && root.querySelector('.box');
+  if (!box) return { set() {} };
+  const f = { name, def, root, box, to: { ...def.state }, st: { ...(def.start || def.state) }, live: null, dead: false, entered: !def.start, seen: false, dirty: true, w: 0, h: 0 };
+  F.push(f);
+  root.classList.add('js');
+  near.observe(box); seen.observe(box); size.observe(box);
+  return { set(v) { Object.assign(f.to, v); f.entered = true; f.dirty = true; wake(); }, f };
+}
+
+document.addEventListener('visibilitychange', () => { if (!document.hidden) wake(); });
+addEventListener('pageshow', () => { for (const f of F) f.dirty = true; wake(); });
+calm.addEventListener('change', () => { for (const f of F) f.dirty = true; wake(); });
+
+// One block of behaviour that breaks must not take the others with it.
+function safely(name, fn) {
+  try { fn(); } catch (e) { console.warn(name, e); }
+}
+// Geometry shared by the build (to pre-draw every figure) and the browser (to move it).
+// A letter is a circle and a stem. p looks right, q looks left. Where two circles
+// overlap there is a lens: the i, "and".
+
+const n = v => Math.round(v * 100) / 100;
+
+// Lens between circle 1 (left) and circle 2 (right), both centred on y.
+function lens(x1, r1, x2, r2, y) {
+  const d = x2 - x1;
+  if (d >= r1 + r2 || r1 <= 0 || r2 <= 0) return '';
+  if (d <= Math.abs(r1 - r2)) {
+    const [x, r] = r1 < r2 ? [x1, r1] : [x2, r2];
+    return `M${n(x)} ${n(y - r)}A${n(r)} ${n(r)} 0 1 1 ${n(x)} ${n(y + r)}A${n(r)} ${n(r)} 0 1 1 ${n(x)} ${n(y - r)}Z`;
+  }
+  const a = (r1 * r1 - r2 * r2 + d * d) / (2 * d);
+  const h = Math.sqrt(Math.max(0, r1 * r1 - a * a));
+  const x = x1 + a, big1 = a < 0 ? 1 : 0, big2 = d - a < 0 ? 1 : 0;
+  return `M${n(x)} ${n(y - h)}A${n(r1)} ${n(r1)} 0 ${big1} 1 ${n(x)} ${n(y + h)}A${n(r2)} ${n(r2)} 0 ${big2} 1 ${n(x)} ${n(y - h)}Z`;
+}
+
+// Half the height of that lens and where it sits.
+function chord(x1, r1, x2, r2) {
+  const d = x2 - x1;
+  const a = (r1 * r1 - r2 * r2 + d * d) / (2 * d);
+  return { x: x1 + a, h: Math.sqrt(Math.max(0, r1 * r1 - a * a)) };
+}
+
+// The dot of the i: tangent to both letters, its top at `top`.
+function dot(x1, x2, R, y, top) {
+  const e = (x2 - x1) / 2, t = y - top;
+  const r = (e * e + t * t - R * R) / (2 * (R + t));
+  return { x: (x1 + x2) / 2, y: top + r, r };
+}
+
+function letter(kind, x, y, r, stem, drop, cls = '') {
+  const right = kind === 'q' || kind === 'd';
+  const up = kind === 'b' || kind === 'd';
+  const sx = right ? x + r - stem : x - r;
+  const y0 = up ? y - r - drop : y - r;
+  return `<g class="${cls || kind}"><path d="M${n(sx)} ${n(y0)}h${n(stem)}v${n(2 * r + drop)}h${n(-stem)}z"/><circle cx="${n(x)}" cy="${n(y)}" r="${n(r)}"/></g>`;
+}
+
+// One letter as a single outline: circle and stem already joined.
+// kind: p (looks right) q (looks left) b d (the same, standing on their heads).
+function glyph(kind, x, y, r, s, drop) {
+  const right = kind === 'q' || kind === 'd', up = kind === 'b' || kind === 'd';
+  const m = right ? 1 : -1, f = up ? -1 : 1;
+  const xo = x + m * r, xi = x + m * (r - s);
+  const t = Math.sqrt(Math.max(0, r * r - (r - s) * (r - s)));
+  const sweep = m * f > 0 ? 1 : 0;
+  return `M${n(xi)} ${n(y - f * r)}H${n(xo)}V${n(y + f * (r + drop))}H${n(xi)}V${n(y + f * t)}` +
+    `A${n(r)} ${n(r)} 0 1 ${sweep} ${n(xi)} ${n(y - f * t)}Z`;
+}
+
+const disc = (x, y, r) =>
+  `M${n(x - r)} ${n(y)}a${n(r)} ${n(r)} 0 1 1 ${n(2 * r)} 0a${n(r)} ${n(r)} 0 1 1 ${n(-2 * r)} 0z`;
+
+const mix = (a, b, t) => a + (b - a) * t;
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+const ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+
+// The same numbers every time: a drawing must not change between two visits.
+function seeded(seed) {
+  let a = seed >>> 0;
+  return () => {
+    a = (a + 0x6D2B79F5) >>> 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+// you i everyone else. General feedback is a crowd facing you; personal feedback is one of
+// them stepping out of the rows. p hangs from the stem of the page.
+// t = 0 the crowd, t = 1 just the one. `me` and `them` are sizes; `near` moves p towards the
+// message (1) or away from it (-1).
+let copy = 0;
+const everyoneWide = (w, h, st) => everyoneSVG(w, h, { ...st, pad: w < 600 ? w * .092 : 0 });
+// `pad` keeps the rows clear of the stem when the drawing runs to the edge of the page.
+function everyoneSVG(w, h, { t = 0, me = 1, them = 1, near = 0, pad = 0 } = {}) {
+  const small = w < 460, W = w - pad;
+  const R = Math.min(w * .255, h * .44);
+  const y = R, drop = h - 2 * R, a = R * me;
+  const x1 = a + R * (near > 0 ? .42 : 1.1) * near, x2 = R + 2 * R * .84;
+  const cols = small ? 6 : 8, rows = 7;
+  const left = 2 * R + R * .2, dy = h / rows;
+  const r0 = Math.min((W - left) / (cols * 2.72), dy * .29);
+  const dx = (W - left - r0 * 2 - r0 * 1.36) / (cols - 1);
+  const pick = Math.floor(rows / 2) * cols;          // the one nearest to you
+  const px = i => left + r0 + (i % cols) * dx + (Math.floor(i / cols) % 2 ? r0 * 1.36 : 0);
+  const py = i => r0 + Math.floor(i / cols) * dy;
+  let crowd = '';
+  for (let i = 0; i < cols * rows; i++) {
+    if (i === pick) continue;
+    const lag = ((i % cols) / cols) * .5 + ((i * 7) % 5) * .02;
+    const r = r0 * them * (1 - ease(clamp(t * 1.7 - lag, 0, 1)));
+    if (r < .3) continue;
+    crowd += glyph('q', px(i), py(i), r, Math.max(r * .24, .6), Math.min(r * 1.4, dy - 2.1 * r));
+  }
+  const g = ease(clamp(t * 1.25 - .1, 0, 1));
+  const q = {
+    x: mix(px(pick), x2, g), y: mix(py(pick), y, g),
+    r: mix(r0 * them, R, g), drop: mix(Math.min(r0 * them * 1.4, dy - 2.1 * r0 * them), drop, g),
+  };
+  const one = glyph('q', q.x, q.y, q.r, q.r * mix(.24, .2, g), q.drop);
+  let out = `<circle class="p" cx="${n(x1)}" cy="${n(y)}" r="${n(a)}"/><path class="q" d="${crowd}${one}"/>`;
+  // Where p steps into them, ink on ink.
+  if (g > .98) out += `<path class="k" d="${lens(x1, a, q.x, q.r, y)}"/>`;
+  else if (x1 + a > left) { const id = 'ev' + (++copy); out += `<clipPath id="${id}"><circle cx="${n(x1)}" cy="${n(y)}" r="${n(a)}"/></clipPath><path class="k" clip-path="url(#${id})" d="${crowd}${one}"/>`; }
+  return out;
+}
+// The seven pairs of the Inclusion of Other in the Self scale, from strangers to almost one.
+// Each number is how much of the diameter the two circles share.
+const SHARED = [0, .13, .28, .44, .6, .76, .92];
+
+// Pau i you. p stays at the edge of the page, where he has been since the first screen. q is
+// the visitor: it starts at the other edge and walks in. `c` is the step, from 1 to 7.
+function pairSVG(w, h, { c = 4 } = {}) {
+  const small = w < 520;
+  const R = Math.min(w * (small ? .243 : .247), h * .43);
+  const y = R, s = R * .2, drop = h - 2 * R;
+  // Steps 1 and 2 are apart; from 3 on, the two heads share more and more.
+  const far = w - R, touch = 3 * R, share = v => R + 2 * R * (1 - v);
+  const stop = [far, (far + touch) / 2, touch, share(.18), share(.4), share(.65), share(.9)];
+  const i = Math.max(0, Math.min(5, Math.floor(c - 1)));
+  const x = mix(stop[i], stop[i + 1], c - 1 - i), l = Math.max(0, 3 * R - x);
+  const fs = R * .5;
+  const word = (t, x) => `<text x="${n(x)}" y="${n(y + fs * .22)}" font-size="${n(fs)}" class="t w" text-anchor="middle">${t}</text>`;
+  let out = `<circle class="p" cx="${n(R)}" cy="${n(y)}" r="${n(R)}"/>`;
+  out += `<path class="q" d="${glyph('q', x, y, R, s, drop)}"/>`;
+  if (l < R * .9) out += word('Pau', R * 1.02 - l * .42) + word('you', x - R * .06 + l * .42);
+  return out + `<path class="k" d="${lens(R, R, x, R, y)}"/>`;
+}
+
+function pairIcon(i) {
+  const r = 9, d = 2 * r * (1 - SHARED[i]), w = 4 * r + 2, L = (w - d) / 2, x1 = L, x2 = L + d, y = r + 1;
+  return `<svg class="pr-i" viewBox="0 0 ${w} ${2 * r + 2}" aria-hidden="true"><circle class="a" cx="${n(x1)}" cy="${y}" r="${r}"/><circle class="a" cx="${n(x2)}" cy="${y}" r="${r}"/><path class="l" d="${lens(x1, r, x2, r, y)}"/></svg>`;
+}
+// Seven sections, seven pairs. The one you are in lights up.
+function nav() {
+  const el = document.querySelector('.ios');
+  const links = [...el.querySelectorAll('ol a')], btn = el.querySelector('button');
+  const fixed = document.querySelector('[data-pair]');
+  const parts = links.map(a => document.getElementById(a.hash.slice(1)));
+  let now = '', ask = 0;
+  const show = (...on) => {
+    if (on.join() === now) return;
+    now = on.join();
+    links.forEach((a, k) => { if (on.includes(k)) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+    btn.querySelector('.now').innerHTML = pairIcon(Math.max(0, on[0]));
+  };
+  const look = () => {
+    ask = 0;
+    const line = innerHeight * .45, tops = parts.map(p => p ? p.getBoundingClientRect().top : 1e9);
+    let i = -1;
+    tops.forEach((t, k) => { if (t <= line) i = k; });
+    if (scrollY + innerHeight >= document.documentElement.scrollHeight - 4) i = parts.length - 1;
+    // On a wide screen two sections stand side by side: both light up.
+    show(...(i < 0 ? [-1] : tops.map((t, k) => Math.abs(t - tops[i]) < 4 ? k : -1).filter(k => k >= 0)));
+  };
+  if (fixed) show(+fixed.dataset.pair);
+  else {
+    const soon = () => { ask = ask || requestAnimationFrame(look); };
+    addEventListener('scroll', soon, { passive: true });
+    addEventListener('resize', soon);
+    addEventListener('pageshow', soon);
+    look();
+  }
+
+  const open = v => { el.classList.toggle('open', v); btn.setAttribute('aria-expanded', v); };
+  btn.addEventListener('click', () => open(!el.classList.contains('open')));
+  addEventListener('keydown', e => { if (e.key === 'Escape' && el.classList.contains('open')) { open(false); btn.focus(); } });
+  document.addEventListener('click', e => { if (!el.contains(e.target)) open(false); });
+  addEventListener('pageshow', () => open(false));
+  [...links, el.querySelector('.home')].forEach(a => a.addEventListener('click', () => open(false)));
+
+  // Opened straight from the disk, without a server, a folder does not know its index.
+  if (location.protocol === 'file:') document.querySelectorAll('a[href]').forEach(a => {
+    const h = a.getAttribute('href');
+    if (/^(\.\.\/|[\w-]+\/)/.test(h) && !/\.html/.test(h)) a.setAttribute('href', h.replace(/^([^#]*\/)/, '$1index.html'));
+  });
+}
+// Make sure the whole experiment can be seen: scroll only if part of it is out of sight.
+function bring(el) {
+  const r = el.getBoundingClientRect(), foot = innerWidth < 900 ? 10 : 24;
+  if (r.top >= 0 && r.bottom <= innerHeight - foot) return;
+  const top = r.height > innerHeight - foot ? r.top - 8 : r.bottom < innerHeight ? r.top - 8 : Math.min(r.top - 8, r.bottom - innerHeight + foot);
+  scrollBy({ top, behavior: calm.matches ? 'auto' : 'smooth' });
+}
+safely('nav', nav);
+
+// How big you draw yourself, how big you draw the rest. Then the same sentence twice, with
+// another pronoun, and how close each one lets you come.
+safely('feedback', () => {
+  const $ = q => document.querySelector(q);
+  const size = v => .22 + .78 * v / 100, near = v => (v - 50) / 50;
+  const f = fig('everyone', { state: { t: 0, me: size(60), them: size(60), near: 0 }, draw: everyoneWide, speed: 9, linear: { t: 1.1 } });
+  const me = $('#me'), them = $('#them'), go = $('#go'), text = $('#text'), slide = $('#near'), lab = $('#lab');
+  const parts = ['#ask-size', '#message', '#end'].map($);
+  let step = 0, told = [50, 50];
+  const show = i => parts.forEach((p, k) => { p.hidden = k !== i; });
+  const label = t => { go.lastElementChild.textContent = t; };
+
+  const sizes = () => { if (step === 0) f.set({ me: size(+me.value), them: size(+them.value), t: 0, near: 0 }); };
+  me.addEventListener('input', sizes); them.addEventListener('input', sizes); addEventListener('pageshow', sizes);
+  slide.addEventListener('input', () => { told[step - 1] = +slide.value; f.set({ near: near(+slide.value) }); });
+
+  const about = () => {
+    const d = +them.value - +me.value;
+    return d > 4 ? 'You believe social media changes others more than it changes you.'
+      : d < -4 ? 'You believe social media changes you more than it changes others. Few people put it that way round.'
+        : 'You believe social media changes you as much as anyone. That is not the usual answer.';
+  };
+  const where = v => v > 58 ? 'towards changing something' : v < 42 ? 'towards defending yourself' : 'neither way';
+
+  function next() {
+    step = (step + 1) % 4;
+    if (step === 0) { show(0); label('See my feedback'); told = [50, 50]; sizes(); me.focus({ preventScroll: true }); }
+    if (step === 1 || step === 2) {
+      show(1); slide.value = 50;
+      text.textContent = step === 1 ? 'People believe social media changes others more than it changes them.' : about();
+      f.set({ me: 1, them: 1, near: 0, t: step - 1 });
+      label(step === 1 ? 'Next message' : 'Compare them');
+      slide.focus({ preventScroll: true });
+    }
+    if (step === 3) {
+      show(2); label('Start again');
+      const same = +them.value - +me.value > 4, [a, b] = told, d = b - a;
+      $('#end-head').textContent = same ? 'The same sentence, twice. Only the pronoun changed.' : 'The same question, with two pronouns.';
+      $('#end-say').textContent = (where(a) === where(b)
+        ? `Both times, your first thought went ${where(a)}.`
+        : `When it was about people, your first thought went ${where(a)}. When it was about you, ${where(b)}.`)
+        + (Math.abs(d) > 8 ? ` You moved ${d < 0 ? 'further from' : 'closer to'} the one about you.` : ' You stayed at about the same distance.')
+        + ' What people do with that second pronoun is what the study is about.';
+      $('[name=back][value="1"]').checked = true;
+      go.focus({ preventScroll: true });
+    }
+    bring(lab);
+  }
+  document.querySelectorAll('[name=back]').forEach(r => r.addEventListener('change', () => { const v = +r.value; f.set({ t: v, near: near(told[v]) }); }));
+  go.addEventListener('click', next);
+});
+})();</script>
+</body>
+</html>
