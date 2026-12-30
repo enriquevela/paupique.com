@@ -127,6 +127,10 @@ button{font:inherit;color:inherit}
 }
 @media print{.ios,.ctl{display:none}}
 
+/* A thumb needs more room than a word: the links on their own can be touched a little outside. */
+.mail,.in,.sub-end a{position:relative}
+.mail::after,.in::after,.sub-end a::after{content:"";position:absolute;inset:-8px -9px}
+
 /* The pages of the projects. The same letters: p on the left edge, q on the right edge, and
    in the middle, where the i goes, the visitor. */
 .top{padding:clamp(20px,2.3vw,36px) var(--side) 0}
@@ -214,22 +218,22 @@ button{font:inherit;color:inherit}
 <nav class="ios" aria-label="Sections">
   <button type="button" aria-expanded="false" aria-controls="ios-list"><span class="vh">Sections</span><span class="now"><svg class="pr-i" viewBox="0 0 38 20" aria-hidden="true"><circle class="a" cx="10" cy="10" r="9"/><circle class="a" cx="28" cy="10" r="9"/><path class="l" d=""/></svg></span></button>
   <div class="ios-list" id="ios-list">
-    <a class="home" href="../#top">Pau Piqué</a>
+    <a class="home" href="../index.html#top">Pau Piqué</a>
     <ol>
-      <li><a href="../#now-and-later"><svg class="pr-i" viewBox="0 0 38 20" aria-hidden="true"><circle class="a" cx="10" cy="10" r="9"/><circle class="a" cx="28" cy="10" r="9"/><path class="l" d=""/></svg><span>now<span class="i"><svg viewBox="0 0 236 680" aria-hidden="true"><path d="M118 230A273.51 273.51 0 0 1 118 680A273.51 273.51 0 0 1 118 230Z"/><circle cx="118" cy="98" r="98"/></svg><span class="vh"> and </span></span>later</span></a></li>
-      <li><a href="../#person-and-machine"><svg class="pr-i" viewBox="0 0 38 20" aria-hidden="true"><circle class="a" cx="11.17" cy="10" r="9"/><circle class="a" cx="26.83" cy="10" r="9"/><path class="l" d="M19 5.56A9 9 0 0 1 19 14.44A9 9 0 0 1 19 5.56Z"/></svg><span>person<span class="i"><svg viewBox="0 0 236 680" aria-hidden="true"><path d="M118 230A273.51 273.51 0 0 1 118 680A273.51 273.51 0 0 1 118 230Z"/><circle cx="118" cy="98" r="98"/></svg><span class="vh"> and </span></span>machine</span></a></li>
-      <li><a href="../#you-and-everyone-else"><svg class="pr-i" viewBox="0 0 38 20" aria-hidden="true"><circle class="a" cx="12.52" cy="10" r="9"/><circle class="a" cx="25.48" cy="10" r="9"/><path class="l" d="M19 3.75A9 9 0 0 1 19 16.25A9 9 0 0 1 19 3.75Z"/></svg><span>you<span class="i"><svg viewBox="0 0 236 680" aria-hidden="true"><path d="M118 230A273.51 273.51 0 0 1 118 680A273.51 273.51 0 0 1 118 230Z"/><circle cx="118" cy="98" r="98"/></svg><span class="vh"> and </span></span>everyone else</span></a></li>
-      <li><a href="../#before-and-after"><svg class="pr-i" viewBox="0 0 38 20" aria-hidden="true"><circle class="a" cx="13.96" cy="10" r="9"/><circle class="a" cx="24.04" cy="10" r="9"/><path class="l" d="M19 2.54A9 9 0 0 1 19 17.46A9 9 0 0 1 19 2.54Z"/></svg><span>before<span class="i"><svg viewBox="0 0 236 680" aria-hidden="true"><path d="M118 230A273.51 273.51 0 0 1 118 680A273.51 273.51 0 0 1 118 230Z"/><circle cx="118" cy="98" r="98"/></svg><span class="vh"> and </span></span>after</span></a></li>
-      <li><a href="../#experience"><svg class="pr-i" viewBox="0 0 38 20" aria-hidden="true"><circle class="a" cx="15.4" cy="10" r="9"/><circle class="a" cx="22.6" cy="10" r="9"/><path class="l" d="M19 1.75A9 9 0 0 1 19 18.25A9 9 0 0 1 19 1.75Z"/></svg><span>Experience</span></a></li>
-      <li><a href="../#studies"><svg class="pr-i" viewBox="0 0 38 20" aria-hidden="true"><circle class="a" cx="16.84" cy="10" r="9"/><circle class="a" cx="21.16" cy="10" r="9"/><path class="l" d="M19 1.26A9 9 0 0 1 19 18.74A9 9 0 0 1 19 1.26Z"/></svg><span>Studies</span></a></li>
-      <li><a href="../#contact"><svg class="pr-i" viewBox="0 0 38 20" aria-hidden="true"><circle class="a" cx="18.28" cy="10" r="9"/><circle class="a" cx="19.72" cy="10" r="9"/><path class="l" d="M19 1.03A9 9 0 0 1 19 18.97A9 9 0 0 1 19 1.03Z"/></svg><span>Contact</span></a></li>
+      <li><a href="../index.html#now-and-later"><svg class="pr-i" viewBox="0 0 38 20" aria-hidden="true"><circle class="a" cx="10" cy="10" r="9"/><circle class="a" cx="28" cy="10" r="9"/><path class="l" d=""/></svg><span>now<span class="i"><svg viewBox="0 0 236 680" aria-hidden="true"><path d="M118 230A273.51 273.51 0 0 1 118 680A273.51 273.51 0 0 1 118 230Z"/><circle cx="118" cy="98" r="98"/></svg><span class="vh"> and </span></span>later</span></a></li>
+      <li><a href="../index.html#person-and-machine"><svg class="pr-i" viewBox="0 0 38 20" aria-hidden="true"><circle class="a" cx="11.17" cy="10" r="9"/><circle class="a" cx="26.83" cy="10" r="9"/><path class="l" d="M19 5.56A9 9 0 0 1 19 14.44A9 9 0 0 1 19 5.56Z"/></svg><span>person<span class="i"><svg viewBox="0 0 236 680" aria-hidden="true"><path d="M118 230A273.51 273.51 0 0 1 118 680A273.51 273.51 0 0 1 118 230Z"/><circle cx="118" cy="98" r="98"/></svg><span class="vh"> and </span></span>machine</span></a></li>
+      <li><a href="../index.html#you-and-everyone-else"><svg class="pr-i" viewBox="0 0 38 20" aria-hidden="true"><circle class="a" cx="12.52" cy="10" r="9"/><circle class="a" cx="25.48" cy="10" r="9"/><path class="l" d="M19 3.75A9 9 0 0 1 19 16.25A9 9 0 0 1 19 3.75Z"/></svg><span>you<span class="i"><svg viewBox="0 0 236 680" aria-hidden="true"><path d="M118 230A273.51 273.51 0 0 1 118 680A273.51 273.51 0 0 1 118 230Z"/><circle cx="118" cy="98" r="98"/></svg><span class="vh"> and </span></span>everyone else</span></a></li>
+      <li><a href="../index.html#before-and-after"><svg class="pr-i" viewBox="0 0 38 20" aria-hidden="true"><circle class="a" cx="13.96" cy="10" r="9"/><circle class="a" cx="24.04" cy="10" r="9"/><path class="l" d="M19 2.54A9 9 0 0 1 19 17.46A9 9 0 0 1 19 2.54Z"/></svg><span>before<span class="i"><svg viewBox="0 0 236 680" aria-hidden="true"><path d="M118 230A273.51 273.51 0 0 1 118 680A273.51 273.51 0 0 1 118 230Z"/><circle cx="118" cy="98" r="98"/></svg><span class="vh"> and </span></span>after</span></a></li>
+      <li><a href="../index.html#experience"><svg class="pr-i" viewBox="0 0 38 20" aria-hidden="true"><circle class="a" cx="15.4" cy="10" r="9"/><circle class="a" cx="22.6" cy="10" r="9"/><path class="l" d="M19 1.75A9 9 0 0 1 19 18.25A9 9 0 0 1 19 1.75Z"/></svg><span>Experience</span></a></li>
+      <li><a href="../index.html#studies"><svg class="pr-i" viewBox="0 0 38 20" aria-hidden="true"><circle class="a" cx="16.84" cy="10" r="9"/><circle class="a" cx="21.16" cy="10" r="9"/><path class="l" d="M19 1.26A9 9 0 0 1 19 18.74A9 9 0 0 1 19 1.26Z"/></svg><span>Studies</span></a></li>
+      <li><a href="../index.html#contact"><svg class="pr-i" viewBox="0 0 38 20" aria-hidden="true"><circle class="a" cx="18.28" cy="10" r="9"/><circle class="a" cx="19.72" cy="10" r="9"/><path class="l" d="M19 1.03A9 9 0 0 1 19 18.97A9 9 0 0 1 19 1.03Z"/></svg><span>Contact</span></a></li>
     </ol>
   </div>
 </nav>
 
 <div class="page">
 <main class="sub" data-pair="3">
-<header class="top"><a href="../"><svg class="piq" viewBox="0 0 364 290" role="img" aria-label="p i q"><path class="p" d="M22 0H0V290H22V162.58A100 100 0 1 0 22 37.42Z"/><path class="q" d="M342 0H364V290H342V162.58A100 100 0 1 1 342 37.42Z"/><path class="k" d="M182 42.76A100 100 0 0 1 182 157.24A100 100 0 0 1 182 42.76Z"/><circle class="k" cx="182" cy="17.98" r="15.98"/></svg><span>Pau Piqué</span></a></header>
+<header class="top"><a href="../index.html"><svg class="piq" viewBox="0 0 364 290" role="img" aria-label="p i q"><path class="p" d="M22 0H0V290H22V162.58A100 100 0 1 0 22 37.42Z"/><path class="q" d="M342 0H364V290H342V162.58A100 100 0 1 1 342 37.42Z"/><path class="k" d="M182 42.76A100 100 0 0 1 182 157.24A100 100 0 0 1 182 42.76Z"/><circle class="k" cx="182" cy="17.98" r="15.98"/></svg><span>Pau Piqué</span></a></header>
 
 <h1>before<span class="i"><svg viewBox="0 0 188 644" aria-hidden="true"><path d="M94 194A316.28 316.28 0 0 1 94 644A316.28 316.28 0 0 1 94 194Z"/><circle cx="94" cy="80" r="80"/></svg><span class="vh"> and </span></span>after</h1>
 <p class="title">Intervening in the Digital Cycle: Adolescent Social Media Use and Self-Regulation</p>
@@ -272,8 +276,8 @@ button{font:inherit;color:inherit}
   <div class="wide"><h2>What is public so far</h2><p>Thirty people aged 12 to 18 drew their loops. Messages left them clearly better than before, feeds clearly worse. Two weeks later, their habits had hardly moved. That comes from the abstract presented at <a href="https://sites.google.com/view/social-media-conf-cambridge/" rel="noopener">New Directions in Social Media Research</a>, University of Cambridge, December 2026. The paper is under review at <i>New Media &amp; Society</i>.</p></div>
 </section>
 </main>
-<a class="next-p p-ink" href="../now-and-later/"><span>Next</span><b>now<span class="i"><svg viewBox="0 0 188 644" aria-hidden="true"><path d="M94 194A316.28 316.28 0 0 1 94 644A316.28 316.28 0 0 1 94 194Z"/><circle cx="94" cy="80" r="80"/></svg><span class="vh"> and </span></span>later</b></a>
-<footer class="sub-end"><a href="../">Pau Piqué</a><a href="../cv/">CV</a><a href="mailto:paupique04@gmail.com">paupique04@gmail.com</a><a href="https://www.linkedin.com/in/pau-pique-ayala/" rel="noopener">LinkedIn</a></footer>
+<a class="next-p p-ink" href="../now-and-later/index.html"><span>Next</span><b>now<span class="i"><svg viewBox="0 0 188 644" aria-hidden="true"><path d="M94 194A316.28 316.28 0 0 1 94 644A316.28 316.28 0 0 1 94 194Z"/><circle cx="94" cy="80" r="80"/></svg><span class="vh"> and </span></span>later</b></a>
+<footer class="sub-end"><a href="../index.html">Pau Piqué</a><a href="../cv/index.html">CV</a><a href="mailto:paupique04@gmail.com">paupique04@gmail.com</a><a href="https://www.linkedin.com/in/pau-pique-ayala/" rel="noopener">LinkedIn</a></footer>
 
 </div>
 <script>(()=>{'use strict';

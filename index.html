@@ -127,6 +127,10 @@ button{font:inherit;color:inherit}
 }
 @media print{.ios,.ctl{display:none}}
 
+/* A thumb needs more room than a word: the links on their own can be touched a little outside. */
+.mail,.in,.sub-end a{position:relative}
+.mail::after,.in::after,.sub-end a::after{content:"";position:absolute;inset:-8px -9px}
+
 .hero{position:relative;z-index:3;--slide:0px;touch-action:pan-y}
 .hero-fig{position:relative;aspect-ratio:1440/790;-webkit-user-select:none;user-select:none}
 .hp,.hq{position:absolute;top:0;width:54.861%;aspect-ratio:1;border-radius:50%}
@@ -216,7 +220,8 @@ button{font:inherit;color:inherit}
 .jobs li{transition:opacity .25s}
 .jobs .dim{opacity:.2}
 .jobs p{text-wrap:pretty}
-.stage img{width:100%;aspect-ratio:906/650;object-fit:cover;object-position:top;clip-path:url(#stage)}
+/* Until the photograph arrives, or if it never does, the three letters are there in ink. */
+.stage img{background:var(--k);color:transparent;width:100%;aspect-ratio:906/650;object-fit:cover;object-position:top;clip-path:url(#stage)}
 @media (min-width:900px){
   .exp .head{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4.4fr);column-gap:6vw;align-items:end}
   .jobs{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:26px;row-gap:clamp(24px,2.4vw,40px);margin-top:clamp(44px,5vw,80px)}
@@ -254,6 +259,7 @@ button{font:inherit;color:inherit}
 @media (min-width:900px){
   .stu figure{margin-top:-1vw}
   .places,.more{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:26px}
+  .places{margin-top:1.1vw}
   .places li{grid-column:span 3}
   .more{margin-top:clamp(36px,3.6vw,60px)}
   .more li{grid-column:span 3}
@@ -486,9 +492,9 @@ function iSVG({ gap = 0, hop = 0, squash = 0 } = {}) {
     </div>
     <div class="main">
       <p class="ask">When AI makes a job feel uncertain, what happens to the future people plan for?</p>
-      <a class="go" href="now-and-later/"><span class="duo" aria-hidden="true"><i></i><i></i><i><b></b></i></span><span>Make twelve choices</span></a>
+      <a class="go" href="now-and-later/index.html"><span class="duo" aria-hidden="true"><i></i><i></i><i><b></b></i></span><span>Make twelve choices</span></a>
     </div>
-    <p class="facts"><b>AI Job Insecurity: How Workers Think and Decide.</b> Research assistant and co-author with <b>Brian S. Lowery</b> and <b>Şebnem Türe</b>, organizational behavior, Stanford GSB. I lead the quantitative work on the Understanding America Study, a panel of some 15,000 people across the United States. August 2026 to now.</p>
+    <p class="facts"><b>AI Job Insecurity: How Workers Think and Decide.</b> Research assistant and co-author with <b>Brian&nbsp;S.&nbsp;Lowery</b> and <b>Şebnem&nbsp;Türe</b>, organizational behavior, Stanford GSB. I lead the quantitative work on the Understanding America Study, a panel of some 15,000 people across the United States. August 2026 to now.</p>
   </div>
 </section>
 
@@ -496,8 +502,8 @@ function iSVG({ gap = 0, hop = 0, squash = 0 } = {}) {
   <div>
     <h2>person<span class="i"><svg viewBox="0 0 188 644" aria-hidden="true"><path d="M94 194A316.28 316.28 0 0 1 94 644A316.28 316.28 0 0 1 94 194Z"/><circle cx="94" cy="80" r="80"/></svg><span class="vh"> and </span></span>machine</h2>
     <p class="ask">Give a person and an AI the same clues. Who finds the rule, and who knows when they haven’t?</p>
-    <p class="facts"><b>Human vs. AI: Rule Learning, Accuracy, and Confidence.</b> With <b>Don A. Moore</b>, Berkeley Haas. I built the task: rules of graded difficulty, learned from examples, so that accuracy and confidence can be compared side by side. July 2026 to now.</p>
-    <a class="go" href="person-and-machine/"><span class="duo" aria-hidden="true"><i></i><i></i><i><b></b></i></span><span>Play against a machine</span></a>
+    <p class="facts"><b>Human vs. AI: Rule Learning, Accuracy, and Confidence.</b> With <b>Don&nbsp;A.&nbsp;Moore</b>, Berkeley Haas. I built the task: rules of graded difficulty, learned from examples, so that accuracy and confidence can be compared side by side. July 2026 to now.</p>
+    <a class="go" href="person-and-machine/index.html"><span class="duo" aria-hidden="true"><i></i><i></i><i><b></b></i></span><span>Play against a machine</span></a>
   </div>
   <figure data-fig="machine">
     <div class="box"><svg class="still wide" viewBox="0 0 740 520" aria-hidden="true"><circle class="p pale" cx="207.87" cy="208.87" r="207.87"/><path class="p" d="M0 1h41.57V520h-41.57z"/><path class="p" d="M41.57 84.15A207.87 207.87 0 1 0 374.16 84.15Z"/><path class="q pale" d="M476.17 4.2H740v8.95H476.17zM435.81 20.19H740v8.95H435.81zM410.02 36.18H740v8.95H410.02zM390.58 52.17H740v8.95H390.58zM375.14 68.16H740v8.95H375.14zM362.58 84.15H740v8.95H362.58zM352.3 100.14H740v8.95H352.3zM343.94 116.13H740v8.95H343.94zM337.24 132.11H740v8.95H337.24zM332.03 148.1H740v8.95H332.03z"/><path class="q" d="M328.21 164.09H740v8.95H328.21zM325.7 180.08H740v8.95H325.7zM324.44 196.07H740v8.95H324.44zM324.41 212.06H740v8.95H324.41zM325.62 228.05H740v8.95H325.62zM328.09 244.04H740v8.95H328.09zM331.86 260.03H740v8.95H331.86zM337 276.02H740v8.95H337zM343.64 292.01H740v8.95H343.64zM351.93 308H740v8.95H351.93zM362.13 323.99H740v8.95H362.13zM374.58 339.98H740v8.95H374.58zM389.9 355.97H740v8.95H389.9zM409.14 371.96H740v8.95H409.14zM434.6 387.95H740v8.95H434.6zM473.93 403.94H740v8.95H473.93z"/><path class="k" d="M328.21 164.09H411.79v8.95H328.21zM325.7 180.08H414.3v8.95H325.7zM324.44 196.07H415.56v8.95H324.44zM324.41 212.06H415.59v8.95H324.41zM325.62 228.05H414.38v8.95H325.62zM328.09 244.04H411.91v8.95H328.09zM331.86 260.03H408.14v8.95H331.86zM337 276.02H403v8.95H337zM343.64 292.01H396.36v8.95H343.64zM351.93 308H388.07v8.95H351.93zM362.13 323.99H377.87v8.95H362.13z"/><text class="t w" x="195.39" y="130.71" font-size="41.57" text-anchor="middle">80%</text></svg><svg class="still narrow" viewBox="0 0 354 250" aria-hidden="true"><circle class="p pale" cx="99.44" cy="100.44" r="99.44"/><path class="p" d="M0 1h19.89V250h-19.89z"/><path class="p" d="M19.89 40.78A99.44 99.44 0 1 0 178.99 40.78Z"/><path class="q pale" d="M227.79 2.53H354v4.28H227.79zM208.48 10.18H354v4.28H208.48zM196.14 17.83H354v4.28H196.14zM186.85 25.48H354v4.28H186.85zM179.46 33.13H354v4.28H179.46zM173.45 40.78H354v4.28H173.45zM168.53 48.42H354v4.28H168.53zM164.53 56.07H354v4.28H164.53zM161.33 63.72H354v4.28H161.33zM158.84 71.37H354v4.28H158.84z"/><path class="q" d="M157.01 79.02H354v4.28H157.01zM155.81 86.67H354v4.28H155.81zM155.2 94.32H354v4.28H155.2zM155.19 101.97H354v4.28H155.19zM155.77 109.62H354v4.28H155.77zM156.95 117.27H354v4.28H156.95zM158.75 124.92H354v4.28H158.75zM161.21 132.56H354v4.28H161.21zM164.39 140.21H354v4.28H164.39zM168.36 147.86H354v4.28H168.36zM173.23 155.51H354v4.28H173.23zM179.19 163.16H354v4.28H179.19zM186.52 170.81H354v4.28H186.52zM195.72 178.46H354v4.28H195.72zM207.9 186.11H354v4.28H207.9zM226.72 193.76H354v4.28H226.72z"/><path class="k" d="M157.01 79.02H196.99v4.28H157.01zM155.81 86.67H198.19v4.28H155.81zM155.2 94.32H198.8v4.28H155.2zM155.19 101.97H198.81v4.28H155.19zM155.77 109.62H198.23v4.28H155.77zM156.95 117.27H197.05v4.28H156.95zM158.75 124.92H195.25v4.28H158.75zM161.21 132.56H192.79v4.28H161.21zM164.39 140.21H189.61v4.28H164.39zM168.36 147.86H185.64v4.28H168.36zM173.23 155.51H180.77v4.28H173.23z"/><text class="t w" x="93.47" y="67.66" font-size="24" text-anchor="middle">80%</text></svg></div>
@@ -522,8 +528,8 @@ function iSVG({ gap = 0, hop = 0, squash = 0 } = {}) {
     </fieldset>
   </figure>
   <p class="ask">Does feedback about you move you, or does it make you defend yourself?</p>
-  <p class="facts"><b>Personalized Social Media Feedback: Motivation or Defensiveness?</b> With <b>Clayton R. Critcher</b>, Berkeley Haas. I am developing the design, the measures and the feedback itself for the first study. July 2026 to now.</p>
-  <a class="go" href="you-and-everyone-else/"><span class="duo" aria-hidden="true"><i></i><i></i><i><b></b></i></span><span>Get both kinds of feedback</span></a>
+  <p class="facts"><b>Personalized Social Media Feedback: Motivation or Defensiveness?</b> With <b>Clayton&nbsp;R.&nbsp;Critcher</b>, Berkeley Haas. I am developing the design, the measures and the feedback itself for the first study. July 2026 to now.</p>
+  <a class="go" href="you-and-everyone-else/index.html"><span class="duo" aria-hidden="true"><i></i><i></i><i><b></b></i></span><span>Get feedback, twice</span></a>
 </section>
 
 <section class="pr pr4" id="before-and-after" tabindex="-1">
@@ -540,8 +546,8 @@ function iSVG({ gap = 0, hop = 0, squash = 0 } = {}) {
     </fieldset>
   </figure>
   <p class="ask">How do teenagers feel before they open an app, and after they close it?</p>
-  <p class="facts"><b>Intervening in the Digital Cycle.</b> With <b>Anja Stevic</b> and <b>Sunny Xun Liu</b>, Stanford Social Media Lab. I analyzed the 222 episodes of use that teenagers drew. The paper was <b>presented at Cambridge</b> and is <b>under review at New Media &amp; Society</b>. June to August 2026.</p>
-  <a class="go" href="before-and-after/"><span class="duo" aria-hidden="true"><i></i><i></i><i><b></b></i></span><span>Draw your own loop</span></a>
+  <p class="facts"><b>Intervening in the Digital Cycle.</b> With <b>Anja&nbsp;Stevic</b> and <b>Sunny Xun Liu</b>, Stanford Social Media Lab. I analyzed the 222 episodes of use that teenagers drew. The paper was <b>presented at Cambridge</b> and is <b>under review at New Media &amp; Society</b>. June to August 2026.</p>
+  <a class="go" href="before-and-after/index.html"><span class="duo" aria-hidden="true"><i></i><i></i><i><b></b></i></span><span>Draw your own loop</span></a>
 </section>
 </div>
 
@@ -552,26 +558,26 @@ function iSVG({ gap = 0, hop = 0, squash = 0 } = {}) {
       <p class="lead">Where I learned to mind my&nbsp;p’s&nbsp;and&nbsp;q’s.</p>
     </div>
     <div class="when ctl">
-      <label for="month" id="month-out">In August 2026, five of these were happening at once. Pick any month.</label>
-      <input type="range" id="month" min="0" max="41" value="41" data-rest="In August 2026, five of these were happening at once. Pick any month.">
+      <label for="month" id="month-out">In August&nbsp;2026, five of these were happening at once. Pick any month.</label>
+      <input type="range" id="month" min="0" max="41" value="41" data-rest="In August&nbsp;2026, five of these were happening at once. Pick any month.">
       <p class="years" aria-hidden="true"><span style="left:14.6%">2024</span><span style="left:43.9%">2025</span><span style="left:73.2%">2026</span></p>
       <button type="button" id="month-all">Show everything</button>
     </div>
   </div>
   <ol class="jobs" id="work">
-    <li class="a" data-from="37" data-to="41"><h3>Stanford <span class="nw">GSB<span class="i"><svg viewBox="0 0 188 644" aria-hidden="true"><path d="M94 194A316.28 316.28 0 0 1 94 644A316.28 316.28 0 0 1 94 194Z"/><circle cx="94" cy="80" r="80"/></svg><span class="vh"> and </span></span></span></h3><p>Research assistant and co-author in organizational behavior, with <b>Brian S. Lowery</b> and <b>Şebnem Türe</b>. Since August 2026.</p></li>
-    <li class="a" data-from="35" data-to="41"><h3>Berkeley <span class="nw">Haas<span class="i"><svg viewBox="0 0 188 644" aria-hidden="true"><path d="M94 194A316.28 316.28 0 0 1 94 644A316.28 316.28 0 0 1 94 194Z"/><circle cx="94" cy="80" r="80"/></svg><span class="vh"> and </span></span></span></h3><p>Research assistant, with <b>Don A. Moore</b> on judgment and <b>Clayton R. Critcher</b> on consumer behavior. Since June 2026.</p></li>
-    <li class="b" data-from="35" data-to="38"><h3>San Francisco<br>City <span class="nw">Hall<span class="i"><svg viewBox="0 0 188 644" aria-hidden="true"><path d="M94 194A316.28 316.28 0 0 1 94 644A316.28 316.28 0 0 1 94 194Z"/><circle cx="94" cy="80" r="80"/></svg><span class="vh"> and </span></span></span></h3><p>Legislative intern to Supervisor Stephen Sherrill. I led research on housing and zoning, retail theft and big public events, and wrote it up as policy briefs. June to September 2026.</p></li>
+    <li class="a" data-from="37" data-to="41"><h3>Stanford <span class="nw">GSB<span class="i"><svg viewBox="0 0 188 644" aria-hidden="true"><path d="M94 194A316.28 316.28 0 0 1 94 644A316.28 316.28 0 0 1 94 194Z"/><circle cx="94" cy="80" r="80"/></svg><span class="vh"> and </span></span></span></h3><p>Research assistant and co-author in organizational behavior, with <b>Brian&nbsp;S.&nbsp;Lowery</b> and <b>Şebnem&nbsp;Türe</b>. Since August&nbsp;2026.</p></li>
+    <li class="a" data-from="35" data-to="41"><h3>Berkeley <span class="nw">Haas<span class="i"><svg viewBox="0 0 188 644" aria-hidden="true"><path d="M94 194A316.28 316.28 0 0 1 94 644A316.28 316.28 0 0 1 94 194Z"/><circle cx="94" cy="80" r="80"/></svg><span class="vh"> and </span></span></span></h3><p>Research assistant, with <b>Don&nbsp;A.&nbsp;Moore</b> on judgment and <b>Clayton&nbsp;R.&nbsp;Critcher</b> on consumer behavior. Since June&nbsp;2026.</p></li>
+    <li class="b" data-from="35" data-to="38"><h3>San Francisco<br>City <span class="nw">Hall<span class="i"><svg viewBox="0 0 188 644" aria-hidden="true"><path d="M94 194A316.28 316.28 0 0 1 94 644A316.28 316.28 0 0 1 94 194Z"/><circle cx="94" cy="80" r="80"/></svg><span class="vh"> and </span></span></span></h3><p>Legislative intern to Supervisor Stephen&nbsp;Sherrill. I led research on housing and zoning, retail theft and big public events, and wrote it up as policy briefs. June&nbsp;to September&nbsp;2026.</p></li>
     <li class="c" data-from="22" data-to="38">
       <div class="stage"><img src="assets/llotja-700.2fd86cf92f.webp" srcset="assets/llotja-700.2fd86cf92f.webp 700w, assets/llotja-1360.639118632d.webp 1360w" sizes="(min-width:900px) 46vw, 84vw" width="700" height="502" loading="lazy" decoding="async" alt="Pere Aragonès and Pau Piqué face to face on stage, a small table with two bottles between them"></div>
-      <div><h3>Llotja<br><span class="nw">Catalunya<span class="i"><svg viewBox="0 0 188 644" aria-hidden="true"><path d="M94 194A316.28 316.28 0 0 1 94 644A316.28 316.28 0 0 1 94 194Z"/><circle cx="94" cy="80" r="80"/></svg><span class="vh"> and </span></span></span></h3><p>Head of projects and member of the board. A student-led platform that puts young people face to face with those who run politics, business and universities. May 2025 to September 2026.</p>
+      <div><h3>Llotja<br><span class="nw">Catalunya<span class="i"><svg viewBox="0 0 188 644" aria-hidden="true"><path d="M94 194A316.28 316.28 0 0 1 94 644A316.28 316.28 0 0 1 94 194Z"/><circle cx="94" cy="80" r="80"/></svg><span class="vh"> and </span></span></span></h3><p>Head of projects and member of the board. A student-led platform that puts young people face to face with those who run politics, business and universities. May&nbsp;2025&nbsp;to September&nbsp;2026.</p>
       <p>On stage: a conversation with Pere Aragonès, 132nd President of Catalonia, at the Reial Cercle Artístic in Barcelona. For once, I am the q.</p></div>
     </li>
-    <li class="d" data-from="35" data-to="37"><h3>Stanford Social Media <span class="nw">Lab<span class="i"><svg viewBox="0 0 236 680" aria-hidden="true"><path d="M118 230A273.51 273.51 0 0 1 118 680A273.51 273.51 0 0 1 118 230Z"/><circle cx="118" cy="98" r="98"/></svg><span class="vh"> and </span></span></span></h3><p>Research assistant, with <b>Anja Stevic</b> on how teenagers feel before and after social media, and <b>Anthony Chen</b> on how they may respond to new age limits. June to August 2026.</p></li>
-    <li class="d" data-from="31" data-to="34"><h3>Clínica <span class="nw">Support<span class="i"><svg viewBox="0 0 236 680" aria-hidden="true"><path d="M118 230A273.51 273.51 0 0 1 118 680A273.51 273.51 0 0 1 118 230Z"/><circle cx="118" cy="98" r="98"/></svg><span class="vh"> and </span></span></span></h3><p>Clinical psychology intern, with children, adolescents and adults. February to May 2026.</p></li>
-    <li class="d" data-from="5" data-to="35"><h3>Dale Una <span class="nw">Vuelta<span class="i"><svg viewBox="0 0 236 680" aria-hidden="true"><path d="M118 230A273.51 273.51 0 0 1 118 680A273.51 273.51 0 0 1 118 230Z"/><circle cx="118" cy="98" r="98"/></svg><span class="vh"> and </span></span></span></h3><p>Institutional partnerships for an NGO on problematic pornography use. December 2023 to June 2026.</p></li>
-    <li class="d" data-from="19" data-to="22"><h3>La Farga <span class="nw">school<span class="i"><svg viewBox="0 0 236 680" aria-hidden="true"><path d="M118 230A273.51 273.51 0 0 1 118 680A273.51 273.51 0 0 1 118 230Z"/><circle cx="118" cy="98" r="98"/></svg><span class="vh"> and </span></span></span></h3><p>Educational psychology intern. I drew sociograms of who gets along with whom. February to May 2025.</p></li>
-    <li class="d" data-from="2" data-to="22"><h3>Col·legi Major <span class="nw">Pedralbes<span class="i"><svg viewBox="0 0 236 680" aria-hidden="true"><path d="M118 230A273.51 273.51 0 0 1 118 680A273.51 273.51 0 0 1 118 230Z"/><circle cx="118" cy="98" r="98"/></svg><span class="vh"> and </span></span></span></h3><p>Ran the public talks. Guests: Miquel Roca, a father of the Spanish Constitution, former Catalan president Artur Mas and US Consul General Katie Stana. September 2023 to May 2025.</p></li>
+    <li class="d" data-from="35" data-to="37"><h3>Stanford Social Media <span class="nw">Lab<span class="i"><svg viewBox="0 0 236 680" aria-hidden="true"><path d="M118 230A273.51 273.51 0 0 1 118 680A273.51 273.51 0 0 1 118 230Z"/><circle cx="118" cy="98" r="98"/></svg><span class="vh"> and </span></span></span></h3><p>Research assistant, with <b>Anja&nbsp;Stevic</b> on how teenagers feel before and after social media, and <b>Anthony&nbsp;Chen</b> on how they may respond to new age limits. June&nbsp;to August&nbsp;2026.</p></li>
+    <li class="d" data-from="31" data-to="34"><h3>Clínica <span class="nw">Support<span class="i"><svg viewBox="0 0 236 680" aria-hidden="true"><path d="M118 230A273.51 273.51 0 0 1 118 680A273.51 273.51 0 0 1 118 230Z"/><circle cx="118" cy="98" r="98"/></svg><span class="vh"> and </span></span></span></h3><p>Clinical psychology intern, with children, adolescents and adults. February&nbsp;to May&nbsp;2026.</p></li>
+    <li class="d" data-from="5" data-to="35"><h3>Dale Una <span class="nw">Vuelta<span class="i"><svg viewBox="0 0 236 680" aria-hidden="true"><path d="M118 230A273.51 273.51 0 0 1 118 680A273.51 273.51 0 0 1 118 230Z"/><circle cx="118" cy="98" r="98"/></svg><span class="vh"> and </span></span></span></h3><p>Institutional partnerships for an NGO on problematic pornography use. December&nbsp;2023&nbsp;to June&nbsp;2026.</p></li>
+    <li class="d" data-from="19" data-to="22"><h3>La Farga <span class="nw">school<span class="i"><svg viewBox="0 0 236 680" aria-hidden="true"><path d="M118 230A273.51 273.51 0 0 1 118 680A273.51 273.51 0 0 1 118 230Z"/><circle cx="118" cy="98" r="98"/></svg><span class="vh"> and </span></span></span></h3><p>Educational psychology intern. I drew sociograms of who gets along with whom. February&nbsp;to May&nbsp;2025.</p></li>
+    <li class="d" data-from="2" data-to="22"><h3>Col·legi Major <span class="nw">Pedralbes<span class="i"><svg viewBox="0 0 236 680" aria-hidden="true"><path d="M118 230A273.51 273.51 0 0 1 118 680A273.51 273.51 0 0 1 118 230Z"/><circle cx="118" cy="98" r="98"/></svg><span class="vh"> and </span></span></span></h3><p>Ran the public talks. Guests: Miquel Roca, a father of the Spanish Constitution, former Catalan president Artur Mas and US Consul General Katie Stana. September&nbsp;2023&nbsp;to May&nbsp;2025.</p></li>
     <li class="d" data-from="0" data-to="4"><h3>Nairobi and El Raval</h3><p>Volunteer. Taught English, math and science in the Mukuru settlement, and with Braval in Barcelona. 2022 and 2023.</p></li>
   </ol>
 </section>
@@ -591,7 +597,7 @@ function iSVG({ gap = 0, hop = 0, squash = 0 } = {}) {
   <ul class="more">
     <li><b>Speaks</b> Catalan, Spanish and English, plus some French. Cambridge C2 Proficiency, 221&nbsp;out&nbsp;of&nbsp;230.</li>
     <li><b>Works with</b> experiments, longitudinal and secondary data, behavioral measures, psychological assessment, content analysis and interviews.</li>
-    <li><b>Honored by</b> the San Francisco Board of Supervisors, with a Certificate of Honor, August 2026.</li>
+    <li><b>Honored by</b> the San Francisco Board of Supervisors, with a Certificate of Honor, August&nbsp;2026.</li>
     <li><b>Belongs to</b> the Society for Consumer Psychology and Nova Talent.</li>
   </ul>
 </section>
@@ -611,7 +617,7 @@ function iSVG({ gap = 0, hop = 0, squash = 0 } = {}) {
   <div class="write">
     <a class="mail" href="mailto:paupique04@gmail.com">paupique04@gmail.com</a>
     <a class="in" href="https://www.linkedin.com/in/pau-pique-ayala/" rel="noopener">LinkedIn</a>
-    <a class="in" href="cv/">CV</a>
+    <a class="in" href="cv/index.html">CV</a>
   </div>
 </section>
 </main>
@@ -1128,6 +1134,12 @@ const control = (el, fn) => {
 };
 
 safely('nav', nav);
+
+// A photograph that cannot load steps aside, and its shape stays there in ink.
+safely('photos', () => [...document.images].forEach(img => {
+  const off = () => { img.removeAttribute('srcset'); img.src = 'data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=='; };
+  if (img.complete && img.currentSrc && !img.naturalWidth) off(); else img.addEventListener('error', off, { once: true });
+}));
 
 safely('now', () => {
   const f = fig('now', { state: { k: K0 }, start: { k: 1.6 }, draw: nowSVG, speed: 5 });

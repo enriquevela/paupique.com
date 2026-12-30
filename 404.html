@@ -121,6 +121,10 @@ button{font:inherit;color:inherit}
 }
 @media print{.ios,.ctl{display:none}}
 
+/* A thumb needs more room than a word: the links on their own can be touched a little outside. */
+.mail,.in,.sub-end a{position:relative}
+.mail::after,.in::after,.sub-end a::after{content:"";position:absolute;inset:-8px -9px}
+
 /* The pages of the projects. The same letters: p on the left edge, q on the right edge, and
    in the middle, where the i goes, the visitor. */
 .top{padding:clamp(20px,2.3vw,36px) var(--side) 0}
